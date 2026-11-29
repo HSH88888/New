@@ -1,0 +1,14 @@
+엄니 폰 좀 똑딱여줘	CALL
+엄마 폰 좀 돌려줘	CALL
+119 좀 눌러줘	CALL
+지도 앱 좀 올려	OPEN_APP
+머릿속에 있는 거 받아써	MEMO
+아까 그거 갈겨놔	MEMO
+우유 사는 거 까먹지 마	TODO_ADD
+퇴근길에 약국 좀	TODO_ADD
+주말에 병원 가는 거 알려줘	TODO_ADD
+리스트에 있는 거 싹 쓸어	TODO_CMD
+그만하자	TODO_CMD
+맛집 좀 훑어봐	SEARCH
+네이버에 물어봐	SEARCH
+그거 어디 파는지 알아봐	SEARCH

@@ -1,0 +1,22 @@
+[package]
+name = "intent-classifier"
+version = "0.1.0"
+edition = "2021"
+description = "1MB Korean intent classifier with on-device online learning (no dependencies)"
+license = "MIT"
+
+[dependencies]
+
+[lib]
+name = "intent_classifier"
+path = "src/lib.rs"
+
+[[bin]]
+name = "predict"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"

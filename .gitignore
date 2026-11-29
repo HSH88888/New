@@ -1,0 +1,12 @@
+# build artifacts
+build/
+__pycache__/
+*.pyc
+user_adapt.bin
+rust/target/
+# os / editor
+.DS_Store
+*.log
+
+# kotlin test build output
+*.jar

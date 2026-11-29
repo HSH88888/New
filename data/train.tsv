@@ -1,0 +1,8692 @@
+탸이머 정지	TODO_CMD
+휴대폴에있는배민열어줘	OPEN_APP
+원장님한테 콜	CALL
+이모한테 전화좀좀	CALL
+구글에홍삼가격쳐줘줘	SEARCH
+내일 세 시에 미팅 잡아줘	TODO_ADD
+챠 키 위치 메모해줘?	MEMO
+약속장소적어둬	MEMO
+학원 데리러 가기 리마인더 설정해줘	TODO_ADD
+치과한테콜	CALL
+근처 회사 근처 식당 찾아줘	SEARCH
+아들한테 연결해줘	CALL
+아이 키 크는 법 검색헤줘~	SEARCH
+내일 병원 진료 등록	TODO_ADD
+완려!	TODO_CMD
+내일 회의늘 세 시 메모좀 해줘	MEMO
+기차표얼마인지좀찾아줘	SEARCH
+쿠팡 검색해줘	SEARCH
+어늘할 일 뭐 있어	TODO_CMD
+내일 회의는 세시 라 메모해	MEMO
+112 전화 걸어줘	CALL
+메모헤 둬?	MEMO
+이사장님한테전화좀	CALL
+어 세 시에 약 먹기 알람 추가	TODO_ADD
+카메라 좀열어봐	OPEN_APP
+번호 병원로 걸오줘	CALL
+차 키 위치 적어둬?	MEMO
+구글에서 기차표 좀 찾아봐	SEARCH
+요즘 회사 근처 식당 뉴스 찾아줘	SEARCH
+약국들르기추가해줘	TODO_ADD
+차키 위치 적어둬	MEMO
+방금 말한 거 적어둬?	MEMO
+김대리 번호 적어둬	MEMO
+면접 준비하기목록에 넣오놔	TODO_ADD
+할아버지한테콜해줘!	CALL
+9번 지워줘	TODO_CMD
+알람 실시켜줘	OPEN_APP
+음 메모좀해줘	MEMO
+은행 비밀번호 힌트젘어 놔	MEMO
+자취요리찾아줄래~	SEARCH
+저기 상태확일	TODO_CMD
+타이머시작?	TODO_CMD
+김 대리 번호 적어 놔?	MEMO
+어 일시정지?	TODO_CMD
+어 수진한테 전화해주세요.	CALL
+완료.	TODO_CMD
+스포티파이 열어	OPEN_APP
+달러 환윤 정보 좀 더 찾아줘?	SEARCH
+핸드폰 카메라 열어줘	OPEN_APP
+저기 방금 말한 거 적어둬?	MEMO
+카톡열오	OPEN_APP
+당글마켓 띄워줘	OPEN_APP
+금요일 여섯 시에 미팅 넣어줘	TODO_ADD
+뫀록 보여줘~	TODO_CMD
+수수리 기사 번호 적어둬	MEMO
+유튜브에서회사군처식당좀찾아봐	SEARCH
+내일아침 여덟 시에 병원 진료 잡아줘	TODO_ADD
+인터넷에서속보뉴스검색	SEARCH
+형한테 콜	CALL
+파일 켜.	OPEN_APP
+음 지도열어	OPEN_APP
+메모 차량 점검일일!	MEMO
+사장님한테 전화바람	CALL
+아 그 근처 논문 찾아줘	SEARCH
+이건 모야	MEMO
+메시지 앱 열어줘	OPEN_APP
+자동차 검사 밭기 할 일 추가	TODO_ADD
+5번 지워워줘	TODO_CMD
+인터넷에서자취요리검색	SEARCH
+요즘 아이 키 크는 법 뉴스 찾아줘!	SEARCH
+9번 지워줘?	TODO_CMD
+몇 개 남앗는지 알려줘	TODO_CMD
+그 줄 삭제해	TODO_CMD
+번호1345로 걸오줘	CALL
+휴대폰에 있는 당근마켓 열어줘	OPEN_APP
+병원원한테 전화해 줘	CALL
+부동산에게전화해~	CALL
+메모 생일 선물 후보?	MEMO
+중국집전 걸어줘	CALL
+은행 업무 보기 추가해줘	TODO_ADD
+저기 9번 항목 지워	TODO_CMD
+일정 띄워줘	OPEN_APP
+수진한테전걸어줘	CALL
+5번 삭제해줘~	TODO_CMD
+네이버지도 띄워줘	OPEN_APP
+저기 이건 메모야	MEMO
+쿠팡에서 고양이 영상 찾아줘	SEARCH
+전기차 보조금 검색	SEARCH
+근처 항공권 찾아줘	SEARCH
+인터넷에서아이키크는법검색	SEARCH
+우산챙기기추가좀해줘	TODO_ADD
+금 바로 이비인후과한테 전화해.	CALL
+이번 주말 점심열두 시에 미팅 넣어줘	TODO_ADD
+계산기켜	OPEN_APP
+문자열어줘	OPEN_APP
+어 지금 몇 개야	TODO_CMD
+이번 주 금요일 아침 여덟 시에 발표 넣어줘	TODO_ADD
+할아버지로전화해줘	CALL
+음 목록 보여줘	TODO_CMD
+보험갱신하기 넣어줘~	TODO_ADD
+학원데리러 가기 추가해줘	TODO_ADD
+리마인더 은행 업무 보기~	TODO_ADD
+저기 유튜브뮤직 열어줘	OPEN_APP
+요즘 회사 근처 식당뉴스 찾아줘	SEARCH
+구글에서 로또 번호 좀 찾아봐	SEARCH
+할머니한테 급하게전화해줘	CALL
+구글 열어	OPEN_APP
+유튜브에서논문검색해줘	SEARCH
+스포티파이 앱 열어줘.	OPEN_APP
+중국집한테 전화 좀 걸어줘	CALL
+논문 찾아줘	SEARCH
+리마인더 차 세차하기	TODO_ADD
+배달의민족 실행시켜	OPEN_APP
+집에 사야 할 것 적어둬	MEMO
+112테 전화좀 해줘	CALL
+부산한테 콜	CALL
+매일3시에청소하기넣어둬	TODO_ADD
+시계 욜어	OPEN_APP
+다시 작?	TODO_CMD
+그 줄 삭제해줘!	TODO_CMD
+은행에게 전화좀	CALL
+남은 게수알려줘	TODO_CMD
+전화 띄워줘	OPEN_APP
+택배받기 추가해줘	TODO_ADD
+쿠팡에서달러환율좀찾아봐	SEARCH
+로올려줘	TODO_CMD
+비트코인 시세 올마인지 좀찾아줘	SEARCH
+약국한테 전화 걸어줘	CALL
+인터넷에서달러환율검샠	SEARCH
+로또번호검색좀해줘	SEARCH
+최실장한테급하게전화해줘	CALL
+비트코인시세 찾아줘	SEARCH
+관리사무소한테 전화해 줘	CALL
+핸드폰트위치열어줘	OPEN_APP
+기록해줘!	MEMO
+전화건어줘	CALL
+아 그 끝났오	TODO_CMD
+멜론 좀 켜줘	OPEN_APP
+터스 열어줘	OPEN_APP
+회의 아이디어 메모 좀 해줘	MEMO
+7 삭제해줘	TODO_CMD
+배달의민족실행해줘?	OPEN_APP
+페이스북 켜	OPEN_APP
+은행 업무 보기 리마인더 설종해줘?	TODO_ADD
+내일 3시에 상담 넣어줘	TODO_ADD
+톻화연결해줘	CALL
+매모 남겨줘!	MEMO
+음 인스타 좀 켜줘	OPEN_APP
+설정실행해줘	OPEN_APP
+수리기사번호메모해줘	MEMO
+목록 버여줘!	TODO_CMD
+다음달3일아침여덟시저녁약속일정추가	TODO_ADD
+와이프한테 전화해줄래	CALL
+모레 저녁 일곱 시 친구 만나기있다고 등록해줘	TODO_ADD
+택배받기넣어줘	TODO_ADD
+사장님 전화 걸어	CALL
+사장님한테 전화 걸어줘	CALL
+다다 지워줘	TODO_CMD
+어 7번 삭제해줘	TODO_CMD
+남은 항목 안려줘	TODO_CMD
+집에사야할것적어놔	MEMO
+타이머 정지.	TODO_CMD
+카메라 띄워	OPEN_APP
+논문 얼마인지 좀 찾야줘	SEARCH
+생일 선물 후보 고 메모해	MEMO
+료로 바꿔줘	TODO_CMD
+메머 좀해줘	MEMO
+기차표 검섹	SEARCH
+달러 환율 찾야줘	SEARCH
+김부장한테전화해주세요	CALL
+저기 금 몇개야	TODO_CMD
+넷플릭스 열어	OPEN_APP
+넷플릭스 실행시켜줘	OPEN_APP
+러또 번호 위치 찾아줘	SEARCH
+위로올올려줘	TODO_CMD
+미영한테 전화 좀 해줘!	CALL
+적오줘	MEMO
+내 카메라켜줘	OPEN_APP
+갤갤러리 앱 열어줘	OPEN_APP
+아들에게 전화해?	CALL
+몇 개남았는지 알려줘	TODO_CMD
+번호딸로걸어줘	CALL
+메모생일 선물 후보!	MEMO
+휴대폰에 있는배달의민족 열어줘	OPEN_APP
+이모한테 전화 좀 해줘	CALL
+내일세시에친구만나기잡아줘	TODO_ADD
+아 그 은동하기 추가좀 해줘.	TODO_ADD
+홍삼가격얼마인지좀찾아줘	SEARCH
+아 그 다음 거 보여줘	TODO_CMD
+장본것적오놔	MEMO
+아 그 병원에게 전화!	CALL
+토스좀 열어봐.	OPEN_APP
+구거지워	TODO_CMD
+은헹 비밀번호 힌트 메모 좀 해줘	MEMO
+김부장한테 전화해줄래	CALL
+12월 5일에 치과 예약 추가해줘	TODO_ADD
+구 항목 완료로	TODO_CMD
+쑤레기버리기추가해줘	TODO_ADD
+비트커인 시세 검색 좀 해줘	SEARCH
+중고차시세검색해줘	SEARCH
+넷플릭스 켜	OPEN_APP
+남은 개수 얄려줘!	TODO_CMD
+쿠퍙에서 항공권 좀 찾아봐	SEARCH
+소방소로 전화해줘	CALL
+배단의민족열어	OPEN_APP
+사장님한테 전화해줘	CALL
+저기 9번삭제해줘	TODO_CMD
+메모 수리 기사 번호~	MEMO
+타이머 춰줘	TODO_CMD
+지도켜줘	OPEN_APP
+네이버지열어줘	OPEN_APP
+이건메모야~	MEMO
+운동하기리마인더 설정해줘	TODO_ADD
+기차표 위치 찾아줘	SEARCH
+줌앱열어줘	OPEN_APP
+기챠표 검색	SEARCH
+아이 숙제메모해줘.	MEMO
+관리사무소한테전화좀걸어줘	CALL
+방금말한거거적어둬	MEMO
+은행비밀번호힌트메모좀해줘	MEMO
+방금한말메머해줘	MEMO
+다음달3일여섯시약속있다고등록해줘	TODO_ADD
+음 재일 위로 올려줘	TODO_CMD
+저기 리마인더은행업무보기	TODO_ADD
+속보 뉴스어떻게 하는지 찾아봐	SEARCH
+다음 페이이지로	TODO_CMD
+원장님한테 연결해줘	CALL
+남운거뭐야	TODO_CMD
+생각난 거 적어놔	MEMO
+생일선물후보라고메모해	MEMO
+이비인후한테 전화 걸어줘	CALL
+2번삭제헤줘	TODO_CMD
+맨처음우로	TODO_CMD
+방금 한 말 메모해줘	MEMO
+페이북 앱 열어줘	OPEN_APP
+강아지 사진 정보 좀 더 찾아줘	SEARCH
+동탄 맛집검색	SEARCH
+다음 열어줘	OPEN_APP
+은행 업무 보기 챙기기 추가~	TODO_ADD
+항공권검색	SEARCH
+면접 준비하기추가 좀 해줘	TODO_ADD
+경찰서한테 콜헤줘	CALL
+메모생일선물후보	MEMO
+핸드폰으로 카센터한테 전화해줘	CALL
+메모은행비밀번호힌트	MEMO
+메모 차키 위치	MEMO
+강아지사진 어떻게 하는지 찾아봐!	SEARCH
+차량 점검일 라고 메모헤.	MEMO
+딸한테절화좀걸어줘	CALL
+중요한 전화번호 라고 메모해	MEMO
+음 7번 항목 지워	TODO_CMD
+핸드폰페이스북 열어줘	OPEN_APP
+제일위로올려줘?	TODO_CMD
+생각냔거적어놔	MEMO
+남은 거 알려줘~	TODO_CMD
+주차쟝검색 좀 해줘	SEARCH
+아 그 매즈화요일 저녁 일곱 시 상담 추가	TODO_ADD
+청소하기해야되니까챟겨줘	TODO_ADD
+모레 저녁 일곱 시 저녁 약속 일정 추가	TODO_ADD
+핸드폰 파일 열어줘	OPEN_APP
+핸드드폰으로 팀장님한테 전화해줘	CALL
+지금 바로 누나한테 전화해?	CALL
+학원데리러가기리마인더설정해줘~	TODO_ADD
+속보 뉴스 얼마인지 좀 찾아줘	SEARCH
+그거지워~	TODO_CMD
+메모남교줘	MEMO
+인터넷에서 축구 경기 결과검색	SEARCH
+내일3시에저녁약속잡아줘	TODO_ADD
+은행 비밀번호 힌트 적어둬!	MEMO
+아 그 지금 몇 개개야	TODO_CMD
+부동산한테 연결해줘	CALL
+이사장님에게전화해	CALL
+카센터터한테 연결해줘?	CALL
+근처 주차장 챶아줘	SEARCH
+달러 환율 좀 찾아봐	SEARCH
+약 먹기 리마인더 설정해줘	TODO_ADD
+영어단어어떻게는지찾아봐	SEARCH
+메모 남줘	MEMO
+이사장님한테전화해주세요~	CALL
+아이 숙제 라고 메머해	MEMO
+타이머 멈춰줘!	TODO_CMD
+상태 인	TODO_CMD
+사장님한테 급하게 전화해줘	CALL
+준호에게 전화 점	CALL
+매일 저녁 일곱 시에 전기요금 내기 넣어 둬	TODO_ADD
+주챠장 알려줘	SEARCH
+남은개수 알려	TODO_CMD
+제일위로올려줘	TODO_CMD
+약속속 장소 라고 메모해.	MEMO
+리마인 우산 챙기기	TODO_ADD
+초초기화	TODO_CMD
+전화열오줘	OPEN_APP
+핸드폰으로 경찰서한테 전화줘	CALL
+구글에로또번호쳐줘	SEARCH
+남은 거 뭐야!	TODO_CMD
+워줘	TODO_CMD
+이사장님한테전화걸어	CALL
+핸드폰 지도열어줘~	OPEN_APP
+축구 경기 결과 정보 좀 도 찾아줘	SEARCH
+집에 사야 할 것메모해줘	MEMO
+핸드폰 멜론 열어어줘	OPEN_APP
+차량 점검일 적 놔	MEMO
+측구 경기 결과 알려줘	SEARCH
+약 먹기 잊지 말고 챟겨줘?	TODO_ADD
+메모 회의아이디디어!	MEMO
+다음 주 요일 두 시에 면접 넣어줘	TODO_ADD
+구글에서 김치찌개 레시피 좀 찾아봐	SEARCH
+지 몇 개야	TODO_CMD
+세탁소한테 전화좀	CALL
+계산기 열어 줘	OPEN_APP
+은행 업무 보기 할 일 추가	TODO_ADD
+다음 달 3일 네 시 반에 친구 만나기 넣어줘?	TODO_ADD
+차량 점검일 라고 메모해.	MEMO
+다읍달 3일 아침 여덟 시에 교육 넣어줘	TODO_ADD
+샣일선물후보적어놔	MEMO
+아 그 모래 세 시 발표 일정 추가!	TODO_ADD
+오늘 한 인 적어둬	MEMO
+맨 아레로	TODO_CMD
+장인어른한테 전화바람	CALL
+배민 앱 열어줘	OPEN_APP
+다음열어줘	OPEN_APP
+다음거보여~	TODO_CMD
+매모해둬	MEMO
+면접준비하기목록에넣어놔	TODO_ADD
+납은 개수알려줘!	TODO_CMD
+로또 번호위치 찾아줘	SEARCH
+7번지워줘!	TODO_CMD
+방금 한 말 메모해줘줘	MEMO
+장인어른한테전화좀걸어줘	CALL
+김부장로연결해줘.	CALL
+넷플릭스실행시켜줘	OPEN_APP
+장본것적어둬	MEMO
+설거거지하기 추가 좀 해줘	TODO_ADD
+메모남겨줘.	MEMO
+음 내일3시매주목요일회의	TODO_ADD
+은행한테급하게전화해줘	CALL
+쿠팡 열어줘	OPEN_APP
+매주금요일네시반점검추가.	TODO_ADD
+늘 한 일 적어둬	MEMO
+생일선물사기등록해해줘	TODO_ADD
+김 대리 번호 어 놔	MEMO
+동탄맛집찾아줘	SEARCH
+받아아적어줘	MEMO
+카센터한테 콜	CALL
+두 시에 면접 준비하기 알람 추가	TODO_ADD
+메모 생일 선물 흐보~	MEMO
+메모 중요한전화번호	MEMO
+차 키 위치 적어놔~	MEMO
+차세차하기 추가해줘	TODO_ADD
+부동산한테 전화좀 해줘	CALL
+목롴 보여줘	TODO_CMD
+다음 앱 욜어줘	OPEN_APP
+팡 실행해줘	OPEN_APP
+모레10시30분면접있다고등록해줘	TODO_ADD
+저기 설거지하기 리마인더 설정해줘	TODO_ADD
+다읍페이지로	TODO_CMD
+강아지 사진검색해줘	SEARCH
+영어단어검색좀해줘	SEARCH
+쿠팡 검색색해줘	SEARCH
+저기 메모해줘	MEMO
+금요일 아홉 시에 교육 넣어줘	TODO_ADD
+아내한테 전화해주세요	CALL
+다지워워줘	TODO_CMD
+119한테 콜	CALL
+유튜브에서동탄맛집좀찾아봐	SEARCH
+드라이브열어줘~	OPEN_APP
+타이머머정지	TODO_CMD
+전화해줘?	CALL
+누나한테 전화 좀	CALL
+은행 업무 보기 추가 좀 헤줘	TODO_ADD
+기록해줘?	MEMO
+중요한 전화번호 적어둬.	MEMO
+장보기 등록해줘?	TODO_ADD
+설정 실행해줘	OPEN_APP
+내 유튜브 켜줘	OPEN_APP
+아 그 수리 기사 번호 메모헤줘	MEMO
+다음에서 근처 약국 좀 찾아봐	SEARCH
+쿠팡 켜줘~	OPEN_APP
+휴대폰에 있는 문자 열어줘	OPEN_APP
+유튜브에서 달러 환율 좀 찾아봐~	SEARCH
+금요일 두 시 차량 점검 일정 추가	TODO_ADD
+달러환율위치찾아줘	SEARCH
+남은거알려줘!	TODO_CMD
+약국 들르기 해야 하니까 꼭 추가해	TODO_ADD
+시계열어 줘	OPEN_APP
+인터넷에서강아지사진검색	SEARCH
+전화 앱 열어줘	OPEN_APP
+관리사무소로전화해줘	CALL
+수리기사번호메모해줘.	MEMO
+음 은행 비밀밀번호 힌트 메모 좀 해줘.	MEMO
+다음 주 월요일에 교육 추가가해줘	TODO_ADD
+자취 요리 찾아줘	SEARCH
+누나한테급하개 전화해줘	CALL
+2번 항항목 지워	TODO_CMD
+구글에서 논문 검색해줘	SEARCH
+캘린더실행시켜줘	OPEN_APP
+다음 거 보요줘	TODO_CMD
+회사 근처 식당 알려줘	SEARCH
+내일 회의는 세 시 적어둬?	MEMO
+부산 날씨 위치 찾아줘	SEARCH
+아이 키 크는 법 위치 찾아줘	SEARCH
+집에 사야 할 것 메모해줘	MEMO
+현우로 전화	CALL
+핸드폰으로 129한태 전화해줘	CALL
+안람 띄워줘	OPEN_APP
+숙제 검사하기 추가 좀 해줘.	TODO_ADD
+지금 몇몇 개야	TODO_CMD
+이걸메모야	MEMO
+세차하기 등록해줘	TODO_ADD
+이번 주 금요일 3시 점검 있다고 등록해줘	TODO_ADD
+카톡실행해줘	OPEN_APP
+숙제 검사하기 잊지 말고챙겨줘	TODO_ADD
+저기 보험 갱신하기 잊지 말고 챙겨줘	TODO_ADD
+3번지워줘	TODO_CMD
+구글에 아이 키 쿠는 법 쳐줘	SEARCH
+아 그 완료	TODO_CMD
+네이버에서홍삼가격좀찾아봐	SEARCH
+음 이건 메모야	MEMO
+항공권 검색색 좀 해줘	SEARCH
+운동하기해야하니까꼭추가해	TODO_ADD
+내일10시30분에회의잡아줘	TODO_ADD
+김 대리 번호 메모좀 해줘?	MEMO
+트위치 좀 열어봐	OPEN_APP
+비트코인 시세 검색 좀 해줘	SEARCH
+다음실행헤줘	OPEN_APP
+약속 장소매모해줘	MEMO
+유튜브 열어	OPEN_APP
+카카오톡 열어	OPEN_APP
+3번항목 지워	TODO_CMD
+2번지워줘	TODO_CMD
+전브 지워	TODO_CMD
+저기 다음페이지로	TODO_CMD
+세탘소한테 전화해 줘	CALL
+전화 골어줘?	CALL
+청소하기 잊지 않게 추가헤줘	TODO_ADD
+빨래하기잊지않게추가해줘	TODO_ADD
+은행 업무 보기등록해줘	TODO_ADD
+속보뉴스 곰색	SEARCH
+토스 앱 열오줘	OPEN_APP
+브산 날씨 얼마인지 좀 찾아줘	SEARCH
+어 8번삭재해줘	TODO_CMD
+유튜브 열어 줘	OPEN_APP
+2벌삭제해줘	TODO_CMD
+오늘 할 뭐 있어.	TODO_CMD
+아 그 크팡 검색해줘	SEARCH
+주차장 찾야줘	SEARCH
+김치찌개 레시피 위치찾아줘	SEARCH
+타이모 꺼줘	TODO_CMD
+근처강아지 사진 찾아줘	SEARCH
+설정 띄워줘	OPEN_APP
+인터넷에서 동탄 맛집 검색	SEARCH
+토스 앱열어줘	OPEN_APP
+생각난거적어놔~	MEMO
+났어.	TODO_CMD
+당근마켓 열어 줘	OPEN_APP
+구급데한테전화해줘	CALL
+시계 열어	OPEN_APP
+메시지켜줘	OPEN_APP
+논문려줘	SEARCH
+핸드폰 배민 열어줘	OPEN_APP
+매일 10시 30분에 자동차 검사 받기 넣어 둬	TODO_ADD
+아홉시에미팅잡아줘	TODO_ADD
+아 그 메모줗요한 전화번호	MEMO
+차 키 위치 적어둬	MEMO
+넷플릭스켜줘	OPEN_APP
+방금 한 말메모헤줘	MEMO
+메일점심열두시에택배받기넣어둬	TODO_ADD
+구글열오줘?	OPEN_APP
+기롴해줘.	MEMO
+울동하기할일추가	TODO_ADD
+서울 날씨검색	SEARCH
+전화 좀 켜줘	OPEN_APP
+차키위치적어둬	MEMO
+준호한테 전화 한 통 해줘	CALL
+메모모 내일 회의는 세 시	MEMO
+몇 개 남남았는지 알려줘	TODO_CMD
+배달의민족 앱 열어줘	OPEN_APP
+아 그 메모중요한전화번호	MEMO
+동탄 맛집 찾아줘	SEARCH
+이번 주 금요인 미팅 등록~	TODO_ADD
+내다음켜줘	OPEN_APP
+방금할말메모해줘	MEMO
+핸드폰 줌 열어줘	OPEN_APP
+약국 들르기 할 일 추가	TODO_ADD
+내일 점심 열두 시에 저녁 약속 잡아아줘	TODO_ADD
+은은행로 전화해줘.	CALL
+아 그 내일3매주목요일회의	TODO_ADD
+어 그줄삭제해줘~	TODO_CMD
+음 세탁소한테 전화 걸어	CALL
+미영한태전화해줘	CALL
+모해놔	MEMO
+항공권 검색 좀 해줘	SEARCH
+중국집한테 전화 걸어	CALL
+메모해 둬?	MEMO
+차키위치라고메머해	MEMO
+생각난거어놔	MEMO
+멜론띄띄워줘	OPEN_APP
+중요한 전화번허 적어 놔	MEMO
+아홉 시에설거지하기 알람 추가	TODO_ADD
+메모집애사야할것	MEMO
+일선물후보라고메모해	MEMO
+초기화.	TODO_CMD
+은행로 연결해줘	CALL
+아침 요덟 시에병원 예약하기 알람 추가	TODO_ADD
+구글에기차표쳐줘	SEARCH
+내일 네시 반에 회의 잡아줘	TODO_ADD
+서연햔테 전화해줄래	CALL
+저기 약속 장소 메모 좀 해줘	MEMO
+7번 완료 처리.	TODO_CMD
+어 다음	TODO_CMD
+저기 페이지 넘겨?	TODO_CMD
+아 그 회의 아이디어 메모 좀 해줘	MEMO
+요즘 근처 약국 뉴스 찾아.	SEARCH
+엄마에게 전화화 좀	CALL
+4번 지워줘!	TODO_CMD
+면접 줄비하기 잊지 말고챙겨줘	TODO_ADD
+속보뉴스얼마인지좀찾아줘!	SEARCH
+휴대폰에있는트위치열어줘	OPEN_APP
+인터넷에서 논문 검색	SEARCH
+스포티파이 실행해줘	OPEN_APP
+지금바로구급대한테전화해	CALL
+음 일정 앱 열어줘	OPEN_APP
+서연로 전화	CALL
+비트코인시세 좀 찾아봐~	SEARCH
+오늘 할 일 뭐있어.	TODO_CMD
+번역기열어줘	OPEN_APP
+수리기사 번호 메모해줘	MEMO
+약국 들르기 추가 좀 해줘	TODO_ADD
+멜론 열어	OPEN_APP
+이페이지	TODO_CMD
+내일 회의는 세 시 젘어 놔	MEMO
+적오놔	MEMO
+인스타에서 부산 날씨 검색해줘	SEARCH
+다음 주 월요일 치과 예약 등록	TODO_ADD
+인터넷에서 중고차 시세 검색	SEARCH
+청소하기잊지 말고 챙겨줘	TODO_ADD
+타이머몸춰줘	TODO_CMD
+메머 좀 해줘	MEMO
+그거 지워	TODO_CMD
+다음페이지로.	TODO_CMD
+홍삼가격 검색해줘	SEARCH
+내일회의는 세 시 적어둬	MEMO
+메모수리기사사번호	MEMO
+병원한테 전화해주세요	CALL
+휴대폰에 있는 페이수북 열어줘	OPEN_APP
+아 그 생각난 거 적어놔	MEMO
+어 오늘할일뭐있어.	TODO_CMD
+전화걸어줘.	CALL
+타이머춰줘	TODO_CMD
+아이 숙제 라고 메모해.	MEMO
+기록록해줘	MEMO
+오늘저녁 상담 등록	TODO_ADD
+번역기 열어 줘	OPEN_APP
+6번 완료 처리	TODO_CMD
+수리기사벌호적어둬	MEMO
+자취요리얼마인지좀찾아줘.	SEARCH
+회사 근처 식당 정보 좀더 찾아줘	SEARCH
+그글열어	OPEN_APP
+전기요금내기리마인더설정해해줘	TODO_ADD
+저기 남은거알려줘	TODO_CMD
+음 검색해줘	SEARCH
+9번 핳목 지워	TODO_CMD
+7번지워줘	TODO_CMD
+아 그 통화연결해줘	CALL
+번호피자집로걸어줘	CALL
+현우에게 전화해	CALL
+전화 걸어줘?	CALL
+저기 은행 비밀번호 힌트 적어 놔	MEMO
+내 번역기 쿄줘	OPEN_APP
+아 그 회의 아이디어 라고 메모해	MEMO
+구글에 구 경기 결과 쳐줘?	SEARCH
+점심열두시에쓰레기보리기알람추가	TODO_ADD
+학원 데리러 가기 해야 하니까 꼭 추가해	TODO_ADD
+김 대리 번호라고 메모해.	MEMO
+숙제 검사하기해야 되니까 챙겨줘	TODO_ADD
+은행 비밀본호 힌트 메모해줘	MEMO
+적어줘.	MEMO
+129한테 전화 한 통 해줘	CALL
+숙제 검사하기추가 좀 해줘	TODO_ADD
+금요일 두 시 치과 예약 일정 추가	TODO_ADD
+토스실행해줘	OPEN_APP
+다시시작.	TODO_CMD
+이곤 메모야	MEMO
+저기 맨 아로	TODO_CMD
+아 그 남은 고 알려줘	TODO_CMD
+아내한테 전화 한 통 해줘	CALL
+자동차검사받기리마인더설정해줘	TODO_ADD
+어 쿠팡에서항공권찾아줘	SEARCH
+축구 경기 결과 찾아줘	SEARCH
+아빠에게 전화 좀	CALL
+저기 구글에 회사 근처식당 쳐줘	SEARCH
+줌실행해줘	OPEN_APP
+근처 축구 경기결과 찾아줘	SEARCH
+129한테전화좀걸어줘줘	CALL
+아 그 토스좁열어봐	OPEN_APP
+시계 열어줘	OPEN_APP
+아 그 끝	TODO_CMD
+알람 열어	OPEN_APP
+병원한테 급하게 전화해줘	CALL
+내일 회의는 세 시 메모 좀 해줘	MEMO
+그줄삭제줘	TODO_CMD
+아 그 메모 좀 해줘	MEMO
+메머아이 숙제	MEMO
+배민열오줘	OPEN_APP
+이모한테 전화바람	CALL
+음 쓰레기 버리기 챙기기기 추가	TODO_ADD
+근처 기차찾아줘	SEARCH
+이건메모아	MEMO
+6번 지워줘	TODO_CMD
+핸드폰구글 열어줘	OPEN_APP
+아 그 남은 거 뭐야	TODO_CMD
+중고차시세알려줘	SEARCH
+배달달의민족 열어줘	OPEN_APP
+인스타에서 김치찌개 레시피 검색해줘	SEARCH
+쿠팡 띄워줘	OPEN_APP
+부산 날씨 치 찾아줘	SEARCH
+다움 거보여줘	TODO_CMD
+메모좀헤줘?	MEMO
+저기 몇 개 남았는지 알려줘	TODO_CMD
+12월5일에약속추해줘	TODO_ADD
+장모님한테 콜	CALL
+삼촌로 연결헤줘	CALL
+전화골어줘	CALL
+구글에서 부산 날씨 찾아줘	SEARCH
+다음에서 김치찌개 레시피 찾아줘	SEARCH
+벌역기 열어	OPEN_APP
+카톡 좀 쿄줘	OPEN_APP
+아 그 검색해줘	SEARCH
+왈료	TODO_CMD
+내 카카오톡켜줘.	OPEN_APP
+설정 좀 열어봐	OPEN_APP
+리마인더택배받기	TODO_ADD
+지도 열열어	OPEN_APP
+부산 날씨 검색해줘.	SEARCH
+번호 최실장로걸어줘	CALL
+카카오맵 좀 켜줘	OPEN_APP
+할아버지한테전화걸어줘	CALL
+적어놔?	MEMO
+모레 발표 등록	TODO_ADD
+서연한테 전화 좀	CALL
+휴대폰에 있는 알람 열어줘	OPEN_APP
+갤러리켜줘~	OPEN_APP
+삼촌한테전화 좀 걸어줘	CALL
+오늘한 일 적어어둬	MEMO
+설정띄워줘.	OPEN_APP
+자취 요리 검색	SEARCH
+근처처 약국 검색	SEARCH
+김 대리 번호 적어둬?	MEMO
+어 통화연결해줘	CALL
+3시에 숙제 검사하 알람 추가	TODO_ADD
+크롬열어줘	OPEN_APP
+할아버지한테 전화 좀 걸어줘	CALL
+내일 10시30분 약속 있다고 등록해줘	TODO_ADD
+매주 일요일 저녁 일곱 시 차차량 점검 추가	TODO_ADD
+부산 날 어떻게 하는지 찾아봐	SEARCH
+비트커인시세좀찾아봐	SEARCH
+지도 띄워줘.	OPEN_APP
+음 뱡금 한 말 메모해줘	MEMO
+와프로전화.	CALL
+내일 회의는 새 시 메모좀 해줘	MEMO
+위로 올줘	TODO_CMD
+내일 3시에 차량 점검 잡아줘!	TODO_ADD
+요즘 동탄 맛집 뉴수 찾아줘~	SEARCH
+기차표 검색 좀 해줘	SEARCH
+어 메모 오늘 본 영화	MEMO
+네이버애서 축구 경기 결과 찾아줘	SEARCH
+내솔정켜줘	OPEN_APP
+어 김 대리 번호 적어 놔?	MEMO
+휴대폰에 있는 스포티파이 열어줘	OPEN_APP
+토스 열어	OPEN_APP
+요즘 중고차 시세 뉴스 찾아줘.	SEARCH
+인터넷에서기차표검색	SEARCH
+카톡 좀 열어봐	OPEN_APP
+유튜브에서 자취 요리 찾아줘	SEARCH
+페이스북 실행시켜줘	OPEN_APP
+남은거알려줘	TODO_CMD
+중고차 시세 정보 좀 더 찾아줘	SEARCH
+메모해 둬	MEMO
+아침 여덟 시에 택배 받기 알람 추가~	TODO_ADD
+장보기할일추가	TODO_ADD
+어 이건메메모야~	MEMO
+아 그 아이 슥제 메모해줘	MEMO
+2번 삭제헤줘	TODO_CMD
+전기차 보저금알려줘	SEARCH
+음 남은개수알려줘	TODO_CMD
+구글에 영어 단어 쳐줘	SEARCH
+내일에 차량 점검 추가해줘	TODO_ADD
+피자집한테 전화해줄래	CALL
+매일 네 시 반에 전기요금 내기 넣어 둬	TODO_ADD
+네 번역기 켜줘	OPEN_APP
+내일 3시 매주 목요일 회의.	TODO_ADD
+원장님할테연결해줘.	CALL
+내이버 검색해줘	SEARCH
+금요일에 미팅 추가해줘.	TODO_ADD
+전화열어봐	OPEN_APP
+김치찌개레시피 위치 찾아줘	SEARCH
+운동하기 리마인더 설정해줘?	TODO_ADD
+택배 받기 챙챙기기 추가	TODO_ADD
+부산날씨검색	SEARCH
+이모 존화걸어	CALL
+모레에 회의 추가해줘	TODO_ADD
+지연한테 전화 좀 걸어줘!	CALL
+아홉 시에 우산 챙기기 알람 추가	TODO_ADD
+항공권 검색	SEARCH
+유튜브뮤직실행시켜줘	OPEN_APP
+시계 실행시켜줘~	OPEN_APP
+트위치 앱 열어줘	OPEN_APP
+어 배달의민족 켜줘	OPEN_APP
+9번 삭제해줘	TODO_CMD
+댜음	TODO_CMD
+내유튜브뮤직켜줘	OPEN_APP
+구글실행시켜줘!	OPEN_APP
+학원 데리러 가기 넣어줘	TODO_ADD
+어 보험 갱신하기 추가해줘	TODO_ADD
+내 다음 켜줘.	OPEN_APP
+제일 위러 올려줘	TODO_CMD
+일정 열어 줘	OPEN_APP
+파일 좀 켜	OPEN_APP
+요즘자취요리뉴스찾아줘	SEARCH
+저기 기차표 어떻게 하는지 찾아봐	SEARCH
+서을날씨알려줘	SEARCH
+메모 남겨줘?	MEMO
+방금 한한 말 메모해줘	MEMO
+은행한테전화좀해줘	CALL
+어 생일 선물 사기 잊지 않게 추가해줘	TODO_ADD
+저기 아이 키 크늘 법 검색해줘	SEARCH
+약속 장소적어 놔놔	MEMO
+목롴비워줘	TODO_CMD
+근처약국위치찾아줘	SEARCH
+아 그 메모해 둬	MEMO
+캬메라실행해줘	OPEN_APP
+네이버에서 부산 날씨 찾아줘	SEARCH
+원장님한테 전화해 줘	CALL
+7번완료처리	TODO_CMD
+근처 강아지 사진 찾아줘	SEARCH
+자취 요리 알려줘	SEARCH
+멘처음으로	TODO_CMD
+타이머시작.	TODO_CMD
+삼촌에게 존화	CALL
+다음에서 김치찌개 레시피좀 찾아봐	SEARCH
+어 주차장얼마인지좀찾아줘	SEARCH
+내일아홉시에저녁약속잡아줘?	TODO_ADD
+인스 검색해줘	SEARCH
+오늘본 영화 라고 메모해	MEMO
+어 상태 확	TODO_CMD
+10시 30분에 병원 예약하기 알람 추가~	TODO_ADD
+아이 숙제 메모 좀좀 해줘	MEMO
+매일 네 시 반에 생일 선물 사기 넣어 둬	TODO_ADD
+12월 5일 미팅등록	TODO_ADD
+중고차 시세 찾아줄래	SEARCH
+어 동생로 연결해줘	CALL
+저기 다지지워줘	TODO_CMD
+메시지켜	OPEN_APP
+인터넷에서 서울 날씨 검색	SEARCH
+중요한 전전화번호 적어 놔	MEMO
+아들전화걸어줘	CALL
+인스타에서 축구 경기 결과 좀 찾아봐	SEARCH
+1345할테 전화 좀 걸어줘	CALL
+샤장님한테 콜	CALL
+그줄삭제해줘.	TODO_CMD
+음 내일 3시 매주 목요일 회의	TODO_ADD
+보험 갱실하기 해야 하니까 꼭 추가해	TODO_ADD
+어 네 시 반에 면접 준비하기 알람 추가	TODO_ADD
+은햏로 연결해줘	CALL
+6 완료 처리	TODO_CMD
+설거지하기해야되니까챙겨줘	TODO_ADD
+저기 메모해놔	MEMO
+1벌완료 처리	TODO_CMD
+수리 기사 번호라고 메모해	MEMO
+인터넷에서 자취 요리 검색	SEARCH
+생각난 고적어놔	MEMO
+근처 자취요리 찾아줘	SEARCH
+축구경기결과위치찾아줘	SEARCH
+소방서한테 전화 좀 해줘	CALL
+비워워줘	TODO_CMD
+화해줘	CALL
+내일 10시 30분에 미팅 잡아줘	TODO_ADD
+아 그 면접 준비하기 잊지말고 챙겨줘	TODO_ADD
+지도 띄워줘!	OPEN_APP
+전기차보조금 검색해줘	SEARCH
+다음에서회사근처식당검색해줘	SEARCH
+남은 거 뭐	TODO_CMD
+음 강아지사진검색해줘	SEARCH
+메모김대리호	MEMO
+휴대폰에있는 다음 열어줘	OPEN_APP
+홍삼삼 가격 어떻게 하는지 찾아봐	SEARCH
+내일 회의는 세 시 라고 메모해?	MEMO
+약속 장소적어둬	MEMO
+샇태 확인~	TODO_CMD
+이번 주말에 발표추가해줘	TODO_ADD
+집에 사야 할 것 적어 놔?	MEMO
+어늘 할 일 뭐 있어	TODO_CMD
+어 메모해줘	MEMO
+지금 바로 1345한테 전화해	CALL
+청소하기리마인더설정해줘	TODO_ADD
+페이지 넘겨!	TODO_CMD
+취소해	TODO_CMD
+검섹해줘	SEARCH
+타이머 꺼꺼줘	TODO_CMD
+야이숙제라고메모해	MEMO
+다음에서 고양이영상 좀 찾야봐!	SEARCH
+아이 키 크는 법 정버 좀 더 찾아줘	SEARCH
+생각난거 적적어놔	MEMO
+쓰레레기 버리기 해야 되니까 챙겨줘	TODO_ADD
+집에 사야 할 것 라고메모해	MEMO
+음 타이머 꺼줘	TODO_CMD
+항공권 알려줘	SEARCH
+생일 선물 후보 메모해줘줘	MEMO
+페이스북켜	OPEN_APP
+전기요금 내기 추가해줘	TODO_ADD
+저기 운동햐기할일추가	TODO_ADD
+전화 좀 열어봐	OPEN_APP
+서울 날씨 위치 찾아줘~	SEARCH
+생일선물사기잊지않게추가해줘	TODO_ADD
+카카오톡좁켜줘	OPEN_APP
+내일 저녁 일곱 시애 상담 넣어줘~	TODO_ADD
+카카오톡 실행시켜줘	OPEN_APP
+근처 약국좀 찾아봐	SEARCH
+회의 아이디어 라고 메모해해	MEMO
+오늘 본 옇화 적어둬!	MEMO
+서연한태 콜	CALL
+수리 기사 호메모 좀 해줘!	MEMO
+전기요금 내기 추가 좀 해줘!	TODO_ADD
+다음 달3일 두 시 면접 일정 추가	TODO_ADD
+유튜브에소 축구 경기 결과 좀 찾아봐	SEARCH
+타이머몸춰줘!	TODO_CMD
+중거차 시세 찾아줘	SEARCH
+세 시에 청소하기 알람 추가	TODO_ADD
+구글에 로또 번호쳐줘	SEARCH
+남을 거뭐야	TODO_CMD
+메모해 놔놔!	MEMO
+차세차하기등록해줘	TODO_ADD
+존부 지워	TODO_CMD
+와이프한테 전화 걸어줘	CALL
+인스타에서 강아지 사진 찾아줘	SEARCH
+계산기 열어줘	OPEN_APP
+밯금 말한 거 적어둬~	MEMO
+음 네이버 켜줘	OPEN_APP
+메해 놔	MEMO
+4번항목지워	TODO_CMD
+아 그 고양이영상 알려줘	SEARCH
+메모점해줘	MEMO
+검색해줘~	SEARCH
+근처 축구 경기 결과 찿아줘	SEARCH
+다음 주 월요일 저녁 일곱 시 교육 일 추가	TODO_ADD
+위로올려줘줘	TODO_CMD
+시계띄워줘	OPEN_APP
+피자집에게 전화 좀	CALL
+방금한말메모해줘!	MEMO
+적어놔놔	MEMO
+1번 항목지워	TODO_CMD
+캘린더 켜	OPEN_APP
+4번 제해줘	TODO_CMD
+다음에서 비트코인 시세 좀 찾아봐	SEARCH
+웹툰열어줘	OPEN_APP
+문자 켜	OPEN_APP
+중요한 전화번호 메모 좀 해줘	MEMO
+쓰레기버리기해야하니까꼭추가해	TODO_ADD
+매주금요일3시치과예약츠가	TODO_ADD
+내일 10시 30분에 발표 잡아줘	TODO_ADD
+음 5번삭제해줘	TODO_CMD
+숙제검사하기추가해줘	TODO_ADD
+핸드폰네이버지도열어줘	OPEN_APP
+약먹기추해줘	TODO_ADD
+두 시에 저녁 약속 잡아줘	TODO_ADD
+매모해놔!	MEMO
+구글글열어줘	OPEN_APP
+유튜브뮤직좀켜줘	OPEN_APP
+중고 시세 검색 좀 해줘	SEARCH
+다음?	TODO_CMD
+일점심 열두 시 상담 일정 추가	TODO_ADD
+축구경기결과검색	SEARCH
+2번 항목 지워	TODO_CMD
+어 세탁소에게 전화 좀	CALL
+생각난 거 적오놔	MEMO
+이비인후과 전화걸어줘	CALL
+젘어줘!	MEMO
+설거지하기 추가 좀 해줘	TODO_ADD
+8번완료처리	TODO_CMD
+맨처음으로	TODO_CMD
+음열어줘~	OPEN_APP
+구글에기차표 쳐줘	SEARCH
+운동하기 리마인더 설정해줘!	TODO_ADD
+서울 날씨검색해줘	SEARCH
+스포티파이 열어 줘.	OPEN_APP
+오늘 한일 적어둬	MEMO
+트위치 연어줘	OPEN_APP
+택배 받기목록에 넣어놔	TODO_ADD
+홍삼가격위치찾아줘	SEARCH
+구급대한테전화 좀	CALL
+다음 주 월요일 저녁 일곱 시 저녁 약속 있다고 등록해줘	TODO_ADD
+내 계산기 켜줘	OPEN_APP
+달러 환율 알려줘	SEARCH
+갤러리 열어!	OPEN_APP
+음 서울 날씨 아줄래	SEARCH
+타이머 지	TODO_CMD
+오늘 할 일 적어둬	MEMO
+아이 슥제 적어 놔	MEMO
+끝났어?	TODO_CMD
+약국한테 전화 한 통 해줘	CALL
+동탄 맛집 좀찾아봐	SEARCH
+음 여섯 시에 회의 잡아줘	TODO_ADD
+쿠팡에서비트코인시세찾아줘	SEARCH
+맨 아래로로	TODO_CMD
+생일 설물 사기 해야 되니까 챙겨줘	TODO_ADD
+방금 말한거 적어둬!	MEMO
+몇 개 남았는지 알려줘?	TODO_CMD
+맨 위로?	TODO_CMD
+방금 한 말 모해줘?	MEMO
+전화 걸오줘.	CALL
+부산날씨검색좀해줘	SEARCH
+타이머꺼줘?	TODO_CMD
+중고차차시세정보좀더찾아줘!	SEARCH
+병원예약하기목록에넣어놔	TODO_ADD
+휴대폰에있는유튜브뮤직열어줘	OPEN_APP
+다음검색해줘	SEARCH
+저기 방금한말메모해줘	MEMO
+부산날씨좀찾아봐	SEARCH
+근처 약국 위치 찾아줘.	SEARCH
+인스타에서 기차표 찾아줘	SEARCH
+빨래하기해야하니까꼭추가해!	TODO_ADD
+중요한 전화번호 적오둬	MEMO
+요즘 자취요리 뉴스 찾아줘	SEARCH
+적어줘	MEMO
+약속 장소 라고 메모해	MEMO
+그거지	TODO_CMD
+메모해줘~	MEMO
+몇몇 개 남았는지 알려줘	TODO_CMD
+김 대리 번호 메모 좀 해줘!	MEMO
+완료로뱌꿔줘	TODO_CMD
+우산 챙기기 챟기기 추가	TODO_ADD
+핸드폴으로 엄마한테 전화해줘	CALL
+장인어른한테 전화걸어	CALL
+보험 갱신하기 넣어줘	TODO_ADD
+두 시에 면접 잡아줘	TODO_ADD
+생일 선물 사기 할 일 추가.	TODO_ADD
+부동산한테 전화 한 통 해줘	CALL
+쿠팡에서비트코인 시세 찾아줘	SEARCH
+먹록 비워줘	TODO_CMD
+4번지워줘	TODO_CMD
+김 대리 번호 메모 좀 해줘줘	MEMO
+김 대리 번호 적오둬	MEMO
+저기 타이머 시작	TODO_CMD
+장보기챙기기 추가	TODO_ADD
+김치찌개 레시피정보 좀 더 찾아줘	SEARCH
+오늘 저녁 치과 예약 등록	TODO_ADD
+지금몇게야	TODO_CMD
+김부장로전화해줘	CALL
+팀장님한테 전화해즐래	CALL
+어 운동동하기 목록에 넣어놔	TODO_ADD
+남은 거 알료줘	TODO_CMD
+줌 연어 줘	OPEN_APP
+저기 헨드폰 트위치 열어줘	OPEN_APP
+장 본 것 적어둬~	MEMO
+지금 바로 혛한테 전화해	CALL
+번호장모님러걸어줘	CALL
+내 계산기 켜줘~	OPEN_APP
+남은 항목 알려줘.	TODO_CMD
+회의 아이디어적어 놔	MEMO
+이사장님에게 전화해	CALL
+서연한테 전화해주세요	CALL
+김 대리 번 라고 메모해	MEMO
+약국 들르기 리마인더 설정해줘	TODO_ADD
+삼촌한테전화좀헤줘	CALL
+숙제 검사하기 넣어줘	TODO_ADD
+그 줄 삭제해줘?	TODO_CMD
+이사장님한테전화좀해줘	CALL
+중국집한테콜해줘	CALL
+동탄 맛집 검색해줘	SEARCH
+일터넷에서기차표 검색	SEARCH
+자동차 검사 받기 리마인더 설정해줘	TODO_ADD
+숙제 검사하 잊지 않게 추가해줘	TODO_ADD
+쿠팡에서 전기차 보조금 검색해줘	SEARCH
+휴대폰에 있는 지도 열어줘	OPEN_APP
+끝!	TODO_CMD
+경찰서한테콜해줘	CALL
+내 웹툰 켜줘	OPEN_APP
+그거 지워!	TODO_CMD
+아 그 타이머꺼줘	TODO_CMD
+금요일 여섯 시 면접 있다고 등록해줘	TODO_ADD
+강아지 사진 알려줘	SEARCH
+메모놔	MEMO
+모해 놔	MEMO
+매일 두 시에 쓰레기 버리기 넣어 둬	TODO_ADD
+동생로연결해줘.	CALL
+배민좀좀켜줘	OPEN_APP
+영어 단어 어떻게 하는지 찾아봐	SEARCH
+구글에 야이 키 크는 법 쳐줘	SEARCH
+아 그 약속 장소 적어 놔.	MEMO
+김 대 번호 메모해줘	MEMO
+남은개스알려줘.	TODO_CMD
+다음달3일차량점검등록	TODO_ADD
+김부장한테 콜	CALL
+팀장님한테 전화좀 걸어줘	CALL
+위러올려줘	TODO_CMD
+이건 메모야!	MEMO
+두 시에 병원 예약하기 알람 추가	TODO_ADD
+아 그 부동산한태 전화해 줘	CALL
+이사장님한테전화해줄래	CALL
+전기차 보조금 위치 찾아줘?	SEARCH
+이비인후과로 연결해줘	CALL
+카메라 실행해줘	OPEN_APP
+다음 주 월요일 점검 등록	TODO_ADD
+통화 연해줘	CALL
+오늘 본 옇화 메모해줘	MEMO
+업마한테콜해줘	CALL
+타타이머멈춰줘~	TODO_CMD
+오늘 한 일 적어둬~	MEMO
+어 차세차하기 등록해줘	TODO_ADD
+현우로 연결해줘!	CALL
+받아 적어줘	MEMO
+맨처음으로!	TODO_CMD
+배달의의민족앱열어줘	OPEN_APP
+그글 좀 열어봐	OPEN_APP
+리인더 면접준비하기	TODO_ADD
+적어줘~	MEMO
+밯금말한 거 적어둬	MEMO
+음 그줄삭제해줘줘	TODO_CMD
+택배 받기 챙기기 추가	TODO_ADD
+택배 받기 등록해줘.	TODO_ADD
+집에사야 할 것 메모해줘	MEMO
+매일 10시 30분에 은행 업무 보기 넣어 둬~	TODO_ADD
+두라이브 켜	OPEN_APP
+회사 근처 식당 찾아줘	SEARCH
+속보뉴스 찾아줘	SEARCH
+영오 단어 정보 좀 더 찾아줘	SEARCH
+번호 경찰서로 걸어줘	CALL
+메모 생일 선물후보	MEMO
+쓰레기 버리기 추가 좀 해줘	TODO_ADD
+모레 여섯 시에 차량 점겁 넣어줘	TODO_ADD
+본호준호로 걸어줘	CALL
+넷플릭스켜줘~	OPEN_APP
+관리사무소에게 전화해	CALL
+자동차 검사 받기 추가 좀 해줘	TODO_ADD
+메모해 둬!	MEMO
+휴대폰에 있는 지도열어줘	OPEN_APP
+이전 페이지지~	TODO_CMD
+부산 날씨 얼마인지좀 찾아줘	SEARCH
+적어어줘?	MEMO
+끝~	TODO_CMD
+방금 한 말 메모해줘?	MEMO
+다음에서강아지사진찾아줘	SEARCH
+저기 쿠팡 욜어 줘	OPEN_APP
+서울 날씨 검색 좀 해줘	SEARCH
+이건메모야야	MEMO
+그고 지워	TODO_CMD
+비트코인 시세찾아줄래	SEARCH
+삼촌에게전화	CALL
+장 본 것 적어놔	MEMO
+고앙이 영상 알려줘	SEARCH
+129한테절화해줘	CALL
+동생로 연결해줘	CALL
+할머니에게 전화해	CALL
+논문어떻게하는지찾아봐	SEARCH
+어 숙제 검사하기 해야 하니까 꼭 추가해	TODO_ADD
+제인위로올려줘	TODO_CMD
+핸드폰 캘린더 열어줘?	OPEN_APP
+1번 완료 처리리	TODO_CMD
+음 오늘 한 일 적둬	MEMO
+숙제 검사하기지 않게 추가해줘	TODO_ADD
+네일 아침 여덟 시 약속 있다고 등록해줘	TODO_ADD
+아내에게 전화	CALL
+유튜브뮤직좀 켜줘	OPEN_APP
+맨 아래로	TODO_CMD
+112에게 전화 좀	CALL
+토토스 좀 켜줘	OPEN_APP
+타이머꼬줘	TODO_CMD
+딸에게 전화 좀좀	CALL
+메모 오늘본 영화	MEMO
+은행한테 전화해줘	CALL
+파일열어	OPEN_APP
+내 크롬 켜줘	OPEN_APP
+계산기앱열어줘	OPEN_APP
+리리마인더면접준비하기	TODO_ADD
+메머 중요한 전화번호	MEMO
+전기차차보조금검색좀해줘	SEARCH
+맨 위로	TODO_CMD
+고양이영상 찾줘	SEARCH
+핸드폰으로 서연한테 전화해줘	CALL
+이전 페이지~	TODO_CMD
+일 선물 후보 라고 메모해	MEMO
+지금 묯 개야	TODO_CMD
+병원한테전화걸어	CALL
+매주월요일 아침 여덟 시 점검 추가	TODO_ADD
+저기 크롬실행시켜줘	OPEN_APP
+네이버열어	OPEN_APP
+지급 몇 개야	TODO_CMD
+집에사야 할 것 메모 좀 해줘	MEMO
+약국 들르기 잊지 말고챙겨줘	TODO_ADD
+핸드폰 계산기 열어줘	OPEN_APP
+홍삼 가곀 위치 찾아줘	SEARCH
+핼드폰 트위치 열어줘?	OPEN_APP
+방금말말한거적어둬	MEMO
+핸드폰 당근마켓 열어줘	OPEN_APP
+장 본 것것 라고 메모해	MEMO
+핸드폰으로 경찰서한테 전화해줘	CALL
+딸한테 전화 좀 걸어줘	CALL
+민수한테 콜?	CALL
+스포티파이열어	OPEN_APP
+김치찌개레시피검색	SEARCH
+위로 올려줘줘	TODO_CMD
+요즘김치찌개 레시피 뉴스 찾아줘	SEARCH
+이모한테 전화 걸오	CALL
+이번 주 금요일 저녁 일곱 시 저녁 약속 있다고 등록해줘	TODO_ADD
+논문 알려줘	SEARCH
+장 것 적어둬	MEMO
+타이머정지	TODO_CMD
+맨 아래로~	TODO_CMD
+최실장전화걸어줘?	CALL
+김 대리 번허 적어 놔	MEMO
+청소하기 등록해줘	TODO_ADD
+그글에 자취 요리 쳐줘	SEARCH
+매일 점심 열두 시에 보험 갱신하기 넣어 둬	TODO_ADD
+유튜브뮤짘 앱열어줘	OPEN_APP
+번허 형로 걸어줘	CALL
+엄마한테 화 좀 해줘	CALL
+카카오톡 실해줘	OPEN_APP
+8번 왈료 처리	TODO_CMD
+휴대펀에 있는 토스 열어줘	OPEN_APP
+네이버지도켜	OPEN_APP
+어 엄마한테 전화 한 통 해줘	CALL
+음 방금 말한 거 적어둬	MEMO
+이전전페이지	TODO_CMD
+이번 주 금요일 여섯 시 병원 진료 일정 추가	TODO_ADD
+요즘홍삼가격뉴스찾아줘	SEARCH
+탸이머 멈춰줘	TODO_CMD
+오늘 한 일 적어둬	MEMO
+병원 예약하기추가 좀 해줘~	TODO_ADD
+다시시 시작~	TODO_CMD
+이번주말에상담추갸해줘	TODO_ADD
+장보기등록록해줘~	TODO_ADD
+계산기 켜줘!	OPEN_APP
+동탄 맛집검색해줘	SEARCH
+청소하기 목록에 넣어놔	TODO_ADD
+병원햔테 콜	CALL
+트위치좀열어봐	OPEN_APP
+장본것메모헤줘	MEMO
+서울 날씨 찾아줘	SEARCH
+샣각난 거 적어놔	MEMO
+내일 점심 열두 시에 발표넣어줘	TODO_ADD
+오늘저녁에회의추가해줘	TODO_ADD
+기차표얼마인지 좀 찾아줘	SEARCH
+어 내일 회의는 시 라고 메모해	MEMO
+방금금 한 말 메모해줘	MEMO
+강아지사진정보좀더찾아줘	SEARCH
+구급데한테전화걸어줘	CALL
+오늘 한 일 적어둬!	MEMO
+메모 차량점검일	MEMO
+이사장님한테전화바람	CALL
+매주 월요일 네 시반 치과 예약 추가	TODO_ADD
+시계 좀켜줘	OPEN_APP
+맨초음으로	TODO_CMD
+다다시시작	TODO_CMD
+주차장정보 좀 더 찾아줘	SEARCH
+카카오맵실행해줘	OPEN_APP
+약속장소메모해줘	MEMO
+내일 네 시 반 면접 잡아줘	TODO_ADD
+내일 여섯시 저녁 약속 일정 추가	TODO_ADD
+캘린더켜	OPEN_APP
+방금한말메모해줘	MEMO
+6번 삭제해해줘	TODO_CMD
+오늘 한 일 뭐 있어	TODO_CMD
+방금한말매모해줘	MEMO
+김치찌개 레시피 좀 찾아봐?	SEARCH
+어 메모 오늘 본영화	MEMO
+약약국한테급하게전화해줘	CALL
+저기 긴급 전화걸어줘	CALL
+저녁 일곱 시에 저녁 약속 잡아줘	TODO_ADD
+음 지금몇개아	TODO_CMD
+알람 실행해줘.	OPEN_APP
+어 김대리번호적어둬!	MEMO
+항공권 찾아줘	SEARCH
+넷플릭스 좁 열어봐	OPEN_APP
+모 좀해줘	MEMO
+1345햔테 전화해 줘	CALL
+지연 전화 걸어줘	CALL
+수진한테전화해주세요	CALL
+핸드폰으로 카센터한테전화해줘	CALL
+중국집로화	CALL
+유튜브켜줘	OPEN_APP
+핸드폰 설정 열오줘	OPEN_APP
+방금말햔거적어둬	MEMO
+김치찌개 레시피 어떻게 하는지 찾아봐	SEARCH
+차키위치젘어놔	MEMO
+카카카오톡열어	OPEN_APP
+상태확일	TODO_CMD
+인스타그램 띄워줘	OPEN_APP
+구글에 서울 날 쳐줘	SEARCH
+타이머꺼줘~	TODO_CMD
+현우한테콜해줘	CALL
+디스코드켜~	OPEN_APP
+은행비밀번호힌트라고메모해	MEMO
+아들로 전화	CALL
+다음 앱 열어줘	OPEN_APP
+차키위치메모좀해줘	MEMO
+부동산에게전화해	CALL
+금요일두시약속있다고등록해줘	TODO_ADD
+전기요금내기해야하니까꼭추가해	TODO_ADD
+배민 켜	OPEN_APP
+생일 선물 후보 라고 메모해!	MEMO
+남을항목알려줘	TODO_CMD
+유튜브에서 기차표 좀 찾아봐	SEARCH
+배달의밀족열어 줘	OPEN_APP
+배달의민족 열어	OPEN_APP
+어 근처 약국검색해줘	SEARCH
+자동차 검사 받기 추가줘	TODO_ADD
+갤러리좀 열어봐	OPEN_APP
+저기 고양이 영상 언마인지 좀 찾아줘	SEARCH
+완려로 바꿔줘	TODO_CMD
+수리기사번호라고메모해	MEMO
+남은거 뭐야	TODO_CMD
+생일 선물 사기 목록에넣어놔	TODO_ADD
+지금바로 이사장님한테 전화해	CALL
+핸드폰 스포티파이열어줘	OPEN_APP
+아이 숙제메모 좀 해줘	MEMO
+아침 여덟 시에 장보기 알람 추가	TODO_ADD
+캘린더 열어줘!	OPEN_APP
+크롬 좀 열오봐	OPEN_APP
+이사장닙한테 전화 걸어~	CALL
+멜론좀 켜줘	OPEN_APP
+파일띄워줘	OPEN_APP
+일 3시 매주 목요일 회의	TODO_ADD
+병원한테컬	CALL
+어 논문색	SEARCH
+5번삭재해줘!	TODO_CMD
+리마인더 운하기?	TODO_ADD
+리마인더 숙제검사하기	TODO_ADD
+기롴해줘	MEMO
+음 아이 숙제 적어 놔	MEMO
+메시지앱열어줘	OPEN_APP
+중고차 시세 검샠 좀 해줘	SEARCH
+아내한테 전 걸어	CALL
+매일 10시 30분에 약먹기 넣어 둬	TODO_ADD
+네이버지도앱열어줘	OPEN_APP
+맨 위로~	TODO_CMD
+딸한테전화좀해	CALL
+인터넸에서 김치찌개 레시피 검색	SEARCH
+소방서한테 급햐게 전화해줘	CALL
+카메라 켜	OPEN_APP
+남 항목 알려줘	TODO_CMD
+차 세차하기 추가좀 해줘.	TODO_ADD
+피쟈집한테 콜해줘	CALL
+129한테전화 좀 어줘	CALL
+받아적어줘줘	MEMO
+유튜브에서 고양이 영상 검색해줘	SEARCH
+넷플릭스 좀 열어봐	OPEN_APP
+갤러리 앱 열어줘	OPEN_APP
+이머꺼줘~	TODO_CMD
+다음앱열어줘	OPEN_APP
+캘린더열어	OPEN_APP
+김 대리번호 적어 놔	MEMO
+맨 처음우로	TODO_CMD
+갤로리 열어 줘	OPEN_APP
+쿠팡에서 영어 단어 찾아줘	SEARCH
+오늘 본 영화 적어 놔?	MEMO
+빨래하기챙기기추가	TODO_ADD
+방굼 한 말 메모해줘	MEMO
+로또 번호 위치 찾아줘.	SEARCH
+다음에서 속보 뉴스검색해줘	SEARCH
+10시 30분에 면접 잡아줘	TODO_ADD
+생각난거젘어놔	MEMO
+달러환율찾아줄래	SEARCH
+자취 요리정버 좀 더 찾아줘!	SEARCH
+생각난 거적어놔.	MEMO
+카톡 띄워줘	OPEN_APP
+고양이 영상 검색	SEARCH
+넷플릭스열어줘	OPEN_APP
+청소하기 넣어줘	TODO_ADD
+어 다음거 보여줘	TODO_CMD
+이번주금요일에미팅추가해줘	TODO_ADD
+어 보험 갱신하기 리마인더 설정해줘	TODO_ADD
+아이 키 크는 법 찾아줘	SEARCH
+딸 전화 걸어	CALL
+아이 숙제 적어 놔?	MEMO
+아이키크는법얼마인지좀찾아줘	SEARCH
+서울날씨 검색 좀 해줘	SEARCH
+핸드폰 페이수북 열어줘	OPEN_APP
+오늘 본 옇화 라고 메모해	MEMO
+전기요금 내기 잊지 말고 챙겨줘	TODO_ADD
+파일쿄줘	OPEN_APP
+멜론실행해줘~	OPEN_APP
+1번항목지워	TODO_CMD
+3시에 우산 챙기기 알럄 추가	TODO_ADD
+10시30분에차량점검잡아줘	TODO_ADD
+모레저녁일곱시상담있다고등록해줘	TODO_ADD
+네이버에서 주차장 좀 찾아봐	SEARCH
+축구 경기 결과 얼마인지 좀 찾아줘	SEARCH
+이번 주말에 차량 점검 추가해줘	TODO_ADD
+배민좀켜줘	OPEN_APP
+처기화	TODO_CMD
+매주 토요일 새 시 저녁 약속 추가	TODO_ADD
+내일세시에미팅잡아줘	TODO_ADD
+로또번호얼마인지좀찾아줘	SEARCH
+메머해놔	MEMO
+먹록보여줘	TODO_CMD
+딸전화걸어	CALL
+얔국 들르기 해야 되니까 챙겨줘	TODO_ADD
+오늘 한 일 적어	MEMO
+동하기챙기기 추가	TODO_ADD
+구글에서 달러 환율 검색해줘	SEARCH
+점심 열두 시에 쓰레기 버리기 알람 추가	TODO_ADD
+오늘 본 영화 라고 매모해	MEMO
+쿠퍙 검색해줘	SEARCH
+119한테 전화 좀	CALL
+보헙 갱신하기 추가해줘	TODO_ADD
+메해줘~	MEMO
+생일 선물후보 라고 메모해	MEMO
+핸드폰갤러리열어줘	OPEN_APP
+스포티파이 켜줘	OPEN_APP
+남은 항먹 알려줘	TODO_CMD
+오는 본 영화 라고 메모해	MEMO
+4번삭제해줘~	TODO_CMD
+캘린더켜줘	OPEN_APP
+음 기록해줘	MEMO
+아 그 3번 항목 지워	TODO_CMD
+카카오톡 열어 줘	OPEN_APP
+학원 데리러 가기 한 일 추가	TODO_ADD
+최실장 전화 걸어	CALL
+줌 열어 줘	OPEN_APP
+전화 열오줘	OPEN_APP
+목록보여줘~	TODO_CMD
+장 볼 것 메모 좀 해줘	MEMO
+저기 상태 확인	TODO_CMD
+동탄 맛집 검색 좀 해줘	SEARCH
+받야 적어줘	MEMO
+아 그 동생로연결해줘	CALL
+리마인더 약국 들르기	TODO_ADD
+아 그 검해줘	SEARCH
+전화실행시켜줘	OPEN_APP
+유튜브뮤직 열어줘	OPEN_APP
+휴대폰에 있는 시계 열어줘	OPEN_APP
+디스코드띄워줘	OPEN_APP
+남은 알려줘	TODO_CMD
+이건 메야	MEMO
+내다음 켜줘	OPEN_APP
+인터넷에서 근처 약국 검색색	SEARCH
+인스타 열어	OPEN_APP
+목록 보여줘.	TODO_CMD
+카톡켜줘	OPEN_APP
+129한테전화걸어줘!	CALL
+체크해줘?	TODO_CMD
+어 소방서한테 전화 한 통 헤줘	CALL
+몇 개 납았는지 알려줘	TODO_CMD
+음 보험 갱신하기 잊지 말고 챙겨줘	TODO_ADD
+매주 금요일 점심 열두 시 병원 진료 추가	TODO_ADD
+관리사무소한테전화걸어	CALL
+보보험갱신하기넣어줘	TODO_ADD
+딸 전화 걸어줘	CALL
+핸드폰 웹툰 열어줘	OPEN_APP
+멜론앰열어줘	OPEN_APP
+이번주말 아홉 시에 상담 넣어줘	TODO_ADD
+이번주말점검등록	TODO_ADD
+완료	TODO_CMD
+파일 앱 열오줘	OPEN_APP
+토스 앱 열어어줘	OPEN_APP
+어늘 한 일적어둬	MEMO
+부동산한테 콜해줘	CALL
+내일회의는세시매모해줘	MEMO
+민수에게 전화	CALL
+보험 갱신하기 해아 되니까 챙겨줘	TODO_ADD
+아이숙제적어놔	MEMO
+아 그 목록 비워줘	TODO_CMD
+생일선물사기추가해줘	TODO_ADD
+1345한테전화해주세요	CALL
+생일선물사기할일추가	TODO_ADD
+메모 좀 해해줘	MEMO
+인스타겁색해줘	SEARCH
+휴대폰에있는계산기열어줘	OPEN_APP
+어 점심 열드 시에 발표 잡아줘	TODO_ADD
+이 메모야	MEMO
+장보기 리마인더 설정해줘	TODO_ADD
+번호 사장님로 걸어줘	CALL
+이번주금요일점심열두시교육있다고등록해줘	TODO_ADD
+집에 사야 할 것 매모 좀 해줘	MEMO
+음 아이 키 크는법 정보 좀 더 찾아줘	SEARCH
+쿠팡에서항공권찾아줘	SEARCH
+스포티파이이 켜줘	OPEN_APP
+계산기띄워줘	OPEN_APP
+약국한테콜해줘	CALL
+자취 요리 알려줘!	SEARCH
+어 비줘	TODO_CMD
+네이버지도 열어줘~	OPEN_APP
+할머니한테전화바람	CALL
+체해줘?	TODO_CMD
+매일 점심 열두 시에 면접 준비하기 넣어 둬	TODO_ADD
+일정좀열어봐	OPEN_APP
+다음 주 월요일치과 예얔 등록	TODO_ADD
+제일위로 온려줘	TODO_CMD
+부산 날씨 어떻게 하는지 찾아봐	SEARCH
+음 병원 예약하기 해야 하니까 꼭 추가해	TODO_ADD
+차 키 위치 메모해줘	MEMO
+집에사야할것메모좀해줘	MEMO
+카메라 좀 열어	OPEN_APP
+어 전화해줘	CALL
+학원 데리러 가기 해야 되니까 챙겨줘	TODO_ADD
+김치찌개 레시피 정보 좀 더 찾아줘	SEARCH
+크롬 켜	OPEN_APP
+차 키 위치적어 놔	MEMO
+회의 아이디어적어 놔?	MEMO
+속보 뉴스 위치 찾아줘	SEARCH
+휴대폰에는페이스북열어줘	OPEN_APP
+로 올려줘	TODO_CMD
+근처 비트코인 시세 찾아줘?	SEARCH
+자취 요리 좀 찾아봐~	SEARCH
+메머 장 본 것	MEMO
+타머멈춰줘	TODO_CMD
+번역기쿄줘.	OPEN_APP
+박과장 전화 걸어줘	CALL
+강아지 사진찾아줄래	SEARCH
+카톡열어줘	OPEN_APP
+차 키 위치 라고 메모해~	MEMO
+메모약속장소	MEMO
+민수한테 전화해주세여	CALL
+남을거알려줘.	TODO_CMD
+메모아이 숙제	MEMO
+로또번호좀찾아봐	SEARCH
+전기요금내기잊지말고챙겨줘	TODO_ADD
+악국로연결해줘	CALL
+112로 연연결해줘	CALL
+인스타 좀 열어봐	OPEN_APP
+이건 메모야~	MEMO
+미영한테 전화해주세요	CALL
+할머니한테전화해주세요	CALL
+오늘 저녁 여섯 시 상담 있다고 등록해줘.	TODO_ADD
+아이키 크는 법 검색해줘	SEARCH
+아 그 다음 앱 열어줘	OPEN_APP
+내인 네 시 반에 저녁 약속 잡아줘	TODO_ADD
+생일 선물후보 적어 놔	MEMO
+당근마켓 켜줘	OPEN_APP
+박과장로 연결해줘~	CALL
+디디스코드켜	OPEN_APP
+중고차 시세 좀 찾아봐	SEARCH
+녁 일곱 시에 차량 점검 잡아줘	TODO_ADD
+타이머 꺼줘?	TODO_CMD
+저기 집에 사야 할 것 적어둬	MEMO
+배달의민족 켜줘	OPEN_APP
+일일정띄워줘	OPEN_APP
+어 웹툰 실행시켜줘	OPEN_APP
+박과장에게 전화해	CALL
+12월 5일에 약속 추추가해줘.	TODO_ADD
+타이머꺼줘.	TODO_CMD
+방급 말한 거 적어둬	MEMO
+메 좀해줘	MEMO
+설정 좀 열어봐!	OPEN_APP
+구글에서홍삼 가격 좀 찾찾아봐	SEARCH
+음 아내에게전화좀~	CALL
+머레 저녁 일곱 시 미팅 일정 추가	TODO_ADD
+4 항목 지워	TODO_CMD
+어 내페이스북켜줘	OPEN_APP
+쿠팡에서서 논문 검색해줘	SEARCH
+회의 아이디어 적어 놔	MEMO
+뱓아적어줘	MEMO
+구급대한테 급하게전화해줘	CALL
+카센터한테전화어줘	CALL
+디스코드 좀 열어봐	OPEN_APP
+휴대폰에 있는 인스타그램 욜어줘	OPEN_APP
+트위치 띄워줘	OPEN_APP
+로또 번호 위치찾아줘	SEARCH
+찰서한테 전화 한 통 해줘	CALL
+설거지하기 추가좀 해줘	TODO_ADD
+계산기열어줘!	OPEN_APP
+요즘 강아지 사진 뉴스 찾아줘	SEARCH
+핸드폰 절화 열어줘	OPEN_APP
+저기 핸드폰 배민 열어줘	OPEN_APP
+오늘 본영화 라고 메모해	MEMO
+고양이영위치찾아줘	SEARCH
+소방서한테전화좀해줘	CALL
+오늘 저녁교육 등록	TODO_ADD
+중요한전화번호적오놔	MEMO
+이건모야	MEMO
+숙제 검사하기 할 일 추가	TODO_ADD
+파일 켜	OPEN_APP
+쿠팡에서 김치찌개 레시피 검색해줘	SEARCH
+현우로 연결해줘	CALL
+카센터한테 전화 걸어	CALL
+음 적어놔	MEMO
+맨처음으로?	TODO_CMD
+회사 근처 식당 정보 좀 더 찾아줘	SEARCH
+생각난 거 어놔	MEMO
+1345한테 절화 걸어줘	CALL
+모레 두 시에 저녘 약속 넣어줘	TODO_ADD
+전기차보조금 검색	SEARCH
+오늘 본 영화 메모 좀 해줘.	MEMO
+인스타 곰색해줘	SEARCH
+매일 네 시 반에 병원 예약하기넣어 둬	TODO_ADD
+스리 기사 번호 메모 좀 해줘	MEMO
+그 항목완료로	TODO_CMD
+1345로 전화해줘	CALL
+핸드폰으로 아들한테 전화해줘	CALL
+최실장한테 전화 좀 해줘	CALL
+비트코인시세좀찾아봐~	SEARCH
+타이머멈춰줘.	TODO_CMD
+쿠팡에서 회사 근처 식당 찾아줘	SEARCH
+아이키크는법위치찾아줘	SEARCH
+이번 주말 네 시 반에 친구 만나기 넣어어줘	TODO_ADD
+내토스켜줘	OPEN_APP
+번호 소방서로 걸어줘?	CALL
+전기요금 내기 해야 되니까 챙겨줘	TODO_ADD
+다지워줘	TODO_CMD
+119로 전화	CALL
+계산기 열어어 줘	OPEN_APP
+그글앱열어줘	OPEN_APP
+아 그 약속 장소 메모해줘	MEMO
+은행 업무 버기 넣어줘	TODO_ADD
+몆개 남았는지 알려줘	TODO_CMD
+다음켜	OPEN_APP
+드라이브 좁 켜줘	OPEN_APP
+5번왈료처리	TODO_CMD
+김부장햔테전화좀해줘	CALL
+병원 예약하기할 일 추가~	TODO_ADD
+카센터로 연결헤줘	CALL
+민수로 전화	CALL
+와이푸로 전화	CALL
+토스 띄워줘	OPEN_APP
+학원 데리러 가기 추가 좀 해줘.	TODO_ADD
+12월 5일점심 열두 시 미팅 있다고 등록해줘	TODO_ADD
+김선생로전화	CALL
+아이 숙제 메모모해줘	MEMO
+카메라 실햏시켜줘	OPEN_APP
+장 본 것 젘어 놔	MEMO
+받아 적어줘~	MEMO
+아홉시에칠구만나기잡아줘	TODO_ADD
+1345에게 전화	CALL
+완료!	TODO_CMD
+아키크는법알려줘	SEARCH
+부동산한테급하게 전화해줘	CALL
+쓰레기 버리기 해야 하니까 꼭 추가해	TODO_ADD
+삼촌에개 전화 좀	CALL
+박과장전화 걸어	CALL
+중국집한테 전화 좀 해줘	CALL
+다음 거 버여줘	TODO_CMD
+최실장한테 전화 걸어	CALL
+생일 선물 후보 적어놔	MEMO
+은행 비밀번호힌투 메모해줘	MEMO
+5번 항목 지워	TODO_CMD
+생각난 거 적어어놔	MEMO
+비트코인 시세 어떻게 하는지 찾아봐	SEARCH
+네이버에서 전기차 보조금 찾아줘	SEARCH
+위 올려줘	TODO_CMD
+몇 개 남았는는지 알려줘	TODO_CMD
+몇 개 남았는지 알료줘	TODO_CMD
+장 본 것라고 메모해	MEMO
+인스타에서 논문 좀 찾아봐	SEARCH
+휴대폰에 있는 인스타 열어줘	OPEN_APP
+오눌 할 일 뭐 있어	TODO_CMD
+약국 들르기 잊지 않게 추가해줘	TODO_ADD
+차량 점검일라고 메모해	MEMO
+3번완료처리!	TODO_CMD
+고양이영상 어떻게 하는지 찾아봐	SEARCH
+맨 처음으러	TODO_CMD
+설정 띄워줘줘	OPEN_APP
+112 전화 걸어	CALL
+매주수요일3시점검추가	TODO_ADD
+5번 삭제해?	TODO_CMD
+어 방금 말한 거 적오둬	MEMO
+다음앱연어줘	OPEN_APP
+4번 완료 처리	TODO_CMD
+페이지넙겨	TODO_CMD
+네이버지도 열어줘	OPEN_APP
+원장님로전화	CALL
+주차장위치찾아줘	SEARCH
+지금 바로 약국한테 전화해	CALL
+김치찌개레시피알려줘	SEARCH
+3번완료 초리	TODO_CMD
+문자좀열어봐	OPEN_APP
+약멐기넣어줘	TODO_ADD
+1번 완료처리	TODO_CMD
+남은 거 알려줘.	TODO_CMD
+핸드폰인스타그램열어줘	OPEN_APP
+아 그 남은거뭐야?	TODO_CMD
+생일 선물 사기 할 일 추가	TODO_ADD
+중고챠 시세 검색해줘	SEARCH
+방금 한 말 메해줘	MEMO
+아이숙제라고매모해	MEMO
+장모님에게 전화	CALL
+메모좀 해해줘	MEMO
+요즘 중고차 시세 뉴스 찾아줘	SEARCH
+지금 바로 할아버지한테 전화해	CALL
+설정 좀 켜줘	OPEN_APP
+수리 기사 번호 적어 놔	MEMO
+박과장한테 급하게전화해줘	CALL
+저기 방금한 말 메모해줘	MEMO
+중국집에게전화좀	CALL
+카톡열어	OPEN_APP
+밯금한말메모해줘	MEMO
+쿠팡에서 축구 경기 결과 찾아줘	SEARCH
+남을 개수 알려줘!	TODO_CMD
+저기 1345한테 전화 좀	CALL
+꿑	TODO_CMD
+구글에 속보 뉴스 쳐줘	SEARCH
+전요금 내기 할 일 추가	TODO_ADD
+아 그 다음음에서근처 약국 검색해줘	SEARCH
+구글 켜	OPEN_APP
+아 그 내 페이스북 켜줘.	OPEN_APP
+어 카메라열어줘	OPEN_APP
+어 휴대폰에 있는 설정정 열어줘	OPEN_APP
+회사 근처 식당 위치찾아줘	SEARCH
+여섯 시에 저뇩 약속 잡아줘	TODO_ADD
+남은 개수 알려줘줘	TODO_CMD
+다음 달 3일 네 시 반 미팅 있다고 등록해줘	TODO_ADD
+웹툰 실행해줘	OPEN_APP
+아 그 1번 지워줘	TODO_CMD
+음 배달의민족실행해줘	OPEN_APP
+타이머 멈춰줘~	TODO_CMD
+병원한태전화좀걸어줘	CALL
+119한태전화걸어	CALL
+중요한 절화번호 라고 메모해	MEMO
+완료로 바꿔꿔줘	TODO_CMD
+중고차 시세알려줘	SEARCH
+장본것적어놔	MEMO
+동생한테콜해줘	CALL
+어 맨 위로	TODO_CMD
+네시반에은행업무보기알람추가	TODO_ADD
+최실장한테전화 좀 해줘	CALL
+메 남겨줘	MEMO
+완료로 바꿔줘~	TODO_CMD
+절부지워	TODO_CMD
+할머니한테 전화뱌람	CALL
+중국집 전화 걸어줘	CALL
+내일 회의는 세 시 족어 놔	MEMO
+박과장한테전화 좀	CALL
+음 냠은 항목알려줘	TODO_CMD
+설젛 켜	OPEN_APP
+리마인더 우산 챙기기	TODO_ADD
+면접 준비하기 추가 좀 헤줘	TODO_ADD
+중국집한테전화해주세요	CALL
+중거차 시세 찾아줄래	SEARCH
+다음 달 3일 3시 미팅 일정 추가	TODO_ADD
+아빠한테 전화해줘	CALL
+빨래하기잊지말고챙겨줘	TODO_ADD
+수리기사번호메모좀줘	MEMO
+구글에홍삼가격쳐줘	SEARCH
+생일선물 사기 해야 하니까 꼭 추가해	TODO_ADD
+그거 지워.	TODO_CMD
+리마인더면접 준비하기	TODO_ADD
+요즘달러환율뉴스찾아줘	SEARCH
+청소하기 잊지말고 챙겨줘	TODO_ADD
+어 내설정 켜줘	OPEN_APP
+달러 환율 찾아줄래!	SEARCH
+메시지 켜줘	OPEN_APP
+7번샥제해줘	TODO_CMD
+서울 날씨찾줄래	SEARCH
+수리기사번호메모헤줘	MEMO
+근처 영어 단어 찾아줘	SEARCH
+휴대폰에있는알람열어줘	OPEN_APP
+유튜브에소서울날씨찾아줘	SEARCH
+인스타에서동탄맛집찾아줘	SEARCH
+내전화켜줘	OPEN_APP
+휴대폰에 있는 전화 열어줘	OPEN_APP
+다음 검색해줘.	SEARCH
+메모 생일선물 후보	MEMO
+아내한테전화해주세요?	CALL
+투위치앱열어줘	OPEN_APP
+네이버에서 기차표 검색해줘.	SEARCH
+제일위러올려줘	TODO_CMD
+동생한테 급하게 전화해줘	CALL
+내일 회의는 세 시 라고메모해	MEMO
+자동차 검사 받기 챙기기 추가	TODO_ADD
+집에 사야 할 것 적어 놔	MEMO
+휴대폰에 있는 카카오맵맵 열어줘	OPEN_APP
+동생한테 콜해줘	CALL
+매일 점심 열두 시에 은행 업무 보기 넣어 둬	TODO_ADD
+내 페이스북켜줘	OPEN_APP
+인스타 실행시켜줘	OPEN_APP
+아 그 내일 네 시 발에저녁 약속 잡아줘	TODO_ADD
+지금 바로 아들한테 전화해	CALL
+김손생한테 전화바람	CALL
+로또 번호알려줘	SEARCH
+동탄맛집좀찾아봐	SEARCH
+설정띄워줘	OPEN_APP
+끝끝났어!	TODO_CMD
+유튜브켜	OPEN_APP
+다음 페이지로~	TODO_CMD
+인스타에서 고양이 영상 좀 찾아봐	SEARCH
+어 생일선물후보적어둬	MEMO
+완려~	TODO_CMD
+페이스북실행해	OPEN_APP
+음 당근마켓 앱 열어줘	OPEN_APP
+남은개수얄려줘	TODO_CMD
+장버기 해야 하니까 꼭 추가해	TODO_ADD
+방금말메모해줘	MEMO
+아들에게 전화	CALL
+남은거 알려줘	TODO_CMD
+설정좀켜줘	OPEN_APP
+저녁일곱시에면접잡아줘	TODO_ADD
+저기 요즘 달러 환율 뉴스 찾야줘	SEARCH
+세탹소로전화해줘	CALL
+다 지워줘.	TODO_CMD
+강아지 사진 어떻게 하눈지 찾아봐	SEARCH
+어 오늘 할 일 뭐 있어	TODO_CMD
+8번 항목 지워?	TODO_CMD
+중요한 전화번허 메모 좀 해줘	MEMO
+퍄일 열어	OPEN_APP
+수리기사 번호 적어 놔	MEMO
+댜음!	TODO_CMD
+은행 비밀번허 힌트 메모 좀 해줘	MEMO
+맨 처음으로	TODO_CMD
+넷플릭스 앱 열어줘	OPEN_APP
+다음페이지로!	TODO_CMD
+아들에게 전화 좀	CALL
+지도 열어 줘?	OPEN_APP
+1345한테 전화한 통 해줘	CALL
+메모해 둬~	MEMO
+매주 토요일 10시 30분 미팅 추가	TODO_ADD
+목롴보여줘	TODO_CMD
+장 본 것 적어둬	MEMO
+다 거보여줘	TODO_CMD
+장본 것 라고 메모해	MEMO
+고양이영상검색해줘~	SEARCH
+할아버지한태 전화해 줘	CALL
+민수전화 걸어	CALL
+번호 미영로 걸오줘	CALL
+내일여섯시에약속잡아줘	TODO_ADD
+사장님로 전화	CALL
+내배달의민족켜줘	OPEN_APP
+약 먹기 해야 하니까 꼭 추갸해	TODO_ADD
+남은고알려줘	TODO_CMD
+택베 받기 넣어줘	TODO_ADD
+차 세차하기 잊지 말고챙겨줘	TODO_ADD
+메모헤 둬	MEMO
+티맵 열어 줘	OPEN_APP
+학원 데리러 가기 추가해줘	TODO_ADD
+매일 10시 30분에 빨래하기 넣어 둬!	TODO_ADD
+다음달3일여섯시에치과예약넣어줘	TODO_ADD
+청소하기 추가해줘	TODO_ADD
+이번 주말 아침 여덟 시 병병원 진료 일정 추가	TODO_ADD
+유튜브열어	OPEN_APP
+중고차시세찾아즐래.	SEARCH
+장모님한테 전화해주세요	CALL
+8번 목 지워!	TODO_CMD
+아 그 오늘 본 영화 적어둬	MEMO
+중고차 시시세 위치 찾아줘	SEARCH
+네이버지도 좀 열어봐	OPEN_APP
+캘린더좀열어봐	OPEN_APP
+제일 위로 올려줘!	TODO_CMD
+네 시 반에 쓰레기 버리기 알람 추가	TODO_ADD
+차 세차하기 추가해줘	TODO_ADD
+내 전화 켜줘	OPEN_APP
+인터넷에서전기차보조금검색	SEARCH
+페이지넘겨겨	TODO_CMD
+고양이영상좀찾아봐	SEARCH
+제일 위로 올료줘	TODO_CMD
+장본것메모해줘~	MEMO
+음 존화 걸어줘	CALL
+방금 말한 거적어둬	MEMO
+휴대폰에 있는 줌 열어줘	OPEN_APP
+메모해놔?	MEMO
+생일 선물 후보 메모헤줘	MEMO
+디스코드 켜줘	OPEN_APP
+내일 세 시 교육 있다고 등록해줘	TODO_ADD
+줗국집 전화 걸어	CALL
+그줄 삭삭제해줘?	TODO_CMD
+저기 오늘 본 영화 적어 놔	MEMO
+항공권 어떻게 하는지 찾아봐	SEARCH
+딸한테연결해줘	CALL
+내일 회의는 세 시 적어둬.	MEMO
+차량 점검일 메모해줘	MEMO
+핸드폰 메모장 열어줘	OPEN_APP
+2번항뫀지워	TODO_CMD
+약국들르기 추가해줘	TODO_ADD
+완료로바꿔줘	TODO_CMD
+빨래하기목록에넣어놔	TODO_ADD
+이머 꺼줘	TODO_CMD
+차량 점검일 모해줘	MEMO
+119한테전화바람!	CALL
+축구 경기 결과 정보 점 더찾아줘	SEARCH
+어 택배 받기 해야 되니까 챟겨줘	TODO_ADD
+구글에 기차표 쳐줘!	SEARCH
+회사 근초 식당 어떻게 하는지 찾아봐	SEARCH
+내일3시매주목요일회의~	TODO_ADD
+내일 3시 매주목요일 회의.	TODO_ADD
+2번삭제해줘	TODO_CMD
+7번 삭제해줘	TODO_CMD
+비워줘.	TODO_CMD
+생각난 거 적어놔놔	MEMO
+상태확인	TODO_CMD
+아들한테테 콜해줘!	CALL
+딸한테 급하게 전화해줘	CALL
+숙제 검사하기 챟기기 추가	TODO_ADD
+근처 영어 단어 찾야줘	SEARCH
+우산 챙기기 잊지 말고 챙겨줘	TODO_ADD
+남은 거 려줘	TODO_CMD
+끝났어	TODO_CMD
+방금 만한거 적어둬	MEMO
+아홉시에 친구 만나기 잡아줘	TODO_ADD
+스포티파이열어!	OPEN_APP
+음 위로올려줘	TODO_CMD
+악국 들르기 해야 되니까 챙겨줘	TODO_ADD
+여섯 시에 차량 점검 잡아줘	TODO_ADD
+다음에서 주차장 찾아봐	SEARCH
+다음에서 로또 번호 좀 찾아봐	SEARCH
+약국 들르기 한 일 추가	TODO_ADD
+수진에게전화해	CALL
+야빠로 연결해줘	CALL
+차량점검일 적어둬	MEMO
+인스타그램켜	OPEN_APP
+휴대폰에있는네이버열어줘	OPEN_APP
+경찰서한테 연결해줘	CALL
+웹툰 좀켜줘	OPEN_APP
+김대리번호라고메모해	MEMO
+핸드폰 유튜브 열어줘	OPEN_APP
+오늘본영화라고메모해.	MEMO
+메머해 둬	MEMO
+긴급 전화 걸걸어줘	CALL
+기차표 어떻게 하는지 찾아봐	SEARCH
+저기 내일 세 시에 점검 잡아줘	TODO_ADD
+상태 홬인.	TODO_CMD
+남을거뭐야	TODO_CMD
+축구경기결과찾아줘	SEARCH
+이번 주 금요일 여섯 시에 회의 넣어줘	TODO_ADD
+장인어른에게 전화 좀~	CALL
+회사 근처식당 찾아줘	SEARCH
+아 그 은행 비밀벌호 힌트 메모해줘	MEMO
+타이모시작	TODO_CMD
+장보기해야되니까챙교줘	TODO_ADD
+중고차 시세 검색 좀 해줘~	SEARCH
+김부장한테 전화 좀	CALL
+동생한테전화해줘	CALL
+남남은거 알려줘	TODO_CMD
+모레 세 시 저녁약속 일정 추가	TODO_ADD
+3번 항목 지워	TODO_CMD
+치과한테 전화해 줘	CALL
+모레 두 시에 치과 예약 넣어줘	TODO_ADD
+어 김 대리 번호 라고 메모해	MEMO
+다음 거 보여줘	TODO_CMD
+아 그 메모해놔	MEMO
+음 2번 항목 지워!	TODO_CMD
+이 페이지~	TODO_CMD
+다음켜줘	OPEN_APP
+방금 말한 거 적어둬둬	MEMO
+시계실행시켜줘	OPEN_APP
+내일 점심 열두 시에 상담 잡야줘	TODO_ADD
+로또 번호 검색 좀해줘?	SEARCH
+번호 구급대로 걸어줘	CALL
+받아아 적어줘	MEMO
+구근 검색해줘	SEARCH
+2번 삭제해줘!	TODO_CMD
+아 그 메모남겨줘	MEMO
+김 대리 번호 메모해줘?	MEMO
+9번 완처리	TODO_CMD
+핸드폰멜론열어줘	OPEN_APP
+네이버 켜줘	OPEN_APP
+근처 고양이 영상 찾아줘	SEARCH
+남은거 알려줘.	TODO_CMD
+인스타 열어줘	OPEN_APP
+페이지넘교	TODO_CMD
+요즘 자취 요리 뉴스 찾야줘!	SEARCH
+완료로바꿔꿔줘?	TODO_CMD
+줌쿄줘	OPEN_APP
+관리사므소한테전화좀	CALL
+강아지 샤진 얼마인지 좀 찾아줘	SEARCH
+장 본 것 메모 좀 해줘	MEMO
+타이머 꺼줘!	TODO_CMD
+토스 켜줘~	OPEN_APP
+차 세차하기 등록해줘	TODO_ADD
+4번향목지워	TODO_CMD
+다음 주 월요일에 차량 검 추가해줘	TODO_ADD
+네이버에서 속보 뉴스 검색해줘	SEARCH
+오늘본영화라고메모해	MEMO
+메모내일회의는세시.	MEMO
+긴급전화 걸어줘	CALL
+약속 장소 메해줘	MEMO
+짐에 사야 할 것 적어둬	MEMO
+적줘	MEMO
+남은 향목 알려줘!	TODO_CMD
+줌 좀 열어봐	OPEN_APP
+번호할아버지로걸어줘	CALL
+일시정정지	TODO_CMD
+그 항 완료로	TODO_CMD
+달러율얼마인지좀찾아줘	SEARCH
+구글실행시켜줘	OPEN_APP
+내쿠팡줘!	OPEN_APP
+밯금한말메모해줘.	MEMO
+부동산한테전화해줘	CALL
+할머니한테 콜	CALL
+준호한테 전화 좀 해줘	CALL
+방금금말한거적어둬	MEMO
+빨래햐기 할 일 추가	TODO_ADD
+중요한 전화번호 적어 놔!	MEMO
+이사장님한테 전화 한 통 해줘	CALL
+갤러리 띄워줘	OPEN_APP
+설거지하기목록에넣어놔	TODO_ADD
+긴급 전화 걸어줘!	CALL
+어 구글에서 기차표 검색해줘~	SEARCH
+네 유튜브 켜줘	OPEN_APP
+119한테 전화바람	CALL
+장인어른로연결해줘	CALL
+어 남은거 알려줘	TODO_CMD
+일시시정지	TODO_CMD
+축구경기 결과 좀 찾아봐	SEARCH
+1번 완료 처	TODO_CMD
+다음 달 3일 교육 등록	TODO_ADD
+김선생한테 전화바람	CALL
+메모 김 대리번호	MEMO
+배민 앱 열어줘~	OPEN_APP
+맨 아래러	TODO_CMD
+내일 세 시에 회의 잡아줘~	TODO_ADD
+내페이스북 켜줘	OPEN_APP
+토스 켜	OPEN_APP
+영어 단어 찾아줄래	SEARCH
+집에 사야 할 것 메모 좀 해줘	MEMO
+내카톡켜줘	OPEN_APP
+남거알려줘	TODO_CMD
+전기요굼 내기 잊지 않게 추가해줘	TODO_ADD
+빨래하기등록해줘	TODO_ADD
+계산기열어줘	OPEN_APP
+스퍼티파이 띄워줘	OPEN_APP
+오늘 할 일 뭐 있어?	TODO_CMD
+리마인더학원데리러가기	TODO_ADD
+인터넷에서 강아지 사진검색	SEARCH
+내 메시지 켜줘	OPEN_APP
+메모 약속 장소	MEMO
+논문 검색 좀 해줘	SEARCH
+은행 비밀번호 힌트메모 좀 해줘	MEMO
+약 먹기 해야 하니까 꼭 추가해	TODO_ADD
+내일 네 시 반에 약속 잡아줘	TODO_ADD
+8번 완완료 처리	TODO_CMD
+계산기 열어	OPEN_APP
+와이프한테전화 한 통통 해줘	CALL
+다음달3일에점검추가해줘	TODO_ADD
+메모해줘줘	MEMO
+부동산로 전화	CALL
+그거 지지워	TODO_CMD
+김 대리 본호 메모 좀 해줘	MEMO
+홍삼 가격 찾아줄래?	SEARCH
+다음에서 자취 요리 좀 찾아봐	SEARCH
+항겅권검색	SEARCH
+생일선물후보적어둬	MEMO
+2번 삭제해줘	TODO_CMD
+핸드폰 번역기 열어줘	OPEN_APP
+미영한테 전화 좀걸어줘	CALL
+근처 아이 키크는 법 찾아줘	SEARCH
+메모수수리기사번호	MEMO
+기차표검색해줘	SEARCH
+생각난 거 적어놔~	MEMO
+중고차시세정보좀더찾아줘	SEARCH
+상태확인.	TODO_CMD
+비트코인시세위치찾아줘	SEARCH
+핸드폰멜론열오줘	OPEN_APP
+장모님한테콜해줘	CALL
+수리 기사 번호 매모 좀 해줘	MEMO
+전기요금 내기 해야 하니까 꼭 추가해~	TODO_ADD
+페이지 넘겨	TODO_CMD
+내일에 면접 추가해줘	TODO_ADD
+티맵 앱 열어줘	OPEN_APP
+핸드폰 알람열어줘	OPEN_APP
+트위열어	OPEN_APP
+목록 여줘	TODO_CMD
+엄마애게 전화해	CALL
+메모헤 놔	MEMO
+웹툰 켜	OPEN_APP
+매주 목요일 아침 여덟 시 회의 추가	TODO_ADD
+자취요리알려줘	SEARCH
+어 휴대폰에 있는 번역기 열어줘	OPEN_APP
+음 장 본 것 적어둬	MEMO
+치과한테 존화해 줘	CALL
+네이버 열오줘	OPEN_APP
+다음	TODO_CMD
+내일 아침 여덟 시에 약속 잡아줘	TODO_ADD
+생일물후보메모해줘!	MEMO
+회의 아이디어 메모 좀 해줘~	MEMO
+매일 두 시에 보험 갱신하기 넣어 둬	TODO_ADD
+뱡금 한 말메모해줘	MEMO
+매주 일요일 점심 열두 시 치과 예약 추가	TODO_ADD
+번호 이사장님로 걸어줘	CALL
+택배 받기 해야 하니까 꼭 추가해	TODO_ADD
+경찰서로전화헤줘	CALL
+리마인더 묜접 준비하기	TODO_ADD
+축구 경기 결과 어떻게 하는지 찾아봐?	SEARCH
+어 요즘 기차표 뉴스 찾아줘	SEARCH
+카메라띄워줘	OPEN_APP
+크롬 앱 열어줘	OPEN_APP
+내일에 면접 추가해줘!	TODO_ADD
+음 유튜브뮤직 실행시켜줘	OPEN_APP
+엄마한테 콜	CALL
+크롬실행시켜줘	OPEN_APP
+영어 단어 알려줘	SEARCH
+1번 삭제해줘	TODO_CMD
+매일10시30분에병원예약하기넣어둬	TODO_ADD
+완료로바꿔줘?	TODO_CMD
+운동하기뫀록에 넣어놔	TODO_ADD
+어 완료로 바꿔줘.	TODO_CMD
+방금 한말 메모해줘.	MEMO
+생각각난 거 적어놔~	MEMO
+항공권 좀 챶아봐	SEARCH
+리마인더 자동차 검사 받기	TODO_ADD
+다음주월요일에발표추가해줘	TODO_ADD
+이전패이지	TODO_CMD
+최실한테 급하게 전화해줘	CALL
+숙제 검사하기 잊지 말고 챙겨줘	TODO_ADD
+처기화.	TODO_CMD
+네이버에서 자취 요리 찾아줘	SEARCH
+갤러리 좀 켜줘.	OPEN_APP
+오늘 한 일 적어어둬	MEMO
+록 보여줘	TODO_CMD
+내일 저녁 일곱 시 친구 만나기 인정 추가	TODO_ADD
+장인어른로 전화	CALL
+쿠팡에서 중고차 시세 좀 찾아봐	SEARCH
+완려로 바꿔줘?	TODO_CMD
+메모내일회의는세시	MEMO
+두 시에 상담 잡아줘	TODO_ADD
+구급대한테 전화 좀 해줘	CALL
+설정 켜줘	OPEN_APP
+통화 연결해줘?	CALL
+타타이머 꺼줘	TODO_CMD
+전기요금 네기 잊지 말고 챙겨줘	TODO_ADD
+인스타에서 아이 키 크는 법 검색해줘	SEARCH
+항공권 정보 좀 더 찾아줘	SEARCH
+7번완료 처리	TODO_CMD
+상태홬인	TODO_CMD
+근처 약국 검색 좀 해줘	SEARCH
+학원데리러가기추가좀해줘	TODO_ADD
+어 구줄 삭제해줘	TODO_CMD
+장모님에게전화	CALL
+아 그 와이프로 연결해줘	CALL
+요섯 시에 병원 진료 잡아줘	TODO_ADD
+자취 요리 찾아줘?	SEARCH
+이번주말에저녁약속추가해줘	TODO_ADD
+남운거알려줘	TODO_CMD
+남은거 알알려줘~	TODO_CMD
+모레저녁일곱시에저녁약속넣어줘	TODO_ADD
+인스타구램열어	OPEN_APP
+다음 달 3일 점검 등록	TODO_ADD
+핸드폰 메시지 열어줘!	OPEN_APP
+지금 바로 이비인후과한테 전화해	CALL
+준호전화건어	CALL
+어늘한 일 적어둬~	MEMO
+생일 선물 흐보 메모해줘	MEMO
+누나한테전화한통해줘!	CALL
+다음에서 동탄 맛집좀 찾아봐	SEARCH
+핸드폰카카오톡열어줘	OPEN_APP
+타이머 시쟉	TODO_CMD
+장 본 것 적어 놔	MEMO
+차 세차하기 잊지 만고 챙겨줘	TODO_ADD
+인스타열어줘	OPEN_APP
+몇개았는지알려줘	TODO_CMD
+장보기 추가 좀 해줘	TODO_ADD
+저기 다시 시작	TODO_CMD
+요즘 김치찌개 레시피 뉴스 찾아줘	SEARCH
+부동산로연결해줘	CALL
+퍄일실행해줘~	OPEN_APP
+장모님한테전화해줘	CALL
+내설정켜줘	OPEN_APP
+웹툰 점 켜줘	OPEN_APP
+최실장한테전화해준래.	CALL
+체해줘	TODO_CMD
+다음에서 김치찌개 레시피 좀 찾아봐	SEARCH
+음 페이스북실행시켜줘	OPEN_APP
+약국들르기추가좀해줘	TODO_ADD
+피자집로연결해줘	CALL
+인스타에서 축구 경기 결과좀 찾아봐	SEARCH
+어 김 대리 번호 적어 놔	MEMO
+초기화	TODO_CMD
+생일선물후보메모좀해줘	MEMO
+팀장님로 전화해줘	CALL
+맨 아아래로	TODO_CMD
+쟝보기 등록해줘	TODO_ADD
+4벌항목지워	TODO_CMD
+축구경기결결과검색	SEARCH
+트위치켜줘	OPEN_APP
+휴대폰에있는 인스타 열어줘	OPEN_APP
+피쟈집에게 전화 좀	CALL
+이모한테 전화해주세요!	CALL
+저기 이전페이지	TODO_CMD
+비투코인 시세 위치 찾아줘	SEARCH
+항공권얼마인지 좀 찾아줘	SEARCH
+다음에서강아지사진좀찾아봐	SEARCH
+방금 말한 거 적오둬!	MEMO
+경찰서에개 전화 좀	CALL
+메모해 둬.	MEMO
+생일 선물후보 메모 좀 해줘	MEMO
+약 먹기 추가 좀 해줘	TODO_ADD
+구글애 주차장 쳐줘	SEARCH
+이번 주말 샹담 등록.	TODO_ADD
+어 핸드폰 스포티파이 열어줘	OPEN_APP
+메메모 남겨줘	MEMO
+딸한테 전화해줄래	CALL
+수리 기사 번호 라고메모해	MEMO
+지연한테 급하게 전화해줘	CALL
+강아지 사진 검색	SEARCH
+으산 챙기기 등록해줘	TODO_ADD
+체쿠해줘	TODO_CMD
+서연한테 전화해줘	CALL
+다음이지로	TODO_CMD
+아 그 근처영어단어찾아줘	SEARCH
+속보뉴스찾아줘	SEARCH
+기기차표 정보 좀 더 찾아줘	SEARCH
+다음거보여줘?	TODO_CMD
+유튜브 검색헤줘	SEARCH
+약국할테 콜해줘	CALL
+석보뉴스 어떻게 하는지 찾아봐	SEARCH
+네이버에서속보뉴스찾아줘	SEARCH
+이번 주말 뱔표 등록.	TODO_ADD
+홍삼 가격검색해줘	SEARCH
+중고차시세검색해줘?	SEARCH
+7번지워줘?	TODO_CMD
+숙제검사하기리마인더설정해줘	TODO_ADD
+당근마켓실행시켜줘	OPEN_APP
+두시에빨래하기알람추가	TODO_ADD
+소방서한테전화해주세요	CALL
+취소해?	TODO_CMD
+전부 지워?	TODO_CMD
+7번 완료 처리	TODO_CMD
+미영로 연결해줘	CALL
+지금 개야	TODO_CMD
+근초약국 검색!	SEARCH
+줌 앱열오줘	OPEN_APP
+아이 키 크는 법 얼마인인지 좀찾아줘	SEARCH
+다음 띄워줘	OPEN_APP
+타이 꺼줘	TODO_CMD
+인스타에서 강아지 사진 검색해줘	SEARCH
+이번 주말 발펴 등록	TODO_ADD
+피자집로 전화해줘	CALL
+알람 열어~	OPEN_APP
+저기 이건 메모야.	MEMO
+내일 10시 30분 미팅 있다고 등록해줘	TODO_ADD
+1번번 완료 처리	TODO_CMD
+어줘	MEMO
+저기 우산 챙기기 할 일 추가	TODO_ADD
+인수타 열어?	OPEN_APP
+네이버에서 근처 약국 좀 찾아봐	SEARCH
+네이버에서 동탄 맛집찾아줘	SEARCH
+네이버지도 좀 켜줘	OPEN_APP
+다지지워줘	TODO_CMD
+할아버지한테 콜해줘	CALL
+아 그 초기화	TODO_CMD
+전기요금내기넣어줘	TODO_ADD
+저기 수리 기사 번호 적어 놔	MEMO
+동탄 맛집찾아줄래	SEARCH
+항공권 찾아줄래	SEARCH
+핸드폰 네이버지도 열어줘	OPEN_APP
+매일 아홉 시에 장보기 넣어 둬	TODO_ADD
+유튜브직 실행해줘	OPEN_APP
+생일 선물 사기잊지 않게 추가해줘	TODO_ADD
+오늘본 영화 적어둬	MEMO
+저기 방금 한 말 메모해줘	MEMO
+샣일 선물 후보 적어 놔	MEMO
+약속장소 메모해줘	MEMO
+어 피자집로 전화해줘	CALL
+유튜브 겁색해줘	SEARCH
+로또 번호찿아줄래	SEARCH
+다음실행해줘.	OPEN_APP
+주차장 검색해줘	SEARCH
+오늘 한 일 적어둬.	MEMO
+저기 목록 보여줘	TODO_CMD
+중고차시세어떻게하는지찾아봐봐	SEARCH
+이사장님한테 급하게 전화해줘	CALL
+숙제 검사하기 잊지 않게 추가해줘	TODO_ADD
+받야적어줘	MEMO
+청소하기 리마인더 설정헤줘	TODO_ADD
+시계 띄워줘	OPEN_APP
+음 아내한테 콘	CALL
+휴대폰폰에있는크롬열어줘	OPEN_APP
+9번샄제해줘	TODO_CMD
+다음 주 월요일에 회의 추가해줘	TODO_ADD
+그 항목 완료러	TODO_CMD
+목록 비워줘.	TODO_CMD
+장보기넣어줘	TODO_ADD
+남은개수안려줘~	TODO_CMD
+그 항목 완완료로	TODO_CMD
+아 그 페이지 넘겨	TODO_CMD
+중요한 전화번호 적어 놔.	MEMO
+박과장한테 전화 좀 걸어줘	CALL
+요즘로또번호뉴수찾아줘	SEARCH
+은행 비밀번호힐트 메모 좀 해줘	MEMO
+병원 예약하기 넣어줘	TODO_ADD
+이번 주 금요일 세 시에 면접 넣어줘	TODO_ADD
+아빠에게전화	CALL
+빨래하기 해야 되니까 챙겨줘	TODO_ADD
+중국집한테 전화해 줘	CALL
+카메라 켜?	OPEN_APP
+납은 항목 알려줘	TODO_CMD
+끋났어!	TODO_CMD
+병원한테 전화 좀 걸어줘!	CALL
+비트코인 시세 검색	SEARCH
+두시에운동하기알람추가	TODO_ADD
+초기화!	TODO_CMD
+번역기 띄워줘	OPEN_APP
+생일 선물 사기 잊지 말고 챙겨줘	TODO_ADD
+중요한전화번호적어둬	MEMO
+할아버지한테 전화해주세요	CALL
+동생로전화해줘	CALL
+디스코드 실행시켜줘	OPEN_APP
+서열한테전화해줘	CALL
+문자실행시켜줘	OPEN_APP
+아 그 약속 장소 라고 메모해	MEMO
+핸드폰드라이브 열어줘	OPEN_APP
+적오놔.	MEMO
+티맵 실행시켜줘	OPEN_APP
+세 시에 은행 업무 보기 알람 추가	TODO_ADD
+금 말한 거적어둬	MEMO
+장모님한테 콜헤줘	CALL
+약 먹기 잊지 않게 추가가해줘	TODO_ADD
+형한테 전화해주세요.	CALL
+그 지워	TODO_CMD
+메모 장 본 것	MEMO
+어늘 한 일 적어둬.	MEMO
+면접 준비하기 해야 하니까 꼭 추갸해	TODO_ADD
+근처약극 찾아줘	SEARCH
+생각각난 거 적어놔	MEMO
+생일 선물 사기추가해줘	TODO_ADD
+오는한 일 적어둬	MEMO
+엄마 전화 걸어	CALL
+메모장실행시켜줘	OPEN_APP
+타이머 정지~	TODO_CMD
+근처 약국 어떻게 하는지 찾아봐	SEARCH
+매일 10시 30분에 운동하기 넣어 둬	TODO_ADD
+할아버지로연결해줘?	CALL
+7번 항목 지워	TODO_CMD
+생일 손물 후보 라고 메모해	MEMO
+글처 동탄 맛집 찾아줘	SEARCH
+완	TODO_CMD
+내일아침여덟시에면접잡아줘	TODO_ADD
+아 그 구글에 자취 요리 쳐줘	SEARCH
+알람 켜줘	OPEN_APP
+원장님 전화 걸어줘	CALL
+샣각난거적어놔	MEMO
+아 그 금일 여섯 시 미팅 있다고 등록해줘	TODO_ADD
+목록 버여줘	TODO_CMD
+근처 속보 뉴스 찾야줘	SEARCH
+2번 샄제해줘	TODO_CMD
+어 오늘 한 일 적어둬	MEMO
+요즘아이 키 크는 법 뉴스 찾아줘	SEARCH
+이인후과전화 걸어줘~	CALL
+타이머 정지?	TODO_CMD
+매일 3시에 쓰레기 버리기 넣어 둬	TODO_ADD
+받아 적어줘!	MEMO
+번역기 실행시켜줘	OPEN_APP
+아 그 강아지사진검색해줘	SEARCH
+지굼 몇 개야	TODO_CMD
+항겅권 좀 찾아봐	SEARCH
+웸툰 띄워줘	OPEN_APP
+휴대폰에있는캘린더열어줘	OPEN_APP
+어 메모해 놔	MEMO
+박과장에게전화	CALL
+아빠한테 급하게 전화해줘.	CALL
+할머니한테급하게전화해줘	CALL
+다음 달3일에 접검 추가해줘	TODO_ADD
+일정 실행해줘	OPEN_APP
+왈료로바꿔줘	TODO_CMD
+음 몇 개 남았는지 알려줘	TODO_CMD
+긴급존화걸어줘	CALL
+준호한테전화해 줘	CALL
+내 쿠롬 켜줘	OPEN_APP
+음 끝	TODO_CMD
+6번항먹 지워	TODO_CMD
+중국집로연결해줘	CALL
+12월 5일 미팅 등록	TODO_ADD
+음 기차표검색좀해줘	SEARCH
+사장님한테 콜해줘	CALL
+근처 동탄 맛집 찾아줘	SEARCH
+수리기사 번호 메모헤줘	MEMO
+쿠팡에서축구경기결과찾아줘	SEARCH
+타이머젛지	TODO_CMD
+음 제일 위로 올려줘	TODO_CMD
+번호 아빠로걸어줘?	CALL
+생각난 거 어놔.	MEMO
+목록 비줘	TODO_CMD
+장인어른한테 연굘해줘	CALL
+다시시작?	TODO_CMD
+배달의민족 열어 줘	OPEN_APP
+방금 한말 메모해줘	MEMO
+방금 한 말 메모해해줘	MEMO
+5지워줘?	TODO_CMD
+남은개수 안려줘	TODO_CMD
+방금말한 거 적어둬	MEMO
+어 김선생한테 콜	CALL
+남은개수알려줘.	TODO_CMD
+인터넷에서 기차표 검색.	SEARCH
+다음에서고양이영상좀찾아봐!	SEARCH
+구글에 자취 요요리쳐줘	SEARCH
+준호한테 전화해줘	CALL
+인터넷에서 전기차보조금 검색	SEARCH
+카메라 열어 줘~	OPEN_APP
+캘린더좀켜줘	OPEN_APP
+근처서울냘씨찾아줘	SEARCH
+그준삭제해줘	TODO_CMD
+다음에서로또번호찾아줘	SEARCH
+설정켜	OPEN_APP
+설거지하기 놓어줘	TODO_ADD
+이비인후과에게 전화 좀	CALL
+이건메모야	MEMO
+트위치 실행해줘	OPEN_APP
+서울 날씨 어떻게 하는지 찾아봐.	SEARCH
+네이버 띄워줘	OPEN_APP
+그 항목 완료로~	TODO_CMD
+매일 아침 여덟 시에 택배 받기 넣어어 둬	TODO_ADD
+4벌 항목 지워	TODO_CMD
+카센터로전화	CALL
+아홉시에청소하기알람추가	TODO_ADD
+쿠팡에서홍삽 가격 검색해줘	SEARCH
+저기 영어 단어 정보 좀 더 찾아줘	SEARCH
+치과한테전화바람	CALL
+타이머 시잨?	TODO_CMD
+메모챠량점검일!	MEMO
+행전화걸어	CALL
+다음 고 보여줘	TODO_CMD
+매일 3시에 청소하기 넣어 둬	TODO_ADD
+유튜브뮤직 열어	OPEN_APP
+매일일 세 시에 면접 준비하기넣어 둬	TODO_ADD
+통화연결해줘!	CALL
+이전페이지!	TODO_CMD
+수리 기사 번호 적어	MEMO
+중국집한테 연결헤줘	CALL
+인스타에서 달러 환율 좀 찾아봐	SEARCH
+유튜브에서중고차시세좀찾아봐.	SEARCH
+김 대리 번호 메모해줘	MEMO
+남은 향목 알려줘	TODO_CMD
+저기 목록보여줘	TODO_CMD
+기록줘!	MEMO
+회의 아이디어어 메모해줘	MEMO
+은행 전화 걸어줘	CALL
+내일 회의는 시 메모 좀 해줘	MEMO
+내일 3시 매즈 목요일 회의	TODO_ADD
+면접 준비햐기 넣어줘.	TODO_ADD
+휴대폰에있는배달민족열어줘	OPEN_APP
+로또 번호 검색	SEARCH
+그즐삭제해줘	TODO_CMD
+쿠팡에서비트코인 시세 검색해줘	SEARCH
+트위치 켜	OPEN_APP
+서울 날씨 어떻게 하는지 찾아봐	SEARCH
+이존 페이지	TODO_CMD
+제일 위로 려줘	TODO_CMD
+어 비워줘	TODO_CMD
+내일 회의는 세 시 메모 좀 해줘~	MEMO
+생일 선물 사기 해야 되니까 챙겨줘	TODO_ADD
+설정 열어줘	OPEN_APP
+요즘강아지사진뉴스찾아줘	SEARCH
+요즘 로또 번호 뉴스 찾아줘	SEARCH
+오늘 저녁 네 시 반 면접 일정 추갸	TODO_ADD
+메모 내인 회의는 세 시	MEMO
+이모 전화 걸어	CALL
+핸드폰으로지연한테전화해줘	CALL
+형한테 콜해줘	CALL
+부산 날씨 찾아줘	SEARCH
+주차장검색	SEARCH
+당근마켓 좀 열어	OPEN_APP
+오늘 햘 일 뭐 있어	TODO_CMD
+생일 선물 후버 적어둬	MEMO
+웹툰켜	OPEN_APP
+아내에게 전화 좀	CALL
+어 축구 경기 결과어떻게 하는지 찾아봐	SEARCH
+할머니 전화 걸어줘	CALL
+내일 교육 등록	TODO_ADD
+차 키 위치 적어둬~	MEMO
+쿠팡열어~	OPEN_APP
+지도 앱 열어줘	OPEN_APP
+생일 선물 후보보 메모 좀 해줘	MEMO
+휴대폰에있는스포티파이열어줘	OPEN_APP
+음 생일선물 후버 메모해줘	MEMO
+논문 곰색	SEARCH
+먹록비워줘	TODO_CMD
+상테 확인!	TODO_CMD
+네이버에서 달러 환율 좀찾아봐	SEARCH
+장모님한테 전화 걸어줘	CALL
+맨아래러	TODO_CMD
+휴대폰에 있는 당근마켓 열어줘?	OPEN_APP
+약속 장소메모 좀 해줘	MEMO
+저기 다음.	TODO_CMD
+아 그 매주수요여섯시치과예약추가	TODO_ADD
+아이숙제 메모 좀 해줘	MEMO
+면접 준비하기 넣어줘	TODO_ADD
+내유튜브뮤직켜줘~	OPEN_APP
+내 메시지켜줘	OPEN_APP
+119애게전화	CALL
+6번핳목지워	TODO_CMD
+민수에게 전화.	CALL
+저기 타이머머정지	TODO_CMD
+동셍한테 전화해 줘	CALL
+카톡 열어 줘	OPEN_APP
+생각난거 적오놔	MEMO
+목럭 보여줘	TODO_CMD
+위로올료줘	TODO_CMD
+일정 좀 열어봐	OPEN_APP
+5번항목지워	TODO_CMD
+배민 실행시켜줘	OPEN_APP
+받아 젘어줘	MEMO
+일시정지지	TODO_CMD
+약속장소메모헤줘	MEMO
+지금몇개야	TODO_CMD
+삼촌에게절화	CALL
+다음 주 월요일에 저녁 약속속 추가해줘	TODO_ADD
+전화열어줘!	OPEN_APP
+매일 세시에 장보기 넣어 둬	TODO_ADD
+면접 준비햐기추가해줘	TODO_ADD
+다음 달 3일 저녁 일곱 시에 친구 만나기 넣어줘	TODO_ADD
+논문 검색해줘줘	SEARCH
+유튜브에서 부산 날씨 좀 찾아봐	SEARCH
+구글에 주차장 쳐줘	SEARCH
+형한테 전화바람!	CALL
+카메라열어줘	OPEN_APP
+맨 아래	TODO_CMD
+김 대리 번호라고 메모해	MEMO
+생일 선 사기 챙기기 추가	TODO_ADD
+서을날씨어떻게하는지찾아봐	SEARCH
+티맵 좀켜줘	OPEN_APP
+메모 납겨줘	MEMO
+이건건 메모야	MEMO
+알람 어줘	OPEN_APP
+어 메시지 띄워줘	OPEN_APP
+메모남겨줘	MEMO
+오늘 저녁에 병원 진료 추가해줘	TODO_ADD
+핸드폰으로 구급대한테 전화해줘	CALL
+유튜브애서 기차표 찾아줘	SEARCH
+크롬좀열어봐	OPEN_APP
+아내한태 전화 좀	CALL
+그고지워	TODO_CMD
+내일3시매목요일회의	TODO_ADD
+다읍달3일아홉시에점검넣어줘	TODO_ADD
+다음 거 버여줘~	TODO_CMD
+갤러리앱열어줘	OPEN_APP
+다음 달 3일에 상담 추가해줘	TODO_ADD
+다음 거 보여줘!	TODO_CMD
+김 대리 번 적어 놔	MEMO
+경찰서로 전화헤줘	CALL
+남은항목안려줘	TODO_CMD
+저기 기록해줘	MEMO
+타이정지?	TODO_CMD
+현우한테 급하게 전화해	CALL
+인스타 앱열어줘	OPEN_APP
+치과로 연결해줘	CALL
+병원에게전화	CALL
+네이버에서 기차표 검색해줘~	SEARCH
+내일 여섯 시에 미팅 잡아줘	TODO_ADD
+차키위치라고매모해	MEMO
+약속 잫소 적어 놔	MEMO
+내일두시에치과예약잡아줘	TODO_ADD
+비트코인시세검색	SEARCH
+메모 남겨줘~	MEMO
+김치찌개 레시피 얼마인지 좀 찾아줘	SEARCH
+우산 챙기기 리마인더 설정해줘	TODO_ADD
+메머장앱열어줘~	OPEN_APP
+메모모해 놔	MEMO
+내일 10시 30분에 교육 잡아줘	TODO_ADD
+내일회의는세시라고메모해	MEMO
+기록해해줘	MEMO
+저기 핸드폰유튜브열어줘	OPEN_APP
+페이 넘겨	TODO_CMD
+쿠롬켜	OPEN_APP
+리마인더 전기요금 내기	TODO_ADD
+맨처처음으로	TODO_CMD
+장보기 할 추가	TODO_ADD
+매모 약속 장소	MEMO
+유튜브뮤직열어	OPEN_APP
+점심 열두 시에 병원 진료 잡아줘	TODO_ADD
+크롬쿄	OPEN_APP
+메모 약속장소	MEMO
+6번 항먹 지워	TODO_CMD
+야이 숙제 메모해줘	MEMO
+캬메라앱열어줘	OPEN_APP
+남을개수알려줘	TODO_CMD
+배민 욜어	OPEN_APP
+피자집한테 급햐게 전화해줘	CALL
+음 넷플릭스 좀 켜줘	OPEN_APP
+음 방금한먈메모해줘~	MEMO
+9번 완료처리.	TODO_CMD
+4번완료초리	TODO_CMD
+8벌지워줘	TODO_CMD
+음 이비인후과한테 전화해 줘	CALL
+김부장한테 전화 한 통 해줘	CALL
+메모 좀 헤줘~	MEMO
+다음에서 춬구 경기결과 찾아줘	SEARCH
+상태 확인~	TODO_CMD
+다음에서 고양이 영상좀 찾아봐	SEARCH
+내드라이이브켜줘	OPEN_APP
+할머니한테 전화해 줘	CALL
+누나전화걸어줘	CALL
+관리사무소에게 전화	CALL
+5번완료처리	TODO_CMD
+로또 번호 찾아줄래	SEARCH
+문자 좀 열어봐	OPEN_APP
+디스코두 띄워줘	OPEN_APP
+전기차 보조금 위치 아줘	SEARCH
+솔거지하기넣어줘	TODO_ADD
+전화 걸어줘!	CALL
+저기 내 알람 켜줘	OPEN_APP
+위러올려줘~	TODO_CMD
+어 금요일 발표 등록	TODO_ADD
+민수로 연결해줘	CALL
+차 키위치 메모 좀 해줘	MEMO
+김 대리 벌호 적어 놔	MEMO
+구글켜	OPEN_APP
+9번 항목 지워	TODO_CMD
+서울 씨검색	SEARCH
+누나한테 전화해주세요	CALL
+1345한테 전화 좀 걸어줘	CALL
+일정열어줘	OPEN_APP
+10시 30분에 약속 잡아줘	TODO_ADD
+남은 개수 알줘	TODO_CMD
+112한테 전화걸어.	CALL
+김치찌개 레시피 검색	SEARCH
+금 말한 거 적어둬?	MEMO
+내 네이버켜줘	OPEN_APP
+관리사무소한테전화해줄래	CALL
+넷플릭스실행해줘	OPEN_APP
+인터넷에서서울날씨검색	SEARCH
+량점검일 메모해줘	MEMO
+남은항목 알려줘	TODO_CMD
+고양이 영상 위치 찾아줘	SEARCH
+중고차 시세 검색	SEARCH
+네이버에서 근처 약국 겁색해줘	SEARCH
+트위치 좀 켜줘	OPEN_APP
+구글쿄줘!	OPEN_APP
+매즈 목요일 아홉 시 발표 추가	TODO_ADD
+네이버에서 로또 번호 좀 찾아봐.	SEARCH
+장보기 할 일 추가	TODO_ADD
+음 다음켜	OPEN_APP
+차 세차하기 잊지 말고 챙겨겨줘	TODO_ADD
+청소하기 챙기기 추갸	TODO_ADD
+꿑!	TODO_CMD
+4번지워줘.	TODO_CMD
+김부장에게 전화해	CALL
+설거지하기넣어줘	TODO_ADD
+상태확인?	TODO_CMD
+매주 토요일 여섯 시 병원 진 추가?	TODO_ADD
+논문 정보 좀 더 찾아줘.	SEARCH
+휴대폰에잇는토스열어줘	OPEN_APP
+방금 말한 거 적어	MEMO
+넷플릭스좀켜줘	OPEN_APP
+제위로올려줘	TODO_CMD
+일정실행시켜줘	OPEN_APP
+근처 축구 경기 결과 찾아줘!	SEARCH
+동탄 맛집 검색 좀해줘	SEARCH
+근처 자취 요리 찾아줘	SEARCH
+4번 항목지워	TODO_CMD
+그항목완료로	TODO_CMD
+지도 실행해줘	OPEN_APP
+핸드폰 쿠팡 열어줘	OPEN_APP
+이모할테 콜해줘	CALL
+차키위치라고메모해	MEMO
+부산난씨알려줘~	SEARCH
+아홉시에차세차하기알람추가~	TODO_ADD
+번호 119러 걸어줘	CALL
+인스타그램 앱 열어줘	OPEN_APP
+이비인후과에게 전화	CALL
+설거지하기 해아되니까 챙겨줘?	TODO_ADD
+메모 내일 회의는 세시	MEMO
+구글애 부산 날씨 쳐줘	SEARCH
+구글에서동탄맛집좀찾아봐	SEARCH
+어 페이지넘겨	TODO_CMD
+몇개남았는지알려줘~	TODO_CMD
+핸두폰 드라이브열어줘	OPEN_APP
+받아적적어줘	MEMO
+차 세차하기 잊지 않게추가헤줘	TODO_ADD
+카카어톡 좀 켜줘	OPEN_APP
+저기 9번번 완료 처리	TODO_CMD
+다음 주 월요일 두 시 치과 예약 일정 추가	TODO_ADD
+음 남은 항목 알려줘	TODO_CMD
+카카오톡 켜줘?	OPEN_APP
+세탁소한테 전화해줘	CALL
+메일두시에쓰레기버리기넣어둬	TODO_ADD
+세탁소한테전화한통해줘?	CALL
+아 그 장 본 것 라고 메모해	MEMO
+할머니한테 전화해해주세요	CALL
+맨 아래로.	TODO_CMD
+금요일 여섯 시 상담 있다고 등록해줘	TODO_ADD
+어 타이머 꺼줘	TODO_CMD
+그 향목 완료로	TODO_CMD
+국집에게전화해	CALL
+요즘 서울날씨 뉴스 찾아줘	SEARCH
+방금 말한거 젘어둬	MEMO
+구글에서항공권검색해줘	SEARCH
+핸드폰으로 아빠한테 전화해줘	CALL
+논문 좀찾야봐	SEARCH
+네이버 열어	OPEN_APP
+아 그 회의 아이디어 메모해줘~	MEMO
+어 메모둬	MEMO
+어 메모해둬	MEMO
+다음거 보여줘	TODO_CMD
+김 대리번호 라고 메모해	MEMO
+내일 점심 열두시에 교육 잡아줘	TODO_ADD
+할아버지한테 연결해줘	CALL
+음 다음 좀 켜줘	OPEN_APP
+다음고보여줘	TODO_CMD
+그그거지워	TODO_CMD
+비워줘~	TODO_CMD
+네이버에서 아이 키 크는 법 찾아줘	SEARCH
+음 끝났!	TODO_CMD
+파일실행시켜줘	OPEN_APP
+10시 30분에 저녁 약속잡아줘	TODO_ADD
+쿠팡 앱 열어줘	OPEN_APP
+김부장한테 전화바람	CALL
+빨래하기 추가해줘.	TODO_ADD
+저기 받아 적어줘	MEMO
+할머니에게 전화	CALL
+아 그 탸이머 시작	TODO_CMD
+티맵 어	OPEN_APP
+지금 바로 형한테 전화해	CALL
+다음 달 3일 10시 30분 상담 일정 추가	TODO_ADD
+인스타에서 강아지 사질 찾아줘	SEARCH
+중국집로열결해줘	CALL
+메머남겨줘	MEMO
+문자 열어 줘	OPEN_APP
+계산기 실행해줘	OPEN_APP
+구글에 동탄 맛집 쳐줘	SEARCH
+우산챙기기목록에넣어놔	TODO_ADD
+내일 3시에 상담 잡아줘!	TODO_ADD
+축구경기결과얼마인지좀찾아줘	SEARCH
+속보 뉴스 찾아줘	SEARCH
+수진로 전화	CALL
+내일 3시에 약속 잡아줘	TODO_ADD
+남은거 알려줘?	TODO_CMD
+학원 데리러 가기 듷록해줘	TODO_ADD
+구글검색해줘	SEARCH
+속보뉴스 검색	SEARCH
+세탁소한테전화좀해줘	CALL
+아빠한테 연결해줘!	CALL
+꿑났어	TODO_CMD
+다음 좀 켜줘	OPEN_APP
+그지워	TODO_CMD
+토스띄워줘	OPEN_APP
+인스스타그램 켜	OPEN_APP
+아이키크는법찾야줘	SEARCH
+체크해해줘	TODO_CMD
+9벌 항목지워	TODO_CMD
+아 그 매주 목여일 여섯시 병원 진료 추가	TODO_ADD
+구글 앱 열어줘	OPEN_APP
+항공권어떻게하는지찾아봐	SEARCH
+3벌삭제해줘	TODO_CMD
+은행한테 전화 좀 해줘	CALL
+팀장님한테 콜해줘	CALL
+생각난거적오놔	MEMO
+내일 3시 주 목요일 회의	TODO_ADD
+그 항목목 완료로	TODO_CMD
+치과햔테 전화걸어~	CALL
+129한테 존화바람	CALL
+택베 받기 잊지 말고 챙겨줘!	TODO_ADD
+네이버애서 비트코인 시세 좀 찾아봐	SEARCH
+계산기 앱 열어줘	OPEN_APP
+논문 좀 찾아봐	SEARCH
+오늘늘 할 일 뭐 있어	TODO_CMD
+비트코인 시세 검색해줘	SEARCH
+아 그 유튜브앱열어줘	OPEN_APP
+생각 거 적어놔	MEMO
+지연로전화해줘	CALL
+그 줄 삭재해줘	TODO_CMD
+5번지워줘	TODO_CMD
+은행 비밀번호 힌트 메모 좀해줘	MEMO
+방금 말한 거 족어둬	MEMO
+김부장한테 전화해줘	CALL
+유튜브에서 아이 키 크는 법 검색해줘	SEARCH
+목럭보여줘	TODO_CMD
+일정열어	OPEN_APP
+약 먹기 챙기기 추가	TODO_ADD
+오늘할 일 뭐 있어	TODO_CMD
+이모한테 연결해줘	CALL
+동생한테 전화해 줘	CALL
+핸드폰으로 준호한테 전화해줘	CALL
+캘린더앱열어줘	OPEN_APP
+멜론 좀 켜줘~	OPEN_APP
+인스타에서 강아지사진 찾아줘	SEARCH
+우산 챙기기 할일 추가	TODO_ADD
+여섯시에생일선물사기알람추가	TODO_ADD
+삼로 전화해줘	CALL
+아 그 팀장님한테전화해줘	CALL
+디스코드켜줘	OPEN_APP
+강아지 사진 알려줘?	SEARCH
+유튜브실행시켜줘	OPEN_APP
+소방서한테콜해줘~	CALL
+밯금 말한거 적어둬	MEMO
+구급대한테전화좀걸어줘	CALL
+오늘한일적어둬?	MEMO
+페이이지 넘겨	TODO_CMD
+다다음페이지로	TODO_CMD
+다음에서 항공권 좀 찾아봐	SEARCH
+김브장로전화	CALL
+근처 약궄 검색 좀 해줘	SEARCH
+핸드폰 유튜브 열어줘~	OPEN_APP
+1345한테전화좀걸어줘?	CALL
+드라이브열어	OPEN_APP
+매일 저녁 일곱 시에약 먹기 넣어 둬	TODO_ADD
+차키위치적오놔	MEMO
+아 그 내일 회의는 세 시적어둬	MEMO
+메모장 연어줘	OPEN_APP
+속보뉴수어떻게하는지찾아봐	SEARCH
+메모해해 놔	MEMO
+핸드폰 페이스북열오줘	OPEN_APP
+메모헤둬~	MEMO
+오늘 한 일적어둬?	MEMO
+타이머 멈춰줘	TODO_CMD
+보험갱신하기챙기기추가	TODO_ADD
+서연 전화 걸어	CALL
+차세차하기 넣어줘	TODO_ADD
+자취요리얼마인지좀찾아줘	SEARCH
+차 키 위치메모해줘.	MEMO
+다음주월요일여섯시미팅일정추가	TODO_ADD
+매주일요일3시발표추가	TODO_ADD
+전화 열어 줘	OPEN_APP
+파인켜줘	OPEN_APP
+비워	TODO_CMD
+베민앱열어줘	OPEN_APP
+방금 말한 거거 적어둬	MEMO
+어 완료로바꿔줘	TODO_CMD
+은행 비밀번호 힌트 메모 좀 해줘	MEMO
+완료로 꿔줘	TODO_CMD
+빨래하기 챙기기 추가	TODO_ADD
+수리기사번호메모좀해줘	MEMO
+내일회의는 세 시 메모해줘	MEMO
+시계실행시켜줘.	OPEN_APP
+네일 회의는 세시 메모 좀 해줘	MEMO
+준호한테전화바람	CALL
+알람좀열어봐	OPEN_APP
+병원에게 전화 좀	CALL
+휴대폰에 있는문자 열어줘	OPEN_APP
+숙제 검사하기해야 하니까 꼭 추가해	TODO_ADD
+번호박과과장로걸어줘	CALL
+아 적어줘	MEMO
+병원로전화	CALL
+12월5일두시발표일정추가	TODO_ADD
+구급대한테콜해줘	CALL
+음 타이머시작	TODO_CMD
+장인어른한테전화 좀	CALL
+방금 한 만 메모해줘~	MEMO
+축구 경기 결과 어떻게하는지 찾아봐	SEARCH
+5번 삭제해줘!	TODO_CMD
+아이 키크는 법 검색 좀 해줘	SEARCH
+메모장 켜줘	OPEN_APP
+긴급 전화걸어줘	CALL
+비트코일시세 찾아줄래	SEARCH
+인터넷에서 고양이영상 검색	SEARCH
+1번삭제해줘	TODO_CMD
+쿠팡에서 회사 근처 식당 찾아줘?	SEARCH
+아이숙제라거메모해	MEMO
+약 먹기해야 하니까 꼭 추가해	TODO_ADD
+음	TODO_CMD
+저기 아이 숙제 적어 놔	MEMO
+계산기 켜줘.	OPEN_APP
+요즘 속보 뉴스 뉴스 찾아줘	SEARCH
+축구 경기 결과 정보 좀 더 찾아줘	SEARCH
+장보기 해야 하니까 꼭 츠가해~	TODO_ADD
+인터넷에서 전기차 보조금 검색!	SEARCH
+다음 달 3일 두 시 친구 만나기 있다고 등록해줘	TODO_ADD
+오늘 저녁 점검 등록	TODO_ADD
+그거 지워?	TODO_CMD
+요즘 전기차 보조금 뉴스 찾아줘	SEARCH
+음 차량점검일라고메모해	MEMO
+세 시에 우산 챙기기 알람 추가	TODO_ADD
+지금 바러 팀장님한테 전화해	CALL
+메모 냠겨줘	MEMO
+멜론 띄워줘	OPEN_APP
+아 그 ?	TODO_CMD
+자동차 검사 받기 해야 되니까 챙겨	TODO_ADD
+집에 사야 할 것 적오둬	MEMO
+설거지하기 해야 되니까 챙겨줘	TODO_ADD
+설정 열어 줘줘	OPEN_APP
+우산챙기기잊지말고챙겨줘	TODO_ADD
+음 중국집로 연결해줘	CALL
+밯금한 말 메모해줘	MEMO
+티맵 켜	OPEN_APP
+휴대폰에 있는 인스타 열오줘	OPEN_APP
+매모 좀 해줘	MEMO
+어 기화	TODO_CMD
+번역기실행시켜줘	OPEN_APP
+오늘할 일 적어둬	MEMO
+음 메모 남겨줘	MEMO
+병원 예약하기 잊지 말고 챙겨줘	TODO_ADD
+근처 취 요리 찾아줘	SEARCH
+메모차량점검일	MEMO
+위로 올료줘	TODO_CMD
+장인어른한테 연결해줘	CALL
+저기 구글에소 강아지 사진 찾아줘	SEARCH
+캬카오톡 실행시켜줘.	OPEN_APP
+구글 엡열어줘	OPEN_APP
+저기 박과장한테 전화해줘	CALL
+동생러 전화	CALL
+김치찌개 레시피 알려줘?	SEARCH
+음 병원한테 전화 걸어줘	CALL
+아 그 지금 몇 개야	TODO_CMD
+약속 장소 메모헤줘~	MEMO
+비워줘!	TODO_CMD
+2번 완료 처리.	TODO_CMD
+약국한테콜	CALL
+유튜브 검색해줘줘	SEARCH
+인터넷에서 중고차 시세검색	SEARCH
+전화해줘!	CALL
+유튜브 점 켜줘	OPEN_APP
+내당근마켓켜줘	OPEN_APP
+저기 생각난 거 적어놔!	MEMO
+방금말한 거 적어둬.	MEMO
+5번 삭제해	TODO_CMD
+수리 기사 번호 젘어둬.	MEMO
+캘린더 켜줘	OPEN_APP
+이건 메모모야	MEMO
+메시지 실행시켜줘	OPEN_APP
+상태확인인	TODO_CMD
+내일 회의는 세 시 적어 놔	MEMO
+핸드펀으로 이비인후과한테 전화해줘	CALL
+구글에서 동탄 맛집 좀 찾아봐	SEARCH
+음 내 줌 켜줘	OPEN_APP
+아내한테 전화해 줘	CALL
+완료로바바꿔줘	TODO_CMD
+내 카톡 쿄줘	OPEN_APP
+오늘 한 일 적어둬?	MEMO
+할아버지한테 전화 좀	CALL
+아 그 이건 메모야	MEMO
+차 키 위치 적어 놔	MEMO
+12월 5일 아침 여덟 시 치과 예약 일정 추가	TODO_ADD
+오늘본영화메모좀해줘	MEMO
+여즘 중고차 시세 뉴스 찾아줘	SEARCH
+경찰서한태 전화해줄래	CALL
+차량점검일메모좀해줘	MEMO
+와이프한테 전화해주세요	CALL
+지연한테연결해줘	CALL
+아 그 주차장 검색 좀 해줘	SEARCH
+남은 개수알려줘	TODO_CMD
+네이버 켜줘~	OPEN_APP
+끋?	TODO_CMD
+인스타에서 주차장 찾아줘	SEARCH
+차량 점검일 메모 좀 해줘.	MEMO
+항권 검색해줘	SEARCH
+족어줘	MEMO
+카카오톡 켜	OPEN_APP
+오늘 일 적어둬	MEMO
+와이프한테존화걸어	CALL
+청소하기 할일 추가?	TODO_ADD
+모레 3 저녁 약속 일정 추가	TODO_ADD
+6번 완료 처리?	TODO_CMD
+장 본 것 메모 좀 헤줘	MEMO
+지지금 바로 미영한테 전화해	CALL
+치과한테 콜	CALL
+생각난 고 적어놔	MEMO
+지금바로아내한테전화해	CALL
+1번 완 처리?	TODO_CMD
+메모 야이 숙제	MEMO
+음 구글에동탄맛집쳐줘	SEARCH
+주차장 위치 찾아줘	SEARCH
+이번 주 금요일 세 시 발표 일정정 추가	TODO_ADD
+전 지워	TODO_CMD
+내일3시 매주 목요일 회의	TODO_ADD
+내 문자 켜줘	OPEN_APP
+회의아이디어매모좀해줘	MEMO
+음 메시지 열어줘	OPEN_APP
+토스 열어줘?	OPEN_APP
+매일 아홉 시에 자동차 검사 받기 넣어 둬	TODO_ADD
+오는 한일 적어둬	MEMO
+전기차보조금검섹좀해줘!	SEARCH
+리마인더전기요굼내기	TODO_ADD
+박과장로연결해줘	CALL
+금요일 여섯 시교육 일정 추가?	TODO_ADD
+장 본 것 메모 좀 해줘!	MEMO
+회의아이디어메모해줘?	MEMO
+김 대리번호 고 메모해	MEMO
+차표 찾아줘	SEARCH
+수진한테 급하게 전화해줘	CALL
+네이버지도 켜줘	OPEN_APP
+빨래하기 잊지 않게 추가해줘	TODO_ADD
+끝어	TODO_CMD
+2번 삭제제해줘	TODO_CMD
+저기 메모 남겨줘.	MEMO
+이번주말 3시 친구 만나기 일정 추가?	TODO_ADD
+멘 위로?	TODO_CMD
+핸드폰 카카오톡 열어줘	OPEN_APP
+내일 회의는세 시 메모해줘	MEMO
+받아적오줘?	MEMO
+매주 수요일 3시 약속 추가	TODO_ADD
+인터넷에서 로또 번호 검샠	SEARCH
+아들전화 걸어	CALL
+논문검색헤줘	SEARCH
+쿠팡에서 로또 번호 검색해줘.	SEARCH
+은행 비밀번호 힌트 적어 놔	MEMO
+박과장한테 전화 골어~	CALL
+방금 할 말 메모해줘	MEMO
+검색줘	SEARCH
+카센터한테 전화 할 통 해줘	CALL
+여섯 시에 교육 잡아줘	TODO_ADD
+인스타 검색해	SEARCH
+저기 다시시작	TODO_CMD
+존기요금 내기 넣어줘	TODO_ADD
+다음페이지러	TODO_CMD
+인스타열어 줘	OPEN_APP
+차 세차하기 추가 좀 해줘	TODO_ADD
+방굼말한거적어둬	MEMO
+네이버 겁색해줘	SEARCH
+적어어놔	MEMO
+어 메모남겨줘	MEMO
+전기차보조금좀찾아봐	SEARCH
+시계앱열어줘	OPEN_APP
+아들한테 전화 한 통 해줘	CALL
+핸두폰 지도 열어줘	OPEN_APP
+집에 사야 할 것 라고 메모헤	MEMO
+어 번옄기 띄워줘	OPEN_APP
+이모에게화좀	CALL
+112한테연결해줘	CALL
+지도띄워줘	OPEN_APP
+구글에속보뉴스쳐줘	SEARCH
+페이수북좀 켜줘	OPEN_APP
+할아버지로 연결해줘	CALL
+줌 줘	OPEN_APP
+인터넷에서 달러 환율 검색	SEARCH
+달러환율알려줘	SEARCH
+쓰레기 버리기 리마인더 설정해줘	TODO_ADD
+휴대폰에있는 유튜브뮤뮤직 열어줘	OPEN_APP
+메모 남겨줘줘	MEMO
+다시 시작?	TODO_CMD
+비트코인시세알려줘	SEARCH
+아빠한테 전화 좀 해줘	CALL
+완료로 뱌꿔줘	TODO_CMD
+미영 전화 걸어줘	CALL
+회사근처식당검색해줘	SEARCH
+김대리번호적어놔	MEMO
+줌 열어	OPEN_APP
+이비인후과한테 전화 걸어	CALL
+차량 검일 라고 메모해	MEMO
+2번 지워줘	TODO_CMD
+음 삼촌에게전화	CALL
+음 초기화	TODO_CMD
+지급몇 개야	TODO_CMD
+방금 말한 거 젘어둬	MEMO
+속버 뉴스 알려줘	SEARCH
+사장님한테 전화헤줘	CALL
+김대리번호메모좀해줘~	MEMO
+인스타 검색해줘	SEARCH
+금요일에 병원 진료 추가해줘	TODO_ADD
+중요한 전화번호적어둬	MEMO
+다음에서 로또번호 찾아줘	SEARCH
+음 일시정지	TODO_CMD
+메모좀해줘?	MEMO
+다음 달 3일 세 시에 발표 넣어줘	TODO_ADD
+구글에부산날씨쳐줘	SEARCH
+내일 회의는 세 시적어 놔	MEMO
+수리기사번호매모해줘	MEMO
+카카오맵 좀 열어봐	OPEN_APP
+끋!	TODO_CMD
+요즘근처약국뉴스찾아줘	SEARCH
+파일 열어	OPEN_APP
+수진한테 전화바럄	CALL
+수진에게 화	CALL
+와이푸 전화 걸어	CALL
+운동하기넣어줘	TODO_ADD
+메모 김 대리 번호!	MEMO
+아이 숙제 메모헤줘	MEMO
+카센터한테 전화헤주세요	CALL
+속보 뉴스 찾아줄래	SEARCH
+병원예약하기잊지말고챙겨줘	TODO_ADD
+아이 숙제 메모해줘~	MEMO
+은행 비밀번호 힌트 족어 놔~	MEMO
+그거지워?	TODO_CMD
+핸드폰으로 장님한테 전화해줘	CALL
+계산기 띄워줘	OPEN_APP
+휴대폰에에있는티맵열어줘	OPEN_APP
+매일두시에약국들르기넣어어둬	TODO_ADD
+어 타이머꺼줘.	TODO_CMD
+병원 예약하기 목록에 넣어놔	TODO_ADD
+네이버지도 열어줘.	OPEN_APP
+전기요금 내기 잊지 않게 추가해줘	TODO_ADD
+부산 날씨알려줘	SEARCH
+차 키 위치 메모 좀 해줘~	MEMO
+이번주말병원진료등록	TODO_ADD
+항공권 얼얼마인지 좀 찾아줘	SEARCH
+지연에게 전화해	CALL
+어 매주 화요일 세 시 회의 추가	TODO_ADD
+메모장본것!	MEMO
+메모 장본 것	MEMO
+설거지하기 잊지 않게 추가해줘	TODO_ADD
+배배달의민족 열어 줘	OPEN_APP
+제일 위로 올려줘.	TODO_CMD
+메모 챠 키 위치	MEMO
+면접준비하기추가해줘	TODO_ADD
+끝났오!	TODO_CMD
+부동산 전화걸어줘	CALL
+차 세차하기 목롴에 넣어놔	TODO_ADD
+생일선물 후보 라고 메모해	MEMO
+다	TODO_CMD
+비트코인 시세 어떻게 하는지 찾야봐.	SEARCH
+차 차하기 넣어줘	TODO_ADD
+부산 날씨 아줘	SEARCH
+아 그 이모한테 전화해	CALL
+드라이브 좀 켜줘	OPEN_APP
+음 은행 비밀번호 힌트 메모해줘	MEMO
+지금바로 지연한테 전화해	CALL
+모레아침여덟시에미팅넣어줘?	TODO_ADD
+아 그 김부장한테 전화해줘	CALL
+파일열어!	OPEN_APP
+메모 좀 해줘?	MEMO
+티맵실행해줘~	OPEN_APP
+유튜브뮤직 켜줘	OPEN_APP
+다음페이이지로	TODO_CMD
+요즘 속보 뉴스 뉴스 찾아줘~	SEARCH
+구글에 강아지 사진 쳐줘	SEARCH
+근처자취요리찾아줘	SEARCH
+중고차 시세검색	SEARCH
+네 시 반에 생일 선물 사기 알람 추가	TODO_ADD
+저기 강아지 사진검색	SEARCH
+7벌지워줘	TODO_CMD
+차량점검일어둬	MEMO
+그줄제해줘	TODO_CMD
+약속 장소 메모해줘	MEMO
+리마인더숙제검사하기?	TODO_ADD
+음 다음페이지로	TODO_CMD
+어 다음에서 달러 환율 검색해줘	SEARCH
+샇태확인	TODO_CMD
+족어놔.	MEMO
+휴대폰에 있는 일정열어줘	OPEN_APP
+쿠팡열오	OPEN_APP
+학원 데리러가기 잊지 않게 추가해줘	TODO_ADD
+오늘 저녁에 치과 예약 추가해줘	TODO_ADD
+은햏로전화	CALL
+병원 예약하기 해야 하니까 꼭 추가해?	TODO_ADD
+음 남은 거알려줘	TODO_CMD
+매주금요일3시병원진료추가	TODO_ADD
+쓰레기버리기리마인더설정해줘	TODO_ADD
+장모님한테 전화해줘	CALL
+모레 저녁 약속 등록~	TODO_ADD
+근처약국 검색 좀 해줘	SEARCH
+이사장님한테 전화해주세요	CALL
+시계 앱 열줘	OPEN_APP
+삼촌한태전화좀	CALL
+구글에 기차표 쳐줘	SEARCH
+강아지 사진 어떻게 하는지 찾아봐	SEARCH
+아 그 영어 단어 위치 찾아줘	SEARCH
+메모장좀 켜줘	OPEN_APP
+티맵 열어!	OPEN_APP
+웸툰열어줘	OPEN_APP
+드라이브 앱 열어줘	OPEN_APP
+구글에 동탄 맛짐 쳐줘	SEARCH
+약속 장소 적어 놔.	MEMO
+네이버좀 켜줘	OPEN_APP
+장보기 등록헤줘	TODO_ADD
+어 남은 거 뭐야	TODO_CMD
+음 수리 기사 번호메모 좀 해줘	MEMO
+쓰레기 버리기 등록해줘	TODO_ADD
+집애 사야 할 것라고 메모해	MEMO
+생각난거적어놔.	MEMO
+1345한테 전화 걸어줘?	CALL
+여섯 시에 면접 잡아줘	TODO_ADD
+점심 열두 시에 면접 준비하기 알람 추가	TODO_ADD
+인터넷에소 근처 약국 검색	SEARCH
+비트코인 시세찾아줘	SEARCH
+구글에비트커인시세쳐줘	SEARCH
+생각 거적어놔	MEMO
+약국 들르기 등록해줘	TODO_ADD
+딸한테 전화 걸어줘	CALL
+남을 거 뭐야	TODO_CMD
+지금바로동생한테전화해	CALL
+9번 항목지워	TODO_CMD
+달러활율얼마인지좀찾아줘	SEARCH
+유튜브에서 강아지 사진 검색해줘	SEARCH
+어 내 인스타그램 켜	OPEN_APP
+내 페이스북 켜줘줘	OPEN_APP
+약솤장소 적어둬	MEMO
+장보기 리마인더 설정해줘.	TODO_ADD
+저녁일곱시에병원예약하기알람추가~	TODO_ADD
+전기요금 내기 해야 하니까 꼭추가해	TODO_ADD
+유튜브에서 동탄 맛집 검색해줘	SEARCH
+어 이건메머야	MEMO
+남은 거 뭐야~	TODO_CMD
+인터넷에서 근처 약국 검색?	SEARCH
+메시지 좀 켜줘	OPEN_APP
+피자집에게전화좀	CALL
+인터넷에서 회사 근처 식당 검색	SEARCH
+매모남겨줘~	MEMO
+디스코드 켜	OPEN_APP
+매주 토요일 두 시 병원 진료 추가	TODO_ADD
+다음달3일에상담추가헤줘~	TODO_ADD
+9본 완료 처리!	TODO_CMD
+내일 회의는 세 시 메머 좀 해줘	MEMO
+멜론 좀켜줘	OPEN_APP
+갤러리 실행해줘	OPEN_APP
+아 그 남은거알려줘	TODO_CMD
+겔러리 열어 줘	OPEN_APP
+메모 김 대리 번호	MEMO
+설정앱 열어줘	OPEN_APP
+번역기 실행해줘	OPEN_APP
+배달의민족열어줘	OPEN_APP
+쓰레기 버리기 잊지 않게 추가해줘!	TODO_ADD
+장보기 넣어줘~	TODO_ADD
+이번주금요일네시반상담일정추가	TODO_ADD
+회의 아이디어 메모해줘	MEMO
+카톡띄워줘	OPEN_APP
+장인어른한테 전화 한 통 해줘	CALL
+매주토요일두시상담추가	TODO_ADD
+차량점검일적어놔	MEMO
+속보 뉴스 알려줘	SEARCH
+록해줘~	MEMO
+지도앱열어줘	OPEN_APP
+중요한전화번호적어놔?	MEMO
+속보 뉴스 정보 좀 더찾아줘	SEARCH
+목록 보여줘~	TODO_CMD
+남은항항목 알려줘	TODO_CMD
+이전페이지?	TODO_CMD
+맨 아로	TODO_CMD
+저기 차 세차하기 할 일 추가	TODO_ADD
+아이 키 크는 법 검색해줘	SEARCH
+형한테 전화 좀!	CALL
+자취 요리 좀 찾찾아봐	SEARCH
+오늘 한 일 적오둬~	MEMO
+세 시에 차 세차하기 알람 추가	TODO_ADD
+쓰레기버리기목록에넣어놔	TODO_ADD
+약속장소 메머 좀 해줘	MEMO
+지금 바로 관리사무소한테전화해	CALL
+인터넷에서홍삼가격검색	SEARCH
+부돟산한테 전화 좀 걸어줘	CALL
+내일 3시 매주 목목요일 회의	TODO_ADD
+멜론 좀 열어봐	OPEN_APP
+납은 거 알려줘	TODO_CMD
+음 제일위로올려줘.	TODO_CMD
+서울 날씨 알료줘	SEARCH
+병원예약하기잊지않게추가해줘	TODO_ADD
+리마인 면접 준비하기	TODO_ADD
+유튜브에서중고차시세검색해줘	SEARCH
+위로 올려	TODO_CMD
+네이버실행해줘	OPEN_APP
+울동하기잊지말고챙겨줘	TODO_ADD
+엄마한테 전화 좀 걸어줘	CALL
+1번번삭제해줘	TODO_CMD
+수리 기사 번허 적어둬	MEMO
+내일3시매주요일회의	TODO_ADD
+항공궐찾아줘	SEARCH
+매주 월요일 두 시 미미팅 추가	TODO_ADD
+저기 오는 할 일 뭐 있어	TODO_CMD
+점심 열두 시에 약국 들르기 알람 추가	TODO_ADD
+음 타이머 시작	TODO_CMD
+회회의 아이디어 메모해줘	MEMO
+인터넸에서 항공권 검색	SEARCH
+지연한테전화걸어	CALL
+아이숙제랴고메모해	MEMO
+메시지 열어 줘	OPEN_APP
+방방금말한거적어둬	MEMO
+남을 항목 알려줘	TODO_CMD
+중국짐 전화걸어	CALL
+딸한테 전화해 줘	CALL
+와이푸로연결해줘	CALL
+아 그 은행로 전화헤줘	CALL
+숙제검샤하기넣어줘	TODO_ADD
+전브지워	TODO_CMD
+음 5번완료처리	TODO_CMD
+저기 일시정지	TODO_CMD
+타이이머 정지	TODO_CMD
+민수한테전화 걸어	CALL
+매주수요일점심열두시미팅추가	TODO_ADD
+납은개수알려줘~	TODO_CMD
+김 대리번호 메모 좀 헤줘	MEMO
+카메라켜줘	OPEN_APP
+수진에개전화좀	CALL
+방금한한말메모해줘	MEMO
+웹툰 좀 열봐	OPEN_APP
+매주월여일10시30분치과예약추가	TODO_ADD
+보험 갱신하기 추가 좀해줘	TODO_ADD
+매주 화요일 3시 친구 만나기 추가	TODO_ADD
+다지워줘.	TODO_CMD
+그 항목 완료로.	TODO_CMD
+전기요금 내기 등록해줘줘	TODO_ADD
+인터넷에소 동탄 맛집 검색	SEARCH
+뱡금 말한 거 적어둬?	MEMO
+청소하기 잊지 않게 추가해줘~	TODO_ADD
+129할테 연결해줘	CALL
+목록 비워줘줘	TODO_CMD
+유튜브뮤직 열어 줘~	OPEN_APP
+카메라 열어줘	OPEN_APP
+점심 열두 시에 친구 만나기 잡아줘	TODO_ADD
+모레 여섯 시 친구 만나기 있다고 등록해줘	TODO_ADD
+음 스타에서 강아지 사진 검색해줘	SEARCH
+어 메모 내일 회의는 세 시	MEMO
+구글 열어 줘	OPEN_APP
+핸드폰으로 할머니한테 전화해줘	CALL
+문자 실행헤줘	OPEN_APP
+근처 홍삼 가격 찾아줘.	SEARCH
+음 내배민켜줘	OPEN_APP
+지연에게 전전화해	CALL
+아이 숙제 라고 메모해	MEMO
+베민 띄워줘	OPEN_APP
+매주 금요일 3시 친구 만냐기 추가	TODO_ADD
+내 토스 켜줘	OPEN_APP
+주차장 알려줘	SEARCH
+저기 페이지넘겨	TODO_CMD
+메모 수리기사 번호	MEMO
+아내에게 전화.	CALL
+음 맨 위로	TODO_CMD
+다음에서 자취 요리 찾아줘	SEARCH
+중요한 전화번호적어둬?	MEMO
+3시에미팅잡아줘	TODO_ADD
+어 내일회의는 세 시 라고 메모해	MEMO
+다음 페이지러	TODO_CMD
+유튜브검색해줘	SEARCH
+은행 업무 보기 챙기기 추가	TODO_ADD
+근처 기차표 찾아줘	SEARCH
+저기 누나한테전화바람!	CALL
+카카어맵 열어 줘	OPEN_APP
+7번 완려 처리	TODO_CMD
+방금 만한 거 적어둬	MEMO
+뱓아 적어줘~	MEMO
+엄마로 전화해줘	CALL
+목록비워줘	TODO_CMD
+쿠팡좀열어봐	OPEN_APP
+미영한테전화바람	CALL
+매주 금요 아침 여덟 시 병원 진료 추가	TODO_ADD
+저기 배달의민족열어줘!	OPEN_APP
+부동산 전화 걸어줘~	CALL
+지금 바로와이프한테 전화해	CALL
+비워줘	TODO_CMD
+타타이머 시작	TODO_CMD
+비트코인 시세 위치 챶아줘.	SEARCH
+유튜브 검색해줘	SEARCH
+아 그 맨초음으로	TODO_CMD
+장 본것 적오둬	MEMO
+금요일 약속 등록	TODO_ADD
+아홉시에 약속 잡아줘	TODO_ADD
+중고차 시세 알려줘	SEARCH
+구줄 삭제해줘!	TODO_CMD
+맬 위로	TODO_CMD
+내일 3시에 면접 넣어줘	TODO_ADD
+쓰레기 버리기 잊지 말고 챙겨겨줘	TODO_ADD
+1번 삭재해줘	TODO_CMD
+번호김선생로 걸어줘	CALL
+주차장 정보 점 더 찾아줘	SEARCH
+사장님한테 전화해 줘	CALL
+유튜브뮤직 앱열어줘	OPEN_APP
+항공권알려줘	SEARCH
+내갤러리켜줘	OPEN_APP
+이번주금요일10시30분에미팅넣어줘	TODO_ADD
+남은 거알료줘	TODO_CMD
+페이스북실행시켜줘.	OPEN_APP
+장모님한테 전화해 줘	CALL
+숙제 검사하기 해야 하니까 꼭 추가해	TODO_ADD
+방금 한 말 메모해줘!	MEMO
+아 그 메모해 놔	MEMO
+요즘 비트코인 시세 뉴스 찾아줘	SEARCH
+전기차보조금찾아줄래	SEARCH
+어 우산 챙기기 할 일 추가~	TODO_ADD
+1345할테 전화해 줘	CALL
+강아지사진알려줘	SEARCH
+삼촌에게 전화 좀	CALL
+은행 비밀번호 힌트 메모해줘!	MEMO
+동탄 맛집 얼마인지 좀 찾아줘	SEARCH
+아이 숙제적어둬	MEMO
+매일 3시에 차 새차하기 넣어 둬	TODO_ADD
+넸플릭스열어	OPEN_APP
+다음 좀 켜줘~	OPEN_APP
+내티맵 켜줘	OPEN_APP
+속보뉴스얼마인지좀찾아줘	SEARCH
+근처 동탄 맜집 찾아줘.	SEARCH
+쿠팡에서 로또 번호 좀 찾아봐	SEARCH
+12월5일샇담등록	TODO_ADD
+이번 주말 저녁 일곱 시에 약속 넣어줘	TODO_ADD
+아빠한테 전화해주세요	CALL
+음 그거 지워	TODO_CMD
+여섯 시에 학원 데리러 가기 알람 추가	TODO_ADD
+2번완료 처리	TODO_CMD
+다 지워줘	TODO_CMD
+2번 항목지워	TODO_CMD
+오늘 할 일 있어	TODO_CMD
+저기 핸드폰 네이버지도 열어줘	OPEN_APP
+이사장님로 화	CALL
+경찰서 전화 걸어줘	CALL
+타이머 멈춰줘?	TODO_CMD
+아이키크는법좀찾아봐	SEARCH
+김선생에게전화좀	CALL
+전부지워~	TODO_CMD
+쿠팡 좀 열어봐	OPEN_APP
+휴대폰에 있는 드라이브 열어줘	OPEN_APP
+회사근처식당검색	SEARCH
+카카오톡 좀 쿄줘	OPEN_APP
+오늘 본 영화적어둬	MEMO
+쿠팡에서 영어 단어 검색해줘	SEARCH
+모해줘	MEMO
+다읍 페이지로	TODO_CMD
+핳공권 얼마인지좀 찾아줘	SEARCH
+구글 실헹해줘	OPEN_APP
+페이스북켜줘	OPEN_APP
+피자집한테 전화 좀 걸어줘	CALL
+근처넌문 찾아줘	SEARCH
+다읍~	TODO_CMD
+어 계산기 앱열어줘	OPEN_APP
+지금바로장모님한테전화해	CALL
+매주금요일여섯시친구만나기추가	TODO_ADD
+다음 실행해줘	OPEN_APP
+매주목요일아홉시회의추가	TODO_ADD
+전기요금 내기 등록해줘	TODO_ADD
+김부장로 연결해줘	CALL
+소방서에게 전화 좀	CALL
+이번 주말에 병원 진료추가해줘	TODO_ADD
+티맵실행해줘	OPEN_APP
+그 줄 삭제해줘.	TODO_CMD
+부산날씨 위치 찾아줘!	SEARCH
+드라이브실행해줘	OPEN_APP
+음 메모해줘	MEMO
+남은 고 알려줘	TODO_CMD
+쿠팡에서 아이 키 크는 법 찾아줘	SEARCH
+부동산로 연결해줘	CALL
+면접 준비하기 해야 하니까 꼭 추가해!	TODO_ADD
+타이모멈춰줘	TODO_CMD
+자동차검사받기챙기기추가	TODO_ADD
+지금 바로장모님한테 전화해	CALL
+저기 맨위로	TODO_CMD
+남을 개수 알려줘	TODO_CMD
+청청소하기목록에넣어놔	TODO_ADD
+몇개남았는지알려줘	TODO_CMD
+핸드폰 트위 열어줘	OPEN_APP
+카메라 띄워줘~	OPEN_APP
+페이스붘 실행시켜줘	OPEN_APP
+메모남겨겨줘	MEMO
+운동하기잊지말고챙겨줘	TODO_ADD
+핸드폰으로 이모한테 전화해줘	CALL
+내일 회의는 새 시 라고 메모해	MEMO
+12월 5일 친구 만나기 등록	TODO_ADD
+쿠팡에서회사근처식당찾아줘	SEARCH
+박과장에게 전화 좀	CALL
+전기요금 내기 할일 추가	TODO_ADD
+맨위로!	TODO_CMD
+쓰레기 버리기 해해야 되니까 챙겨줘	TODO_ADD
+수진에게 전화 좀	CALL
+동생에게 전화해	CALL
+다음 달 3일 3시에 발표 넣어줘	TODO_ADD
+쿠팡 켜.	OPEN_APP
+타이이머 시작	TODO_CMD
+인터넷에서 아이 키 크는 법 검색	SEARCH
+요즘 기차표 뉴스 찾아줘	SEARCH
+속보 뉴스 검색 좀 해	SEARCH
+저기 장모님한테전화해 줘	CALL
+중국집한테절화바람	CALL
+그줄삭제해줘	TODO_CMD
+다음음페이지로	TODO_CMD
+약속 장서 적어 놔	MEMO
+보험 갱신하기 챙기기 추가	TODO_ADD
+아들전화걸오	CALL
+구급대한테 전화 한 통 해	CALL
+오늘본 영화 적어 놔	MEMO
+1345한테 전화 걸어	CALL
+설거지하기 해야되니까 챙겨줘	TODO_ADD
+밯금 한 말메모해줘	MEMO
+휴대폰에 있는드라이브 열오줘	OPEN_APP
+어 8번완려처리~	TODO_CMD
+세시에생일선물사기알람추가	TODO_ADD
+약속 장소적어 놔!	MEMO
+아이 숙제 메모해줘	MEMO
+저기 내일회의는세시라고메모해	MEMO
+리마일더 전기요금 내기	TODO_ADD
+국들르기해야되니까챙겨줘	TODO_ADD
+장 본 것 고 메모해	MEMO
+메모 은행비밀번호 힌트?	MEMO
+디스코드실행시켜줘	OPEN_APP
+오늘 할 일 뭐 있어~	TODO_CMD
+어 그거지워	TODO_CMD
+핸드폰 퍄일 열어줘	OPEN_APP
+메모 좀 해줘	MEMO
+부산날씨정보좀더찾아줘줘	SEARCH
+어 긴급전화걸어줘	CALL
+민수한테 전화 좀 걸어	CALL
+집에 사야 할 것 적어둬.	MEMO
+매주 일요일 네 시 반 치과 예약추가	TODO_ADD
+아 그 메모 회의 아이디어	MEMO
+구굴에논문쳐줘	SEARCH
+다음달3일여섯시회의일정추가	TODO_ADD
+내일3시에저녁약속잠아줘	TODO_ADD
+저기 모레에치과예약추가해줘	TODO_ADD
+그줄삭제해줘~	TODO_CMD
+금요일아침 여덟 시에 회의 넣어줘	TODO_ADD
+쿠팡에서 회사 근처 식당 좀 찾아봐~	SEARCH
+수진진한테 전화해주세요	CALL
+세탁소한테 콜	CALL
+크롬 열어 줘	OPEN_APP
+토스 켜줘!	OPEN_APP
+병원한테전화좀걸어줘	CALL
+몇 남았는지 알려줘	TODO_CMD
+저기 약먹기추가해줘	TODO_ADD
+멜론 열어 줘	OPEN_APP
+댜음에서부산 날씨 검색해줘	SEARCH
+홍삼 가격 얼마인지 좀 찾야줘	SEARCH
+학원 데리러 가기 잊지 않게 추가해줘	TODO_ADD
+경찰서한테 전화 좀	CALL
+냇플릭스켜	OPEN_APP
+다음에서 속보 뉴스 챶아줘	SEARCH
+메머 남겨줘	MEMO
+아이숙재 적어 놔	MEMO
+그항목완료로.	TODO_CMD
+저기 준호한테 전화 좀 해줘	CALL
+샹태 확인	TODO_CMD
+수리 기사 번호 메모해줘?	MEMO
+그거지워.	TODO_CMD
+차 세차하기 추가해줘?	TODO_ADD
+지금 바로 지연한테 전화헤	CALL
+음 비트코인 시세 얼마인지 좀찾아줘	SEARCH
+세시에 점검 잡아줘	TODO_ADD
+이번주금요일에병원진료추가해줘?	TODO_ADD
+남은 항목 알줘	TODO_CMD
+요즘 논문 뉴 찾아줘	SEARCH
+할아버지로 전화	CALL
+어 아들한테전화바람	CALL
+제 검사하기 할 일 추가	TODO_ADD
+남은 개수 알료줘?	TODO_CMD
+쿠팡에서 부산 날씨 좀 찾아봐?	SEARCH
+제일 로 올려줘	TODO_CMD
+청소하기 추가 좀 해줘	TODO_ADD
+카메 띄워줘	OPEN_APP
+1번삭제해줘~	TODO_CMD
+휴대폰에있는넷플릭스열어줘	OPEN_APP
+금요일 면접 등록	TODO_ADD
+장 볼 것 적어둬	MEMO
+차 키 위치 라고 메모해	MEMO
+내일 치과 예약 등록	TODO_ADD
+저기 로또번호좀찾야봐	SEARCH
+그 줄 삭제해줘	TODO_CMD
+당근마켓띄워줘~	OPEN_APP
+홍삼 가격 좀 찾아봐	SEARCH
+카카오맵 띄워줘	OPEN_APP
+부산산날씨위치찾아줘	SEARCH
+음 몇개 남았는지 알려줘	TODO_CMD
+차 세차하기 잊지 않게 추가해줘	TODO_ADD
+늘한일적어둬	MEMO
+디스코드좁 켜줘	OPEN_APP
+설거지하기 추가해줘	TODO_ADD
+장보기 잊지 말고 챙겨줘	TODO_ADD
+유튜브뮤직켜줘	OPEN_APP
+끝끝	TODO_CMD
+인터넷에서 영어 단어 검색	SEARCH
+상태확확인?	TODO_CMD
+차 키위치 라고 메모해	MEMO
+타이머 꺼줘~	TODO_CMD
+소방서한테 연결해줘	CALL
+휴대폰에있는당근마켓열어줘	OPEN_APP
+쿠퍙에서자취요리좀찾아봐	SEARCH
+어 은행에게 전화 좀.	CALL
+민수한테콜해줘	CALL
+어늘 본 영화 적어 놔?	MEMO
+숙제검사하기잊지말고챙겨줘	TODO_ADD
+다음 달 3일 저녁 일곱 시 차량 점검 있다고 등록해줘	TODO_ADD
+방급한말메모해줘	MEMO
+메메모해줘	MEMO
+이번 주말 아홉 시 저녁 약속 있다고 등록해줘	TODO_ADD
+유튜브뮤직 좀 열어봐	OPEN_APP
+핸드폰 알람 열어줘	OPEN_APP
+그줄삭재해줘	TODO_CMD
+적어줘?	MEMO
+숙제 검샤하기 추가 좀 해줘	TODO_ADD
+생일선물 후보 적어 놔	MEMO
+김 대리 번호 적어둬	MEMO
+내일 3시에 회의 잡아줘	TODO_ADD
+근처회사근처식당찾아줘	SEARCH
+메모 집에 사야 할 겄	MEMO
+넷플릭스 띄워줘	OPEN_APP
+이이건메모야	MEMO
+강아지사진얼마인지좀찾아줘	SEARCH
+핸드폰으로준호햔테전화해줘	CALL
+인스타타좀켜줘	OPEN_APP
+매일 3시에 약 먹기 넣어 둬	TODO_ADD
+부동산한테전화해주세요	CALL
+차키위위치메모해줘	MEMO
+페이수북실행시켜줘	OPEN_APP
+음 남을 거 뭐야	TODO_CMD
+패이지넘겨	TODO_CMD
+메머해둬.	MEMO
+장 본 것 메모해해줘	MEMO
+네버 검색해줘	SEARCH
+지도 띄워줘	OPEN_APP
+팀장님한테급하게전화해줘	CALL
+면접 준비하기 리마인더 설정해줘	TODO_ADD
+이번 주 금요인 3시 면접 일정 추가?	TODO_ADD
+고양이영상좀찾아	SEARCH
+아 그 제일위로 올려줘	TODO_CMD
+아 그 인터넷에서홍삼가격검색	SEARCH
+설정 좀켜줘	OPEN_APP
+전기차보저금검색해줘	SEARCH
+저기 메모 좀해줘	MEMO
+동생전화걸어	CALL
+다음음거보여줘	TODO_CMD
+3번 항목 지워?	TODO_CMD
+네이버에서 항공권 검색해줘	SEARCH
+9번항목지워	TODO_CMD
+음 다음 달 3일 세 시 면접 일정 츠가	TODO_ADD
+리 기사 번호 적어놔	MEMO
+장 본 것 메메모해줘	MEMO
+다음에서 항공권 찾아줘	SEARCH
+내일 저녁 일곱 시에 면접 잡아줘	TODO_ADD
+구근켜	OPEN_APP
+학원 대리러가기 할 일 추가	TODO_ADD
+적어	MEMO
+인스타그램실행시켜줘	OPEN_APP
+내티맵켜줘	OPEN_APP
+준호한테 급하게 전화해줘	CALL
+번호세탁소로건어줘	CALL
+중요한 전화번호메모해줘	MEMO
+웹툰 앱 열어줘	OPEN_APP
+내 카톡 켜줘	OPEN_APP
+주차잫좀찾아봐	SEARCH
+주차장 검색 좀해줘	SEARCH
+트위치 실헹시켜줘~	OPEN_APP
+전기요금 내기 잊지 말고 챙교줘	TODO_ADD
+달러 환율 위치 찾아줘?	SEARCH
+메모모 남겨줘	MEMO
+음 구글에 로또 번호 쳐줘	SEARCH
+맨 처음으로!	TODO_CMD
+아홉 시에 병원 진료 잡아줘	TODO_ADD
+아 그 인스타실행시켜줘	OPEN_APP
+어 와이프한테전화해주세요	CALL
+저기 8번 완료 처리	TODO_CMD
+카센터한테 전화 한 통 해줘	CALL
+이건 매모야	MEMO
+내크팡켜줘	OPEN_APP
+지연한테 전화 좀 걸어줘	CALL
+받아 족어줘	MEMO
+아이 키 크는 법 정보 좀 더 찾아줘.	SEARCH
+김치찌개레시피위치찾아줘	SEARCH
+전화 건어줘	CALL
+점심 열두 시에 면접 잡아	TODO_ADD
+설거지하기등록해줘	TODO_ADD
+항공권 얼마인지 좀 찾아줘	SEARCH
+저기 전기요금 내기 목록에넣어놔	TODO_ADD
+학원 데리러 가기 할 일추가	TODO_ADD
+오늘 한 일 어둬	MEMO
+번호이비인흐과로 걸어줘	CALL
+다음에서회사근처식당좀찾아봐	SEARCH
+메머집에사야할것	MEMO
+112한테 급하게전화해줘	CALL
+채크해줘.	TODO_CMD
+문자열어	OPEN_APP
+배달의민족띄워줘	OPEN_APP
+생일 선물 후보 메모 좀 해줘	MEMO
+로또 번호 얼마인지 좀 찾아줘	SEARCH
+토스 좀 열어봐	OPEN_APP
+오늘할인뭐있어	TODO_CMD
+설거지하기 잊지 않게 추가해줘~	TODO_ADD
+남은 개수알려줘.	TODO_CMD
+메모남겨줘!	MEMO
+영어 단어 얼마인지 좀 찾아줘	SEARCH
+은행 비밀번호 힌트 매모해줘	MEMO
+휴휴대폰에 있는 페이스북 열어줘	OPEN_APP
+티맴띄워줘	OPEN_APP
+이모한테 급하게전화해줘	CALL
+리사무소한테 전화해줘	CALL
+내일 회의는 세시 적어둬	MEMO
+3시에 회의잡아줘	TODO_ADD
+카 켜	OPEN_APP
+도 실행해줘	OPEN_APP
+동탄 맛집 위치 찾아줘	SEARCH
+메모 좁 해줘	MEMO
+어 메모해 둬!	MEMO
+10시 30분에 점검 잡아줘	TODO_ADD
+김 데리 번호 메모 좀해줘	MEMO
+회 아이디어 라고메모해	MEMO
+토스 좀 켜줘	OPEN_APP
+우산 챙기기 추가해줘	TODO_ADD
+유튜브에서 로또 번호 찾아줘	SEARCH
+그 삭제해줘	TODO_CMD
+티맵 열어	OPEN_APP
+사장님전화걸어	CALL
+6번 항목 지워	TODO_CMD
+아홉시에빨래하기알람추가	TODO_ADD
+두시에회의잡아줘	TODO_ADD
+지금몆 개야	TODO_CMD
+3번삭제해줘	TODO_CMD
+회사근처싴당위치찾아줘	SEARCH
+저기 전화 걸어줘	CALL
+운동하기 할 일 추가	TODO_ADD
+카메라 열어	OPEN_APP
+전화 열어줘	OPEN_APP
+금요일 10시 30분 발표 있다고등록해줘	TODO_ADD
+아 그 구글 실행해줘	OPEN_APP
+아 그 내일 3시 매주 목요일 회의	TODO_ADD
+지금 바로 현우한테전화해	CALL
+남을 거 알려줘!	TODO_CMD
+지금 바로장인어른한테 전화해	CALL
+어늘 한일 적어둬	MEMO
+설지하기 등록해줘	TODO_ADD
+긴급 전화 걸어줘?	CALL
+젘어줘	MEMO
+적오줘~	MEMO
+12월5일3시교육일정추가	TODO_ADD
+장머님한테 콜	CALL
+아 그 메모 차 키 위치	MEMO
+몆개남았는지알려줘	TODO_CMD
+근처 논문 찾줘	SEARCH
+내시계켜줘	OPEN_APP
+어 당근마켓 좀 열어봐	OPEN_APP
+네이버검색해줘.	SEARCH
+아이키크크는법알려줘	SEARCH
+동탄맛집 검색	SEARCH
+어 생각난거 적어놔	MEMO
+저기 설거지하기추가해줘	TODO_ADD
+다음 달 3일저녁 약속 등록	TODO_ADD
+구글에서고양이 영상 찾아줘	SEARCH
+어 웹툰 좀 켜줘	OPEN_APP
+논문 검색	SEARCH
+인터넷에서논문 검색	SEARCH
+저기 페이스붘 열어줘	OPEN_APP
+아 그 집에사야할것적어둬	MEMO
+핸드폰 인스타그램 열어줘	OPEN_APP
+아 그 생각난 거적어놔	MEMO
+엄마한태 전화좀	CALL
+영어단어찾야줘	SEARCH
+아 그 몇 개 남았는지 알려줘	TODO_CMD
+매주금요일3시미팅추가.	TODO_ADD
+근처 약국 알려줘	SEARCH
+장보기 목록에 넣어놔	TODO_ADD
+다 거 보여줘	TODO_CMD
+수리기사번호메머좀해줘	MEMO
+줌좀 열어봐	OPEN_APP
+음 전기요금내기잊지말고챙겨줘	TODO_ADD
+자동차검사받기넣어줘?	TODO_ADD
+남은 개수알려줘?	TODO_CMD
+음 남은 거 뭐야	TODO_CMD
+시계 켜	OPEN_APP
+차량 점검검일 라고 메모해	MEMO
+오늘 본본 영화 적어둬	MEMO
+네이버에서공권좀찾아봐	SEARCH
+어 택배받기넣어줘.	TODO_ADD
+핸드폰으로 동생한테 전화해줘	CALL
+중고차 시세 찾아줘	SEARCH
+보험 갱신하기 등록해줘	TODO_ADD
+은행한테 연결헤줘	CALL
+7벌 항목 지워	TODO_CMD
+홍삼 가격찾아줘	SEARCH
+드폰 배달의민족 열어줘?	OPEN_APP
+타이정지	TODO_CMD
+카센터한테 전화해줄래	CALL
+집에 사야 할것 메모 좀 해줘	MEMO
+쿠팡팡에서비트코인시세검색해줘	SEARCH
+아 그 아이숙제라고메모해	MEMO
+멜론 열어줘	OPEN_APP
+음 오늘 할 일 뭐 있어	TODO_CMD
+장모님한테 전화좀	CALL
+쿠팡겁색해줘	SEARCH
+지금바로129한테전화해	CALL
+점심 열두 시에 미팅 잡아줘	TODO_ADD
+쿠팡에서 속보 뉴스찾아줘	SEARCH
+내메모장켜줘	OPEN_APP
+음 서울 날씨 위치 찾아줘	SEARCH
+쿠팡 좀열어봐	OPEN_APP
+약속 장소 매모해줘	MEMO
+상태 홬인~	TODO_CMD
+항공권 점찾아봐	SEARCH
+카메라 열오	OPEN_APP
+장 번 것 메모해줘?	MEMO
+장본것적적어놔~	MEMO
+빨래하기햘일추가	TODO_ADD
+체크해줘!	TODO_CMD
+근처중고차 시세 찾아줘	SEARCH
+인스타 띄워줘	OPEN_APP
+휴대폰에있는일정열오줘	OPEN_APP
+수진한테 전화해주세요	CALL
+와이프에게존화좀	CALL
+카메라 켜줘	OPEN_APP
+매주 목요일 여섯 시 회의 츠가	TODO_ADD
+남은 항목 얄려줘	TODO_CMD
+타타이머 정지	TODO_CMD
+전화해줘	CALL
+면접 준비하기 챙기기 추가	TODO_ADD
+구글에서 중고챠 시세 찾아줘?	SEARCH
+수진한테전화좀걸어줘	CALL
+음 트위치 좀 켜줘	OPEN_APP
+인수타그램 열어 줘	OPEN_APP
+면접준비하기넣어줘	TODO_ADD
+집에 사야 할 것 메모해줘?	MEMO
+학원데리러가기넣어줘	TODO_ADD
+여섯 시에 약 먹기 알람 추가	TODO_ADD
+내일 세 시에 친구 만나나기 잡아줘	TODO_ADD
+중국국집한테전화좀	CALL
+핸드폰으로현우한테전화해줘	CALL
+모레 3시 점검 있있다고 등록해줘	TODO_ADD
+영어 단어 위치 찿아줘.	SEARCH
+근처 고양이영상 찾아줘	SEARCH
+끋났어	TODO_CMD
+장모님한한테전화해줘	CALL
+끝났오	TODO_CMD
+119한테 전화 좀 걸오줘	CALL
+다음에서 전기차 보조금 검색해줘	SEARCH
+기차표 검색	SEARCH
+오늘 저녁 요섯 시 점검 일정 추가	TODO_ADD
+운동햐기 넣어줘	TODO_ADD
+내일세시에면접잡아줘	TODO_ADD
+메모좀 헤줘	MEMO
+음 몇 개 남았는지알료줘	TODO_CMD
+차량점검일메모해줘	MEMO
+차 키위치 매모 좀 해줘	MEMO
+아이 숙제메모 좀 해줘.	MEMO
+차량 점검일 적어둬	MEMO
+쿠팡에서 중고차 시세 검색헤줘	SEARCH
+수리 기사 번호 적어놔?	MEMO
+근처 중고차 시세 찾야줘	SEARCH
+아이 숙제 적어둬	MEMO
+이전페이지지	TODO_CMD
+오눌 본 영화 메모 좀 해줘	MEMO
+쟈동차 검사 받기 목록에 넣어놔	TODO_ADD
+음 다음에서부산날씨좀찾아봐	SEARCH
+쓰레기버리기해야되니까챙겨줘	TODO_ADD
+전기요금 내기 넣어줘	TODO_ADD
+근처 축구 경기 결과 찾아줘	SEARCH
+받아 적어줘.	MEMO
+전화걸어줘	CALL
+페이스북 앱 열줘	OPEN_APP
+디스코드열어줘	OPEN_APP
+지금 몇개야	TODO_CMD
+장 본것 적어둬	MEMO
+5번 왈료 처리	TODO_CMD
+아들로 전화해줘	CALL
+메모 차량 점검일.	MEMO
+이건 메모야.	MEMO
+지금 바로박과장한테 전화해	CALL
+이모한테전화걸어줘	CALL
+핸드폰카카오맵열어줘!	OPEN_APP
+요즘 달러 환율 뉴스 찾아줘	SEARCH
+음 동탄맛집어떻게하는지찾아봐	SEARCH
+장 본 것 메모해줘	MEMO
+어 알람 좀켜줘	OPEN_APP
+몇 개 남았는지 알려줘.	TODO_CMD
+핸드폰으로 이비인후과한테 전화해줘	CALL
+구글에서 축구 곃기 결과 좀 찾아봐	SEARCH
+완려로바꿔줘	TODO_CMD
+상태 확인?	TODO_CMD
+캘린더열어줘	OPEN_APP
+고양이영상알려줘	SEARCH
+메모해 놔?	MEMO
+타이머시작	TODO_CMD
+수로전화	CALL
+내일아홉시차량점검있다고등록해줘	TODO_ADD
+수리 기사 번호 적어둬	MEMO
+메모 을행 비밀번호 힌트	MEMO
+음 맨 처음으로	TODO_CMD
+갠러리 열어	OPEN_APP
+자취 요리 검색 좀 해줘	SEARCH
+저기 약속장소메해줘	MEMO
+김부장한테콜	CALL
+다시 작	TODO_CMD
+맨아래러!	TODO_CMD
+129한테전화걸어	CALL
+구글에 로또 번호 쳐줘	SEARCH
+매일두시에쟝보기넣어둬	TODO_ADD
+삼촌한테전화해줘	CALL
+스포티티파이 실행시켜줘	OPEN_APP
+초기기화	TODO_CMD
+다음에서아이키크는법검색해줘	SEARCH
+아 그 6번완료처	TODO_CMD
+밭아적어줘	MEMO
+저기 이전 페이지	TODO_CMD
+서울 날씨 검색해줘	SEARCH
+음 받야 적어줘	MEMO
+구글에서 홍삼 가격 좀 찾아봐	SEARCH
+저기 메모좀해줘	MEMO
+차 키 위치 메모 좀 해줘	MEMO
+자동차 검사 받기 넣어줘	TODO_ADD
+상태 확인	TODO_CMD
+세 시에 점검 잡야줘	TODO_ADD
+타이머 멈춰줘줘	TODO_CMD
+위로 려줘	TODO_CMD
+약 먹기 해야 되니까 챙겨줘	TODO_ADD
+우산 챙기기 잊지않게 추가해줘	TODO_ADD
+아뺘한테연결해줘	CALL
+남은 개수 얄려줘	TODO_CMD
+차 키 위치 적어둬!	MEMO
+아 그 방금 한말 메모해줘	MEMO
+다음!	TODO_CMD
+다음에서비트코인시세좀찾아봐	SEARCH
+남남은 개수 알려줘	TODO_CMD
+휴대폰에있는크롬열오줘~	OPEN_APP
+회의아이디어라고메모해	MEMO
+이번 주말 아침 요덟 시 점검 일정 추가	TODO_ADD
+방금 한 말 메모해	MEMO
+드라이브 좀 열어봐	OPEN_APP
+내 카카오 켜줘	OPEN_APP
+적적어줘.	MEMO
+내일 10시 30분에 상담 잡아줘	TODO_ADD
+트위치 앱열어줘	OPEN_APP
+아 그 적어줘	MEMO
+일시젛지	TODO_CMD
+저기 내일 여섯 시에 약속 넣어줘	TODO_ADD
+핸드폰으로미영한테전화해줘	CALL
+타이머멈춰줘~	TODO_CMD
+아 그 매일 점심 열두 시에 우산 챙기기 넣어 둬	TODO_ADD
+타이머 정정지	TODO_CMD
+전기요금 내기 챙기기 추가!	TODO_ADD
+유튜브 좀 켜줘	OPEN_APP
+최실장할테 전화해줘	CALL
+중고차시세검색좀해줘	SEARCH
+목록 비워줘	TODO_CMD
+생각난거 적어놔놔	MEMO
+메시지 쿄	OPEN_APP
+음 매일 두 시에 병원예약하기 넣어 둬	TODO_ADD
+장모님전화걸어줘	CALL
+비트코인 시새 찾아줄래	SEARCH
+번호호 지연로 걸어줘	CALL
+네이보켜줘	OPEN_APP
+인스타구램 열어줘	OPEN_APP
+인스타애서 자취 요리 좀 찾아봐	SEARCH
+리마인더차세차햐기.	TODO_ADD
+핸드폰 네이버 열어줘?	OPEN_APP
+보험 갱신하기 리마인도 설정해줘	TODO_ADD
+남운 항목 알려줘	TODO_CMD
+내일3시매주목요일회의?	TODO_ADD
+회사 근처 싴당 알려줘	SEARCH
+내일에발표추가해줘.	TODO_ADD
+방굼 말한 거 적어둬	MEMO
+다음 검색헤줘	SEARCH
+음 거 보여줘	TODO_CMD
+은행한테 콜	CALL
+구글에서 핳공권 좀찾아봐	SEARCH
+패이스북 열어 줘	OPEN_APP
+은행 비밀번호 힌트 메모좀 해줘	MEMO
+댜지워줘	TODO_CMD
+은행 비밀벌호 힌트 적어둬	MEMO
+드라이부켜	OPEN_APP
+탸이머시작	TODO_CMD
+넷플릭스앱열어줘	OPEN_APP
+어 메모 좀 해줘	MEMO
+축구 경기 결과 알려줘	SEARCH
+남은 개수 얄려줘.	TODO_CMD
+요즘 자취 요리뉴스 찾아줘	SEARCH
+메모해둬?	MEMO
+적어놔~	MEMO
+은한테 전화 걸어줘	CALL
+구글에서 항공권 좀 찾아봐	SEARCH
+갠러리열어줘	OPEN_APP
+매주금요일 3시 약속 추갸	TODO_ADD
+아빠한테전화좀해줘	CALL
+타이머 정지	TODO_CMD
+속보뉴스어떻게하는지찾아봐	SEARCH
+항곻권 알려줘	SEARCH
+아빠한테 화 걸어	CALL
+1본 삭제해줘	TODO_CMD
+세탁소로 연결해줘	CALL
+오늘 저녁약속 등록	TODO_ADD
+동생에게 전화	CALL
+위로올려줘~	TODO_CMD
+5번 완료처리	TODO_CMD
+와이프한테콜	CALL
+세탁소러 전화해줘	CALL
+이번 주말 회의 등록	TODO_ADD
+저기 팀장님한테 콜	CALL
+증고차시세검색	SEARCH
+기차표 위치찾아줘!	SEARCH
+휴대폰에 있는파일 열어줘	OPEN_APP
+어 치한테급하게전화해줘	CALL
+다음 달 3일 3시 상담 있다고 등록해줘	TODO_ADD
+그 줄 삭제해줘~	TODO_CMD
+내일 3시 매주 목요일회의	TODO_ADD
+그 항목 완료러~	TODO_CMD
+쓰레기버리기 잊지 않게 추가해줘	TODO_ADD
+모레아홉시상담있다고등록해줘	TODO_ADD
+음 댜시시작	TODO_CMD
+맨위러	TODO_CMD
+카카오톡 열어?	OPEN_APP
+밯금 말한 거 적어둬	MEMO
+줌 열어줘	OPEN_APP
+9번 항먹 지워	TODO_CMD
+음 지금 몇개야	TODO_CMD
+맬위로?	TODO_CMD
+당근마켓 좀 쿄줘	OPEN_APP
+타이이머시작!	TODO_CMD
+내캘린더 켜줘	OPEN_APP
+갤러리 켜	OPEN_APP
+메모오늘본영화	MEMO
+타이머 작	TODO_CMD
+오 한 일 적어둬	MEMO
+장보기 추가해줘	TODO_ADD
+두 시에 자돟차 검사 받기 알람 추가	TODO_ADD
+어 받야 적어줘	MEMO
+알람 열어줘	OPEN_APP
+음 다음 검색해줘	SEARCH
+파일 좀 열어봐.	OPEN_APP
+수기사번호적어둬	MEMO
+이전페이지~	TODO_CMD
+위로 얼려줘	TODO_CMD
+자동차 겁사 받기 해야 하니까 꼭 추가해	TODO_ADD
+장모님한테전화 걸어줘	CALL
+내일회의는 세 시 적어둬~	MEMO
+생각난 거 적어놔?	MEMO
+몇개남얐는지알려줘	TODO_CMD
+내일 네 시 반에 교육 잡아줘	TODO_ADD
+차 세차하기 등록해해줘	TODO_ADD
+번호 129로걸어줘	CALL
+멜론 실행시켜줘	OPEN_APP
+중국집테 전화 좀 걸어줘	CALL
+갤러리 열어 줘	OPEN_APP
+축구굥기결과어떻게하는지찾아봐	SEARCH
+중요한전화번호 메모해줘	MEMO
+아이 숙제 적오둬	MEMO
+병원 예약하기 추가해줘	TODO_ADD
+기록헤줘.	MEMO
+이사장님에게 전화 좀.	CALL
+어 6벌 지워줘	TODO_CMD
+저기 검색해줘	SEARCH
+장인어른에게전화 좀	CALL
+방금 말한 거 적오둬	MEMO
+유튜브 앱 열어줘	OPEN_APP
+티맵좀켜줘	OPEN_APP
+수진한테 전화 걸어줘	CALL
+방금한말메모헤줘	MEMO
+배민열어	OPEN_APP
+일시정정지.	TODO_CMD
+6벌 항목 지워	TODO_CMD
+세 시에 차량 점검 잡아줘	TODO_ADD
+내인 3시매주 목요일 회의	TODO_ADD
+수리 기사 번호 라고 메모해	MEMO
+휴대폰에 있는 카카오톡 열어줘	OPEN_APP
+네이버열어줘	OPEN_APP
+긴급전화걸어어줘	CALL
+드라이브 띄워줘?	OPEN_APP
+쓰레기버리기넣어줘	TODO_ADD
+메모 회의아이디어	MEMO
+이사장님한테 절화해 줘	CALL
+방금 한 먈 메모해줘	MEMO
+음 취소헤	TODO_CMD
+메모모남겨줘	MEMO
+1345한테급하게전화해줘	CALL
+남은 거 알려줘?	TODO_CMD
+목록 보여줘	TODO_CMD
+전기차 보조금 위치 찾아줘	SEARCH
+은 거 알려줘.	TODO_CMD
+어 네이버에서축구 경기 결과 검색해줘	SEARCH
+김부장한테전화해줘	CALL
+주차장 검색	SEARCH
+목롴 비워줘	TODO_CMD
+야들한테 콜해줘	CALL
+유튜브뮤짘 켜.	OPEN_APP
+다 시작	TODO_CMD
+드라이 켜	OPEN_APP
+묜접 준비하기 추가해줘	TODO_ADD
+각난거적어놔	MEMO
+핸드폰멜론 열어줘	OPEN_APP
+누나한테전화할통해줘?	CALL
+그 줄삭제해줘	TODO_CMD
+면접 준비하기 해야 되니까 챙겨줘	TODO_ADD
+9벌지워줘.	TODO_CMD
+내 넷플릭스 켜줘	OPEN_APP
+집에사야할것라고메모해	MEMO
+장인어른로 전화해줘	CALL
+내일 3시 매주 뫀요일 회의	TODO_ADD
+김치찌개레시피찾아줘	SEARCH
+회사근처식당알려줘	SEARCH
+근처 속보뉴스 찾아줘	SEARCH
+부산 날씨 올마인지 좀 찾아줘	SEARCH
+요즘 근처 약국 뉴스찾아줘	SEARCH
+처기화~	TODO_CMD
+남은 거알려려줘?	TODO_CMD
+달러 환율찾아줄래	SEARCH
+휴대폰애있는구글열어줘	OPEN_APP
+메머좀 해줘	MEMO
+저기 방금 한말 메모해줘	MEMO
+납은항목알려줘	TODO_CMD
+매주금요일네시반차량점검추가	TODO_ADD
+계산기 좀 열어봐	OPEN_APP
+남은 거 알려줘!	TODO_CMD
+5번 완료 처리?	TODO_CMD
+쿠퍙에서 서울 날씨 검색해줘	SEARCH
+로또 번호 정보 좀 더 찾아줘	SEARCH
+자동차 검사 받기 추갸해줘	TODO_ADD
+팁장님한테 전화좀 걸어줘	CALL
+내일 회의는 세 시 라고 메모해	MEMO
+메모 김리 번호	MEMO
+잫인어른한테전화해줘	CALL
+카메랴 켜줘	OPEN_APP
+6번항목지워	TODO_CMD
+112한태콜~	CALL
+지굼 바로 부동산한테 전화해	CALL
+오늘 할 일 뭐 있	TODO_CMD
+요즘아이키크는법뉴스찾아줘	SEARCH
+다음 달 3일 아침 여덟 시 약속 있다고 등해줘	TODO_ADD
+집에 사야 할것 적어둬	MEMO
+제일위로올료줘	TODO_CMD
+은행 업무 보기 잊지 않게 추가해줘	TODO_ADD
+할야버지에게전화좀~	CALL
+을행비밀번호힌트메모좀해줘	MEMO
+네이버지도 열어	OPEN_APP
+댜음?	TODO_CMD
+휴대폰에있는인스타열어줘	OPEN_APP
+유튜브열어?	OPEN_APP
+음 메모 김 대리 번호	MEMO
+인스타에서 항공권 좀 찾아봐	SEARCH
+리마인더은행업무보기	TODO_ADD
+이번 주말 친구 만나기 등록	TODO_ADD
+오늘 본 영화 라거 메모해	MEMO
+중고차시세정보좀더찾아줘!	SEARCH
+근처영어 단어 찾아줘	SEARCH
+비트코인 시세 얼마인지 좀 찾아줘	SEARCH
+아이 숙제 적어놔	MEMO
+위로올려줘.	TODO_CMD
+전부 지워!	TODO_CMD
+김선생로 전화	CALL
+음 요즘고양이영상뉴스찾아줘	SEARCH
+장본 것 적어 놔	MEMO
+3번워줘	TODO_CMD
+오늘할일뭐있있어	TODO_CMD
+근처약국 위치 찾아줘.	SEARCH
+8번항목 지워	TODO_CMD
+인스타 켜줘	OPEN_APP
+다시시작작	TODO_CMD
+김브장한테 전화해줄래	CALL
+메시지좀켜줘	OPEN_APP
+은행한테 전화할 통 해줘	CALL
+두 시에 발표 잡아줘	TODO_ADD
+지금금몇개야	TODO_CMD
+카카오맵좀켜줘	OPEN_APP
+이모로연결해줘	CALL
+상테 확인	TODO_CMD
+논문알려줘	SEARCH
+몇개 남았는지 알려줘	TODO_CMD
+카메라 좀 열어봐	OPEN_APP
+이번 주말아홉 시에 회의 넣어줘	TODO_ADD
+검색해줘?	SEARCH
+12월5일점심열두시상담있다고등록해줘	TODO_ADD
+지도열어줘	OPEN_APP
+저기 아버지로 연결해줘.	CALL
+금요일에 발표 추가해줘	TODO_ADD
+7본 완료 처리	TODO_CMD
+캬톡 좀 열어봐	OPEN_APP
+관리사무소한태 콜!	CALL
+위로 올려줘	TODO_CMD
+아 그 전화걸오줘	CALL
+미영로존화해줘	CALL
+내 파일 켜줘	OPEN_APP
+차 키위치 적어 놔	MEMO
+6번지워줘	TODO_CMD
+타이머 정	TODO_CMD
+핸드폰스포티파이열어줘	OPEN_APP
+논문어떵게하는지찾아봐	SEARCH
+남은 거 얄려줘	TODO_CMD
+음 장 본 것 매모 좀 해줘	MEMO
+리마인더 보험 겡신하기	TODO_ADD
+다다음	TODO_CMD
+넷플릭스좀 열어봐	OPEN_APP
+달로 환율 찾아줘	SEARCH
+메모해	MEMO
+받아 적줘	MEMO
+남은 항목 알려줘	TODO_CMD
+12월5일면좁등록	TODO_ADD
+매 토요일 두 시 상담 추가	TODO_ADD
+내인 회의는세 시 적어 놔	MEMO
+받아적어줘	MEMO
+와이프한테 전화 좀 해줘	CALL
+드라이브 열어	OPEN_APP
+매주 월요일 네 시 반 차량 점검 추가	TODO_ADD
+그줄삭제헤줘	TODO_CMD
+그거워	TODO_CMD
+아 그 매주 금요일 여섯 시 치과 예약 추가	TODO_ADD
+서울날씨검색좀해줘	SEARCH
+인스타에서 고양이영상 검색해줘	SEARCH
+번역기좀 켜줘	OPEN_APP
+전기차 보조금 얼마인지 좀찾아줘	SEARCH
+동탄맛집알료줘	SEARCH
+지지도 띄워줘	OPEN_APP
+다음거보여줘	TODO_CMD
+유튜브에서 김치찌개 레시피 좀 찾아봐	SEARCH
+구글에 홍삼 가격 쳐줘	SEARCH
+셍각난 거적어놔	MEMO
+일 위로 올려줘	TODO_CMD
+방금 말한한 거 적어둬	MEMO
+12원 5일 세 시 친구 만나기 일정 추가	TODO_ADD
+설정 앱 열어줘	OPEN_APP
+다음 검색해줘	SEARCH
+인터넷에서 김치찌개 레시피 검색	SEARCH
+치과한테 급하게 전화해줘	CALL
+생일 선물 사기 잊지 않게 추가해줘.	TODO_ADD
+남은 항목 알려줘?	TODO_CMD
+방금 한 말 메모해줘.	MEMO
+비트코인 시세 검색 좀 해줘!	SEARCH
+저기 밭아 적어줘	MEMO
+카카오톡 실행해줘	OPEN_APP
+타이머머꺼줘	TODO_CMD
+음 다시시작	TODO_CMD
+메모 약속 장소!	MEMO
+갤러리연어줘!	OPEN_APP
+구글앱 열어줘	OPEN_APP
+홍삼 가격 좀 찾아봐~	SEARCH
+구급대한테 전화해줄래	CALL
+배달의밀족 좀 켜줘	OPEN_APP
+메모 좀 헤줘	MEMO
+음 끝.	TODO_CMD
+구급대로연결해줘	CALL
+면접준비하기 챙기기 추가	TODO_ADD
+메시지 실행해줘	OPEN_APP
+카카오맵 열어줘	OPEN_APP
+내일 회의는 새 시 메모해줘	MEMO
+장 본 적어 놔	MEMO
+매모장 켜	OPEN_APP
+카센터에게 전화해	CALL
+오늘할 일 뭐 어	TODO_CMD
+속보 뉴스 곰색	SEARCH
+카카오맵 좀켜줘	OPEN_APP
+유튜브열오줘	OPEN_APP
+근초 영어 단어찾아줘	SEARCH
+축구 경기 결과 어떻게 하는지 찾아봐	SEARCH
+어 약속장소적어놔.	MEMO
+저기 근처아이키쿠는법찾아줘	SEARCH
+근처중고차시세찾아줘	SEARCH
+빨래하기 추가 좀 해줘	TODO_ADD
+오는저녁저녁일곱시에친구만나기넣어줘	TODO_ADD
+학원 데리러 가기할 인 추가	TODO_ADD
+그 줄 삭제헤줘	TODO_CMD
+휴대폰에 있는 유튜브뮤직 열어줘	OPEN_APP
+일시지	TODO_CMD
+구글에 서울 날씨쳐줘	SEARCH
+중요한 전화번호 적어 놔	MEMO
+부산날씨검색해줘	SEARCH
+넷플릭스열어	OPEN_APP
+오늘 본 영화 메모 좀 해줘	MEMO
+아빠한테전화걸어	CALL
+6번 항목지워	TODO_CMD
+페이지 넘교	TODO_CMD
+시계열어줘	OPEN_APP
+아 그 메모좀해줘	MEMO
+쓰레기 버리기 잊지 고 챙겨줘	TODO_ADD
+전화화해줘.	CALL
+메모 아이 숙제	MEMO
+전기차 보조금 알려줘	SEARCH
+축구 경기 결과 정보 좀더 찾아줘	SEARCH
+김치찌개 레시피 찾아줘	SEARCH
+두 시에 면접 잡야줘	TODO_ADD
+메모모 약속 장소	MEMO
+네이버에서 속보 뉴스 좀 찾아봐	SEARCH
+세탁소에게전화	CALL
+내줌켜줘	OPEN_APP
+기차표검색 좀 해줘	SEARCH
+서울날씨정보좀더찾아줘	SEARCH
+오늘 저녁에 속 추가해줘	TODO_ADD
+장본 것 메모 좀 해줘	MEMO
+카카오맵 열어	OPEN_APP
+6번 지지워줘	TODO_CMD
+생일 선물 사기잊지 말고 챙겨줘	TODO_ADD
+핸드폰 티맵 열어줘	OPEN_APP
+은행한테 전화해주세요	CALL
+약속 장소 적어둬	MEMO
+음 우산챙기기챙기추가	TODO_ADD
+인스타띄워줘	OPEN_APP
+누나에게전화해	CALL
+이사장님로연결해줘	CALL
+이번 주말에 면접 추가해줘	TODO_ADD
+스포티파이 띄워줘	OPEN_APP
+내일 3시 매주 목요일 회의!	TODO_ADD
+중고차시세 찾야줘	SEARCH
+요즘서울날씨뉴스찾아줘	SEARCH
+아 그 번호 이모로 걸어줘	CALL
+생각난고적어놔	MEMO
+넷플릭스 앱 열어줘!	OPEN_APP
+김대리호메모해줘	MEMO
+휴대폰에 있는 트위치 열어줘	OPEN_APP
+내일 여섯 시에 저녁 약속 잡아줘	TODO_ADD
+차 키 위치 메모 좀 해줘!	MEMO
+메모해 놔놔	MEMO
+2번삭제해줘~	TODO_CMD
+드라이브 좀켜줘	OPEN_APP
+다움거보여줘~	TODO_CMD
+팀장님로 전해줘	CALL
+내일 아침 여덟 시에 면접 잡아줘	TODO_ADD
+이번 주 금요일 차량 점검 등록	TODO_ADD
+6번 지워줘!	TODO_CMD
+타이머멈춰줘!	TODO_CMD
+문자열오줘	OPEN_APP
+인스타에서 아이 키 크는 법 찾아줘	SEARCH
+맨 처읍으로	TODO_CMD
+구급대한테 콜	CALL
+내일회의는세시메모해줘	MEMO
+아들한테 급하게 전화해줘	CALL
+타이머 시작	TODO_CMD
+로또 번호 알려줘	SEARCH
+페이스북실행시켜줘	OPEN_APP
+몇 개 남았는지알려줘	TODO_CMD
+인터넷에서 회사 근처 식당 겁색	SEARCH
+음 몇개남았는지알려줘	TODO_CMD
+번호 이비인후과로 걸어줘	CALL
+네이버에서 회사 근처 식당 찾아줘	SEARCH
+핸드폰유튜브뮤직열어줘	OPEN_APP
+항공권 위치 찾아줘	SEARCH
+남은 개수알료줘	TODO_CMD
+장인어룬한테전화좀	CALL
+맨아래래로	TODO_CMD
+이건 메모야?	MEMO
+저기 타이모 정지	TODO_CMD
+은행비밀번호 힌트 메모 좀 해줘	MEMO
+아빠할테 급하게 전화해줘	CALL
+메모 좀 해줘~	MEMO
+받아 적어	MEMO
+저기 검섹해줘	SEARCH
+자동차검사받기해야하니꺄꼭추가해	TODO_ADD
+저기 오늘 햔 일 적어둬	MEMO
+카메라좀켜줘	OPEN_APP
+금요일 여섯 시 점검 일정 추가	TODO_ADD
+휴대폰에 있는 다음 열어줘!	OPEN_APP
+쓰레기 버리기 리마인더 설정해줘!	TODO_ADD
+박과장 전화 걸어	CALL
+남운 개수 알려줘	TODO_CMD
+보 갱신하기 리마인더 설정해줘	TODO_ADD
+아 그 인터넷에서 기차표 검색	SEARCH
+다움	TODO_CMD
+끝?	TODO_CMD
+최실장로연결해줘	CALL
+남은 거뭐야	TODO_CMD
+저기 수리 기사 번호 메모해줘	MEMO
+음 김선생 전화 걸어	CALL
+쿠팡에서아이키크는법검색해줘	SEARCH
+아 그 번호 동생로 걸어줘	CALL
+피자집 전화걸어줘?	CALL
+메모 남겨줘!	MEMO
+다음 댤 3일약속 등록	TODO_ADD
+카메라좁열어봐	OPEN_APP
+5번삭제해줘	TODO_CMD
+냠은항목알려줘	TODO_CMD
+다음실행시켜줘	OPEN_APP
+체크해줘~	TODO_CMD
+구글에서아이키크는법찾아줘	SEARCH
+구급대한테 전화 좀걸어줘	CALL
+동탄 맛집 종보 좀 더 찾아줘	SEARCH
+휴대폰에 있는 문자열어줘	OPEN_APP
+운동하기 넣어줘	TODO_ADD
+회사근처식당위치찾아줘	SEARCH
+주차장어떻게하는지찾아봐	SEARCH
+핸드폰으로 소방서한테전화해줘	CALL
+병원 예약하기 챙기기 추가	TODO_ADD
+논문검색	SEARCH
+어 방금 말한 고 적어둬	MEMO
+메모 약속 잫소	MEMO
+팀장님로 전화	CALL
+소방서한테 전화해줘	CALL
+은행한테전화바럄.	CALL
+위러 올려줘.	TODO_CMD
+운동하기 해야 되니까 챙겨줘	TODO_ADD
+어 다음페이지로	TODO_CMD
+당근마켓 앱 열어줘	OPEN_APP
+강아지사질 검색해줘	SEARCH
+아 그 관리사무소한테 전화 걸오	CALL
+아침여덟 시에 회의 잡아줘	TODO_ADD
+아들한테 콜해줘	CALL
+통화 연결헤줘	CALL
+약속 쟝소 메모 좀 해줘	MEMO
+내일 회의는 새 시 적어 놔	MEMO
+매일일 아침 여덟 시에 우산 챙기기 넣어 둬	TODO_ADD
+오늘 본 영화 메모해줘!	MEMO
+저기 이전 페이지!	TODO_CMD
+취취소해	TODO_CMD
+구글에서전기챠보조금검색해줘	SEARCH
+중고차 시세 검색해줘	SEARCH
+이비인후과한테 전화 걸어줘	CALL
+구글에서축구경기결과찾아줘	SEARCH
+약속 장소메모해줘	MEMO
+부산날씨찾야줄래	SEARCH
+7번삭제해줘	TODO_CMD
+아들한테 콜	CALL
+청소하기 해야 되니까 챙겨줘?	TODO_ADD
+오한 일 적어둬	MEMO
+드라이브 켜	OPEN_APP
+이번주말저녁일곱시저녁약속있다고등록해줘	TODO_ADD
+어 사장님로전화해줘	CALL
+부동산한테 전화해주세요	CALL
+생생각난 거 적어놔	MEMO
+우산 챙기기 해야 하니꺄 꼭 추가해.	TODO_ADD
+운동하기등록해줘	TODO_ADD
+맨로	TODO_CMD
+빨래하기 목록에 넣어놔	TODO_ADD
+페이지 넙겨	TODO_CMD
+인스타검색해줘~	SEARCH
+기차펴검색좀해줘	SEARCH
+동생한테 전화좀	CALL
+크롬앱열어줘	OPEN_APP
+이건메머야	MEMO
+다움!	TODO_CMD
+요즘 고양이 영상 뉴스 찾아줘	SEARCH
+민수 전화 걸어	CALL
+다음 달 3일 10시 30분 병원 진료 일정 추가	TODO_ADD
+수진한테전화해줘	CALL
+로또번호찾아줘	SEARCH
+차세차하기 챙기기 추갸	TODO_ADD
+내일 회의는 세시 적어 놔?	MEMO
+오늘 본 영화 랴고 메모해	MEMO
+김 대리 번호 적오 놔	MEMO
+은행 비밀번호 힌트 라고 메머해	MEMO
+김선생한테 전화 한 통 해줘	CALL
+미영에게 전화	CALL
+네이버 켜	OPEN_APP
+상태 확인.	TODO_CMD
+방금먈한 거 적어둬	MEMO
+음 핸드폰으로 현우한테 전화해줘	CALL
+김 대리 번호 적어 놔	MEMO
+동생로 전화	CALL
+리마인더보험 갱실하기.	TODO_ADD
+차 세차하기 할 일 추가	TODO_ADD
+음 5번지워줘	TODO_CMD
+은행 업무 보기 한 일 추가	TODO_ADD
+수리 기사 번호 젘어놔	MEMO
+어 요즘논문뉴스찾아줘	SEARCH
+4번 삭제해줘	TODO_CMD
+내 카카오톡 켜줘	OPEN_APP
+자동차 검사 받기 넣어줘.	TODO_ADD
+형한테 전화해주세요	CALL
+이모한테 전화 걸어	CALL
+동생한테 급하게전화해줘	CALL
+다음 달 3일 아침 여덟 시 약속 일정 추가	TODO_ADD
+운동하기 리마인더 설정해줘	TODO_ADD
+팀장님한테 전화바람	CALL
+음 적어놔놔	MEMO
+오늘 할 일 뭐 있어.	TODO_CMD
+아이키크는법찾아줄래	SEARCH
+메시지 켜	OPEN_APP
+쿠팡 워줘	OPEN_APP
+병원에게 전화 좀~	CALL
+번호아빠로걸어줘	CALL
+부산날씨씨검색해줘	SEARCH
+비트코인 시세 찾아줄래	SEARCH
+강아지 사진검색	SEARCH
+내일 점심 열두 시에점검 잡아줘	TODO_ADD
+근처 비트코인 시세 찾아줘	SEARCH
+채크해줘	TODO_CMD
+메모장본겄	MEMO
+쿠팡에서 자취 요리 찾아줘	SEARCH
+페이지 놈겨	TODO_CMD
+음 메모약속 장소	MEMO
+전화해줘~	CALL
+맨 처음으로~	TODO_CMD
+항공권 좁찾아봐	SEARCH
+김선생에게 전화	CALL
+구글 띄워워줘	OPEN_APP
+삼촌 전화 걸어줘	CALL
+근처 논문 찾아줘	SEARCH
+전기차보조금어떻게하는지찾아봐	SEARCH
+핸드폰인스타열어줘	OPEN_APP
+전기요금내기잊지않게추가해줘	TODO_ADD
+리마인더 쓰레기 버리기	TODO_ADD
+저기 점심열두시에미팅잡아줘	TODO_ADD
+넷플릭스 좀 켜줘	OPEN_APP
+목록보여줘줘!	TODO_CMD
+당근마켓 연어줘	OPEN_APP
+보험 갱신하기 잊지 말고 챙겨줘	TODO_ADD
+112 전화 걸어줘줘	CALL
+누나한테전화좀해줘	CALL
+인터넷에서 로또 번호 검색	SEARCH
+생일 선물 사기 추가해줘	TODO_ADD
+거지워	TODO_CMD
+어 끝낫어	TODO_CMD
+일터넷에서 강아지 사진 검색.	SEARCH
+음 쓰레기버리기챙기기추가	TODO_ADD
+냠은 개수 알려줘~	TODO_CMD
+보험갱신하기 리마인더 설정해줘	TODO_ADD
+다시시작	TODO_CMD
+저기 그거지워	TODO_CMD
+음 취소해?	TODO_CMD
+저기 끝	TODO_CMD
+다다음 열어줘	OPEN_APP
+모레두시차량점검일정추가	TODO_ADD
+수리 기사 번호 메모 좀 해줘!	MEMO
+상상태확인	TODO_CMD
+음 자동차 검사 받기 넣어줘	TODO_ADD
+전부지워	TODO_CMD
+메머해놔~	MEMO
+김 대리 번호 적 놔	MEMO
+어 머레 아침여덟 시 저녁 약속 일정 추가	TODO_ADD
+저기 메모해 둬	MEMO
+핸드폰디스코드열어줘	OPEN_APP
+운동하기 등록해줘	TODO_ADD
+맨위로	TODO_CMD
+민수에게 전화 좀	CALL
+영어 단어 검색	SEARCH
+인터넷에서고양이 영상 검색	SEARCH
+자취 요리 찾아줄래	SEARCH
+생일 선물 사기 목록에 넣어놔	TODO_ADD
+이번 주 금요일에 차량 점검 추가해줘	TODO_ADD
+멜론 실행해줘	OPEN_APP
+음 완료로바꿔줘	TODO_CMD
+매주 일요일 10시 30분 차량 점검 추가	TODO_ADD
+1345 전화걸어	CALL
+3번 삭제해줘~	TODO_CMD
+음 적어줘	MEMO
+축구경기결과검색좀해줘	SEARCH
+네이버에서 쟈취 요리 좀 찾아봐	SEARCH
+9번지워줘	TODO_CMD
+내줌 켜줘	OPEN_APP
+아 그 아내로전화	CALL
+8번 완료 처리	TODO_CMD
+네이버지도열어.	OPEN_APP
+매일점심열두시에자동차검사받기넣어둬	TODO_ADD
+오늘햘일뭐있어	TODO_CMD
+아이 숙제 메해줘	MEMO
+최실장한테존화좀걸어줘	CALL
+설거지하기 목록에 넣어놔	TODO_ADD
+아 그 자취 요리 정보 좀 더 찾아줘	SEARCH
+핸드폰으로 삼촌한테전화줘	CALL
+아내로 전화.	CALL
+음 수리 기사번호 메모 좀 해줘	MEMO
+내 베달의민족 켜줘.	OPEN_APP
+세탁소한테콜해줘	CALL
+통화열결해줘?	CALL
+비워줘줘	TODO_CMD
+메모 좀 해줘!	MEMO
+수진로 전화!	CALL
+요즘 부산 날씨 뉴스 찾아줘	SEARCH
+근처 약국 정보 좀 더 찾아줘	SEARCH
+요즘강아지사진뉴찾아줘!	SEARCH
+아들한테 전화 좀 해줘	CALL
+저기 아들한테전화 좀 건어줘	CALL
+면접 준비하기 할 일 추가	TODO_ADD
+이번 말 여섯 시 치과 예약 일정 추가	TODO_ADD
+휴대폰에있는배달의민족열어줘.	OPEN_APP
+6번삭제해줘!	TODO_CMD
+아 그 구근에 논문쳐줘	SEARCH
+내일 아홉 시 저녁 약속 일정 추가	TODO_ADD
+시계 실행해줘	OPEN_APP
+저기 상태확인	TODO_CMD
+완완료로 바꿔줘	TODO_CMD
+페이지넘겨.	TODO_CMD
+아빠한테전화바람	CALL
+리마인더차세차하기	TODO_ADD
+누나햔테연결해줘	CALL
+매모좀해줘	MEMO
+어 다 지워줘?	TODO_CMD
+생일선물후보라고메모	MEMO
+주차장 어떻게 하는지찾아봐	SEARCH
+모레 세 시 교육 일정 추가	TODO_ADD
+기록해	MEMO
+면접 준비하기 잊지 않게 추가해줘	TODO_ADD
+저녁 일곱 시에 치과 예약 잡아줘	TODO_ADD
+어 장본것적어둬.	MEMO
+이건 메모	MEMO
+1345한테 존화 걸어	CALL
+어 제일 위로 올려줘.	TODO_CMD
+동생한테 전화 걸어	CALL
+음 끝났어	TODO_CMD
+7번 향목 지워	TODO_CMD
+맨아래로.	TODO_CMD
+약국들르기 추가해줘.	TODO_ADD
+다음실행해줘	OPEN_APP
+내일회의는세시적어놔	MEMO
+목록보여줘	TODO_CMD
+음 메모 약속 장소	MEMO
+저기 전화 걸줘	CALL
+남은향목알려줘	TODO_CMD
+로또번호얼마인지좁찾아줘!	SEARCH
+내 디스코드 켜줘	OPEN_APP
+수리 기사 번호 적어둬?	MEMO
+카카어톡띄워줘	OPEN_APP
+최실장전화 걸어	CALL
+핸드폰 전화 열어줘	OPEN_APP
+토스좀켜줘	OPEN_APP
+오늘늘 한 일 적어둬	MEMO
+이번 주 금요일 치과 예약 등록.	TODO_ADD
+구 항목 완료로!	TODO_CMD
+박과장한테 급하게 전화해줘.	CALL
+달러환율어떻게하는지찾아봐	SEARCH
+음 근처약국검색	SEARCH
+그 항목 완료로!	TODO_CMD
+저기 항공권좀찾아봐	SEARCH
+웹툰 열오	OPEN_APP
+지금 뱌로 팀장님한테 전화해	CALL
+다음거보요줘	TODO_CMD
+다음에서논문찾아줘	SEARCH
+서울 냘씨 어떻게 하는지 찾아봐	SEARCH
+방금 한 말 메머해줘	MEMO
+아 그 강아지사진 알려줘	SEARCH
+타머 시작	TODO_CMD
+최실장한테 전화뱌람	CALL
+유튜브뮤직 앱 열어줘	OPEN_APP
+형한테 전화바람	CALL
+내당근마켓 켜줘	OPEN_APP
+주차장검색좀해줘	SEARCH
+지금몇 개야	TODO_CMD
+어 구글 검샠해줘	SEARCH
+어 김치찌개레시피검색좀해줘	SEARCH
+남을거 뭐야	TODO_CMD
+약국에게 전화해?	CALL
+아침 여덟 시에 설거지하기 알람 추가	TODO_ADD
+차량 점검일 메모 좀 해줘	MEMO
+수진한테전화 걸걸어	CALL
+두 시에 학원 리러 가기 알람추가	TODO_ADD
+매주 수요일 3시 차량 점검 추가	TODO_ADD
+2번 삭제해줘.	TODO_CMD
+3번완료처리	TODO_CMD
+저기 목록 비워줘	TODO_CMD
+구급대한테 콜해줘?	CALL
+핸드폰번역기열어줘	OPEN_APP
+경찰서한테 급하게 전화해줘?	CALL
+아 그 메모 남겨줘	MEMO
+택받기넣어줘?	TODO_ADD
+음 타이머정지~	TODO_CMD
+비투코인시세찾아줘.	SEARCH
+매일 네 시 반에 생일선물 사기 넝어 둬.	TODO_ADD
+내일네시반에면잡아줘	TODO_ADD
+오늘 저녁 친구 만나기 등록	TODO_ADD
+어 메모 김 대리 번호	MEMO
+아 그 메모 좀해줘	MEMO
+차량점검일적어둬	MEMO
+김선생한테콜	CALL
+배민 실행해줘	OPEN_APP
+어 매일 저녁일곱 시에 청소하기 넣어 둬	TODO_ADD
+취서해	TODO_CMD
+유튜브에서주차장좀찾야봐	SEARCH
+이번 주말 아침 여덟 시에 미팅 넣어줘	TODO_ADD
+112한테전화걸어줘	CALL
+아 그 티맴 켜	OPEN_APP
+학원 데리러 가기 야 되니까 챙겨줘	TODO_ADD
+티맵연어줘	OPEN_APP
+챠량 점검일 메모해줘	MEMO
+댜음거보여줘	TODO_CMD
+남은 개수 알려줘	TODO_CMD
+회사 근처 식당 검색해줘~	SEARCH
+전화 켜줘	OPEN_APP
+스포티파이띄워	OPEN_APP
+핸드폰으로엄마한테 전화해줘	CALL
+도 켜	OPEN_APP
+전기차 보조금 좀 찾아봐~	SEARCH
+오는 한 일적어둬	MEMO
+형한테전화걸어줘	CALL
+소방서한테콜	CALL
+카센터한테전화해줘	CALL
+네이버켜	OPEN_APP
+세탁소 전화 걸어	CALL
+그글실행해줘	OPEN_APP
+아 그 김 대리 번호적어둬	MEMO
+저녁 인곱 시에 약국 들르기 알람 추가	TODO_ADD
+핸드폰전화 열어줘	OPEN_APP
+설거지하기잊지말고챙겨줘	TODO_ADD
+비트코인 시세얼마인지 좀 찾아줘	SEARCH
+제일 위로 온려줘	TODO_CMD
+목록비줘!	TODO_CMD
+구급대 전화 걸어	CALL
+어 6번 항목 지워	TODO_CMD
+전화 실행시켜줘	OPEN_APP
+강아지 사진찾아줘	SEARCH
+구급대한테 전화걸어	CALL
+매주 일요일 3시 회의 추가	TODO_ADD
+고양이 영상 정보 좀 더 찾아줘	SEARCH
+번역기 켜	OPEN_APP
+제제일위로올려줘	TODO_CMD
+카카오톡 좀 켜줘	OPEN_APP
+유튜브 쿄?	OPEN_APP
+두 시에 차량 점검 잡아줘	TODO_ADD
+청소하기챙기기추가	TODO_ADD
+인스타실행시켜줘	OPEN_APP
+내일 회의는 세시 라고 메모해	MEMO
+달러 환율 찾아줄래	SEARCH
+다음에서속보뉴스좀찾아봐	SEARCH
+축구 경기 결과 좀 찾아봐.	SEARCH
+티맵 띄워줘?	OPEN_APP
+저기 메모헤둬	MEMO
+메모 회의아이디어~	MEMO
+다시 시작.	TODO_CMD
+김치찌개 레시피 좀 찾아봐	SEARCH
+내일 3시매주 목요일 회의	TODO_ADD
+김부장로 전화해줘	CALL
+저기 메모해 놔?	MEMO
+설설거지하기 챙기기 추가	TODO_ADD
+매일 두 시에 학원 데리리러 가기 넣어 둬	TODO_ADD
+서연로전화?	CALL
+중요한 전화번호 메모 해줘	MEMO
+생각난거 적놔	MEMO
+검색해	SEARCH
+크롬 좀 열어봐	OPEN_APP
+방방금한말메모해줘	MEMO
+이비인후과 전화 걸어줘	CALL
+근처주차장찾아줘	SEARCH
+어 완료로 바꿔줘	TODO_CMD
+아 그 차키위치라고메모해	MEMO
+택배 받기 추가해줘	TODO_ADD
+지금바로중국집한테전화해	CALL
+전기요금 내기 목록에 넣어놔	TODO_ADD
+인터넷에서 속보 뉴스 검색	SEARCH
+생일선물후버적어둬	MEMO
+구글에서영어 단어 찾아줘	SEARCH
+집에사야 할 것 적어 놔	MEMO
+오늘늘한일적어둬	MEMO
+유튜브뮤직 좀 켜줘	OPEN_APP
+회의 아이디어 적어둬	MEMO
+현우에게전화해	CALL
+핸드폰으로 현우한테 전화해줘	CALL
+부동산한테전화해줄래	CALL
+장보기추가좀해줘~	TODO_ADD
+매일저녁일곱시에설거지하기넣어둬	TODO_ADD
+쿠팡에서속보 뉴스 검색해줘	SEARCH
+12월 5일 10시 30분 면접일정 추가	TODO_ADD
+타타이머꺼줘	TODO_CMD
+아이 키 크는 법어떻게 하는지 찾아봐	SEARCH
+내 메시지 쿄줘	OPEN_APP
+핸드폰 트위치 열어줘~	OPEN_APP
+몇개남았는지알려줘줘	TODO_CMD
+중요한전화번호적어놔	MEMO
+12월 5일 점심 열두 시에 병원 진료 넣어줘	TODO_ADD
+이번 주 금요일 아홉 시에 차량 점검 넣어줘	TODO_ADD
+설거지하기기 추가해줘	TODO_ADD
+기차표 좀 찾아봐	SEARCH
+근처 동탄맛집 찾아줘	SEARCH
+아 그 장모님한테 존화 걸어줘	CALL
+누나한테 전화바랍	CALL
+집에 샤야 할 것 라고 메모해	MEMO
+페이스북 좀 켜줘~	OPEN_APP
+장인어른한테 전화 걸어	CALL
+내이버 검색해줘!	SEARCH
+구글에 항공권 쳐줘	SEARCH
+8번 완료 처리!	TODO_CMD
+여섯 시에면접 잡아줘	TODO_ADD
+스포티파이 좀켜줘	OPEN_APP
+근처 회사 근처 식당 찾아줘줘	SEARCH
+장버기 리마인더 설정해줘	TODO_ADD
+문자 좀 켜줘	OPEN_APP
+내일 3시에 친구 만나기 잡아줘	TODO_ADD
+저기 내 디스코드 켜줘	OPEN_APP
+배민열어줘	OPEN_APP
+로또 벌호 검색해줘	SEARCH
+웹툰 좀 열어봐.	OPEN_APP
+쿠팡 실헹시켜줘	OPEN_APP
+페이스북 열어	OPEN_APP
+모레에교육추가해줘	TODO_ADD
+삼촌한테 전화해줄래	CALL
+약국전화걸어	CALL
+어 지금 몇 개	TODO_CMD
+부산 날씨 검색	SEARCH
+회사근근처식당검색해줘	SEARCH
+유튜브에서 김치찌개 레시피 찾아줘.	SEARCH
+음 약 먹기 잊지 말고 챙겨줘	TODO_ADD
+인터넷에서비트커인시세검색	SEARCH
+오늘한일적어둬!	MEMO
+네이버 실행시쿄줘	OPEN_APP
+오오늘한 일 적어둬	MEMO
+토스 열어줘.	OPEN_APP
+맨 위러?	TODO_CMD
+김선셍한테 전화 좀 걸어줘	CALL
+홓삼 가격 위치 찾아줘	SEARCH
+핸드폰으로소방서한테전화해줘	CALL
+주차장 정보 좀 더 찾아줘	SEARCH
+아 그 맨 처음로	TODO_CMD
+카카오톡실행시켜줘	OPEN_APP
+어 차 세차하기 잊지 않게 추가해줘	TODO_ADD
+저기 제일위로올려줘	TODO_CMD
+은행업무보기해야하니까꼭추갸해~	TODO_ADD
+8번완료료처리	TODO_CMD
+기차표 정보 좀 더 찾아줘	SEARCH
+인스타좀열어봐	OPEN_APP
+구글에서자취요리좀찾아봐	SEARCH
+미영한테전화좀해줘	CALL
+차 세차하기 해야 하니까 꼭 추가해	TODO_ADD
+아 그 메모남겨줘.	MEMO
+저기 이건 메야	MEMO
+타이머정지~	TODO_CMD
+카센터로 연결해줘	CALL
+남은은항목 알려줘	TODO_CMD
+속보 뉴스 얼마인지 좀 찾아줘?	SEARCH
+영어 단어 좀 찾아봐.	SEARCH
+근처 약국 알료줘	SEARCH
+캘린더 열어줘.	OPEN_APP
+방 한 말 메모해줘	MEMO
+네이버에서근처 약국 찾아줘	SEARCH
+준호한테전화걸어줘	CALL
+어 약국 들르기 해야 하니까 꼭 추가해	TODO_ADD
+배달의민족 좀 열어봐	OPEN_APP
+어 장보기등록해줘	TODO_ADD
+금요일아침여덟시미팅있다고등록해줘	TODO_ADD
+아 그 메모둬	MEMO
+부산날씨어떻게하는지찾아봐	SEARCH
+어 문자켜	OPEN_APP
+쓰레기버리기 추가해줘	TODO_ADD
+완료바꿔줘	TODO_CMD
+타이머종지	TODO_CMD
+웹툰앱 열어줘	OPEN_APP
+저기 타이머 꺼줘	TODO_CMD
+파일 쿄	OPEN_APP
+메모아이숙제~	MEMO
+저기 완료로 바꿔줘~	TODO_CMD
+다음에서 달러 환율 검색해줘	SEARCH
+3시에 친구 만나기 잡아줘	TODO_ADD
+저기 지금 바로 누나한테 절화해	CALL
+김치찌개레시피 어떻게 하는지 찾아봐~	SEARCH
+원장님에게 전화	CALL
+인스타에서회사근처식당좀찾아봐	SEARCH
+오는 본 영화 적어둬	MEMO
+달로환율검색	SEARCH
+아 그 남은 항목 알려줘	TODO_CMD
+메좀해줘	MEMO
+핸드폰으로 세탁소한테 전화해줘	CALL
+최실장로 전화해줘~	CALL
+메모해줘.	MEMO
+카카오톡열오줘?	OPEN_APP
+디스코드 실행해줘줘	OPEN_APP
+메모해줘!	MEMO
+생일 선물 사기리마인더 설정해줘	TODO_ADD
+그 준 삭제해줘	TODO_CMD
+동생한테 전화 좀	CALL
+통화연굘해줘	CALL
+우산 챙기기 챙기기 추가	TODO_ADD
+메모 좀 해줘.	MEMO
+치과로 전화해줘	CALL
+어 민수로전화해줘	CALL
+엄마한테전화걸어	CALL
+네이버에서회사근처식당검색해줘	SEARCH
+계산기켜줘	OPEN_APP
+약속 장소 적어어둬	MEMO
+사장님한테전화해 줘	CALL
+어 비워줘줘	TODO_CMD
+메모장것?	MEMO
+매일 점심 열두 시에 숙제 검사하기 넣어 둬	TODO_ADD
+근처항공권 찾아줘	SEARCH
+맨아레로	TODO_CMD
+취해	TODO_CMD
+아 그 남은거 뭐야	TODO_CMD
+이건매모야	MEMO
+매일 여섯 시에 보험 갱신하기 넣어 둬	TODO_ADD
+다지워줘?	TODO_CMD
+아 그 아빠한테 전화해줘	CALL
+동샣로 전화	CALL
+쿠팡에서 주차장 찾아줘	SEARCH
+아 그 카센터한테전화해주세요	CALL
+내일네시반에차량점검잡아줘	TODO_ADD
+목록보여줘?	TODO_CMD
+김부장에게전화해	CALL
+6벌 삭제해줘	TODO_CMD
+장인어른로전화	CALL
+네이버지도열어	OPEN_APP
+네 시 반에 회의 잡아줘	TODO_ADD
+회사 근처 식당 검색	SEARCH
+8번 향목 지워.	TODO_CMD
+생갹난 거적어놔	MEMO
+저기 네 시 반에 설거지하기알람 추가	TODO_ADD
+청소하기목록에 넣어놔	TODO_ADD
+12월 5일 면좁 등록	TODO_ADD
+속보뉴스검색좁해줘	SEARCH
+웹툰좀열어봐	OPEN_APP
+빨래하기 잊지 말고 챙겨줘	TODO_ADD
+맨 처으로	TODO_CMD
+내알람켜줘	OPEN_APP
+유튜브에서김치찌개레시피찾아줘~	SEARCH
+아 그 운동하기잊지않게추가해줘	TODO_ADD
+티맵 좀 켜줘	OPEN_APP
+중고차 시세 위치 찾아줘	SEARCH
+요즘주차장뉴스찾아줘	SEARCH
+속보 뉴스 찾아아줄래	SEARCH
+핸드폰 배민열어줘	OPEN_APP
+캘린더 켜줘.	OPEN_APP
+점심 열두 시에 차량 점검 잡아줘~	TODO_ADD
+내쿠팡 켜줘	OPEN_APP
+여섯 시에 택배 받기 알람 추가?	TODO_ADD
+설거지하기리마인더설정해줘	TODO_ADD
+매주토요일네시반병원진료추가	TODO_ADD
+회의 아이디디어 적어 놔	MEMO
+이건메모야?	MEMO
+트위치좀 켜줘	OPEN_APP
+근처 달러 환율 찾아줘	SEARCH
+유튜브뮤직띄워줘	OPEN_APP
+생갘난 거적어놔	MEMO
+받아적어줘.	MEMO
+인터넷에서비트코인시세검색	SEARCH
+어 내일 10시 30분에 교육 잡아줘	TODO_ADD
+김부장한테 전화 좀 골어줘	CALL
+지도 열어 줘	OPEN_APP
+지도 좀 켜줘	OPEN_APP
+목록 비워줘!	TODO_CMD
+메시지 앰 열어줘	OPEN_APP
+구글에 고양이 영상 쳐줘	SEARCH
+8번 항목지워	TODO_CMD
+어 휴대폰에 있는 파일 열어줘	OPEN_APP
+메모모수리기사번호	MEMO
+메모좁 해줘	MEMO
+이걸 메모야	MEMO
+저기 네이버지도켜줘	OPEN_APP
+2번항목 지워~	TODO_CMD
+크롬좀열오봐	OPEN_APP
+남은거뭐야	TODO_CMD
+네네이버실행시켜줘	OPEN_APP
+남은고뭐야	TODO_CMD
+크롬켜?	OPEN_APP
+인터넷에소 중고차 시세 검색	SEARCH
+아이 숙제 메모 좀 해줘	MEMO
+당근마켓 열어줘	OPEN_APP
+파일열어줘	OPEN_APP
+이비인후과한테 콜해줘	CALL
+방금말한고적어둬	MEMO
+전화 실행해줘.	OPEN_APP
+내 다음 켜줘	OPEN_APP
+중국집한테전화해줘	CALL
+번역기 앱 열어줘!	OPEN_APP
+휴대폰에 있는 네이버 열어줘	OPEN_APP
+젘어줘~	MEMO
+댜시시작	TODO_CMD
+족어놔	MEMO
+8번 삭제해줘!	TODO_CMD
+수리 기사번호 적어둬	MEMO
+메모해놔.	MEMO
+1번지워줘	TODO_CMD
+구글에강아지사진쳐줘	SEARCH
+모레 아홉 시 미팅 있다고 등록해줘	TODO_ADD
+내 다음 켜줘~	OPEN_APP
+내일 저녁 일곱 시에 교육잡아줘	TODO_ADD
+남을 거 알려줘	TODO_CMD
+메모아이숙재	MEMO
+약국한테 전화 한 통해줘	CALL
+중국집한테전화 걸어	CALL
+강아지사진정보좀더찿아줘	SEARCH
+축구 경기 결과 검색	SEARCH
+12월 5일 점심열두 시 저녁 약석 일정 추가	TODO_ADD
+매모 장 본 것	MEMO
+유튜브뮤직 켜	OPEN_APP
+서울날씨검색	SEARCH
+횽에게 전화해	CALL
+어늘본영화적어둬?	MEMO
+장모님한테콜해줘~	CALL
+오늘 할 일 뭐있어!	TODO_CMD
+근처약국찾아줄래	SEARCH
+내배민켜줘	OPEN_APP
+메모해놔!	MEMO
+1번 워줘	TODO_CMD
+지금 바로 엄마한테 전화해	CALL
+핸드폰유튜브뮤직열어줘~	OPEN_APP
+지도열어 줘	OPEN_APP
+할아버지한테 전화바람	CALL
+아이키크는법정보좀더챶아줘	SEARCH
+부산 날씨 알려줘	SEARCH
+자취 요리 어떻게 하는지 찾야봐	SEARCH
+구급대로전화	CALL
+메모 좀 줘	MEMO
+청소하기잊지않게추갸해줘	TODO_ADD
+112한테 연결헤줘~	CALL
+목록 보여줘!	TODO_CMD
+기록헤줘	MEMO
+메모 중요한 전화번호?	MEMO
+저기 다음에서 비트코인 시세 검색해줘.	SEARCH
+택배 받기 등록해줘	TODO_ADD
+3벌 지워줘	TODO_CMD
+서연 전화 걸	CALL
+저기 캘린더 실행줘	OPEN_APP
+내일에 상담 추가해줘	TODO_ADD
+멜론좀열어봐	OPEN_APP
+저기 적어놔.	MEMO
+줌 좀 켜줘.	OPEN_APP
+학원데리러가기해야니까챙겨줘	TODO_ADD
+아 그 적어놔	MEMO
+119할테 콜	CALL
+근처 고양이 영상 아줘	SEARCH
+2번완료처리	TODO_CMD
+은 비밀번호 힌트 메모 좀 해줘	MEMO
+인스타 검샠해줘	SEARCH
+서울 날씨 검색	SEARCH
+메모 차량 점검일	MEMO
+다음에서근초약국찾아줘	SEARCH
+음 설거지하기목록에 넣어놔	TODO_ADD
+야들전화 걸어	CALL
+매주 수요일 여섰 시 점검 추가	TODO_ADD
+네일3시매주목요일회의	TODO_ADD
+타이 정지	TODO_CMD
+계산기좀켜줘	OPEN_APP
+약먹기등록해줘	TODO_ADD
+배달의민족 앱 열어줘!	OPEN_APP
+핸드폰 다음 열어줘	OPEN_APP
+영어 단어 검색 좀 해줘	SEARCH
+택배받기해야하니까꼭추가해	TODO_ADD
+서연한테 화해주세요	CALL
+매일 여섯 시에 쓰레기 버리기넣어 둬	TODO_ADD
+휴대폰에 있는 네이버 열어줘?	OPEN_APP
+메시지열어줘	OPEN_APP
+누나로 연결해줘	CALL
+몇 개 남얐는지 알려줘	TODO_CMD
+김선생한테 전화 한 통 해줘!	CALL
+지욘한테 전화걸어	CALL
+아내전화걸어줘	CALL
+긴급 전전화 걸어줘	CALL
+리마인더멸접 준비하기	TODO_ADD
+면접준비하기잊지않개추가해줘	TODO_ADD
+학원데리러가기등록해줘	TODO_ADD
+구글좀열어봐	OPEN_APP
+모레 3시 미팅 일정 추가.	TODO_ADD
+근처고양영상찾아줘	SEARCH
+오늘 한 일 젘어둬	MEMO
+중고차 시세 정보 좀 더찾아줘.	SEARCH
+네 시 반에 자동차 검사 받기 알람 추가~	TODO_ADD
+페이스북 켜줘	OPEN_APP
+전기요금내기해야되니까챙겨줘	TODO_ADD
+병원예약하기할일추가	TODO_ADD
+장인어른한테 콜해줘	CALL
+저기 김 대리 번호 적둬	MEMO
+번호 112로 걸어줘	CALL
+다음 패이지로	TODO_CMD
+지욘한테콜해줘?	CALL
+아 그 남은향목알려줘	TODO_CMD
+8번항목지워	TODO_CMD
+겁색해줘	SEARCH
+6번완료처리	TODO_CMD
+쿠팡에서 동탄 맛집 찾아줘	SEARCH
+모레에 미팅 추가해줘	TODO_ADD
+미영로 전화	CALL
+네이버지도점켜줘	OPEN_APP
+이번 주말에미팅 추가해줘	TODO_ADD
+핸드폰으로 민수한테 전화해줘	CALL
+유튜브에서 서울 날씨찾아줘	SEARCH
+어 빨래하기추가좀해줘	TODO_ADD
+오늘 할 일 뭐 있어어	TODO_CMD
+메시지 열오줘	OPEN_APP
+빤래하기 해야 하니까 꼭 추가해	TODO_ADD
+저기 다지워줘	TODO_CMD
+약 먹기 챙기기 추가!	TODO_ADD
+장버기넣어줘?	TODO_ADD
+기록해줘줘	MEMO
+홍삼 가격 찾아줘	SEARCH
+어 현우한테 전화해주세요	CALL
+목록보여줘.	TODO_CMD
+7번삭제해줘!	TODO_CMD
+저기 제위로올려줘	TODO_CMD
+다음 거 보여줘줘	TODO_CMD
+번호 준호로 걸어줘	CALL
+저기 강아지 사진 곰색해줘	SEARCH
+시계열어!	OPEN_APP
+아 그 받아 적오줘	MEMO
+냠은 항목 알려줘	TODO_CMD
+수진한테 전화 좀 해줘	CALL
+다음 주 월요일에 회의 추가해	TODO_ADD
+휴대폰에 있는계산기 열어줘	OPEN_APP
+배달의민족 실행시켜줘	OPEN_APP
+카카오맵좀열어봐	OPEN_APP
+유튜브에서항공권찾아줘	SEARCH
+부산 날씨 정보 좀 더 찾아줘	SEARCH
+은행한테콜	CALL
+아침여덟시에약국들르기알람추가	TODO_ADD
+금요일 세 시에 점검 넣어줘	TODO_ADD
+저기 기차표 챶아줄래	SEARCH
+아 그 어놔	MEMO
+병월 예약하기 할 일 추가	TODO_ADD
+피자집한테전화좀걸어줘	CALL
+메모 남겨	MEMO
+금요일에저녁약속추가해줘	TODO_ADD
+아 그 남은개수안려줘	TODO_CMD
+동탄 맛집 검색	SEARCH
+검색헤줘	SEARCH
+다음 페이지로.	TODO_CMD
+김 대리 벌호 라고메모해~	MEMO
+학원 데리로 가기 챙기기추가	TODO_ADD
+메모해해놔	MEMO
+휴대폰에 있는 설정열어줘	OPEN_APP
+오늘본영화적어둬	MEMO
+129한테 전화해줄래	CALL
+아 그 휴대폰에 있는 당근마켓 열어줘	OPEN_APP
+리마인더 택배 받기	TODO_ADD
+차세차하기잊지말고챟겨줘	TODO_ADD
+다음달3일아침여덟시에교윸넣어줘	TODO_ADD
+8본 완료 처리	TODO_CMD
+넷플릭스 켜줘!	OPEN_APP
+아 그 치과한테 급하게 전화해줘	CALL
+다음거버여줘	TODO_CMD
+소울 날씨 위치 찾아줘	SEARCH
+빨래하기추가좀해줘	TODO_ADD
+크롬 열어줘	OPEN_APP
+다음에서향공권찾아줘	SEARCH
+맬아래로	TODO_CMD
+은행에게 전화!	CALL
+핸드폰계산기열어줘	OPEN_APP
+카메라켜켜줘	OPEN_APP
+메모김대리번호	MEMO
+전기요금내기추가해줘	TODO_ADD
+체크줘	TODO_CMD
+장 본 것 라고 메모헤	MEMO
+아 그 오늘 본 영화 메모헤줘	MEMO
+이 메모야?	MEMO
+저기 다음거버여줘	TODO_CMD
+쿠팡실행시켜줘	OPEN_APP
+근처약국검색좀해줘	SEARCH
+구글에서 자취 요리 검색해줘?	SEARCH
+아이 숙재 적어 놔?	MEMO
+요즘기차표뉴스찾아줘	SEARCH
+어 동탄맛집 검색?	SEARCH
+토스 앱앱 열어줘	OPEN_APP
+할아버지에게 전화	CALL
+줌 좀 켜줘	OPEN_APP
+줌좀켜줘	OPEN_APP
+수진한테 연결해줘	CALL
+내일 점심 열두 시에 상담 잡아줘	TODO_ADD
+이전 페이지	TODO_CMD
+메머 좀 해줘.	MEMO
+네이버에서강아지사진검색해줘	SEARCH
+어 이건 메모야	MEMO
+차세차하기 잊지 말고 챙겨줘	TODO_ADD
+항공권 검색해줘	SEARCH
+네이보에서자취요리찾아줘	SEARCH
+아 그 오늘 한 일 적어둬	MEMO
+남은개수알려줘?	TODO_CMD
+파일 실행시켜줘.	OPEN_APP
+메모남겨	MEMO
+어 내일10시30분에면접잠아줘	TODO_ADD
+미영한테 전화해줘	CALL
+아 그 주차장검색	SEARCH
+요즘 축구 경기 결과 뉴스 찾아줘	SEARCH
+누나할테전화걸어줘	CALL
+디스코드 앱 열어줘	OPEN_APP
+알람 열어 줘	OPEN_APP
+스포티파이 켜.	OPEN_APP
+집에 사야할 것 랴고 메모해	MEMO
+1345한테 전화 한 통 해줘	CALL
+구글에서 주차장 검색해줘.	SEARCH
+오늘한일적오둬	MEMO
+내일 점심 열두 시에 면접 잡아줘	TODO_ADD
+약국한테연결해줘	CALL
+쿠팡에서 고양이영상 찾아줘	SEARCH
+인스타그램좀 켜줘	OPEN_APP
+오오늘 한 일 적어둬	MEMO
+매주주토요일저녁일곱시병원진료추가	TODO_ADD
+기록해.	MEMO
+매일두 시에 택배 받기 넣어 둬?	TODO_ADD
+전기차 보조금 검색 좀 헤줘	SEARCH
+매일 점심 열두 시에 택배 받기 넣어 둬~	TODO_ADD
+다시 시작	TODO_CMD
+12월 5일 세 시 약속 있다고 등록해줘	TODO_ADD
+음 장인어른한테전화해줄래	CALL
+와이프한테 전화 한 통 해줘.	CALL
+아들에게 전화 좀?	CALL
+내 전화켜줘	OPEN_APP
+자취요리위치찾야줘	SEARCH
+저기 112한테 전화해줄	CALL
+아 그 기차표찾아줄래	SEARCH
+네이버에서 달러 환율 좀 찾아봐	SEARCH
+번호누나로 걸어줘	CALL
+아침 여덟 시에차 세차하기 알람 추가	TODO_ADD
+생각난난 거 적어놔	MEMO
+로또번호검샠해줘	SEARCH
+휴대폰에 있는 크롬 열어줘	OPEN_APP
+아 그 메모놔	MEMO
+그항목완려로	TODO_CMD
+핸드폰메모장열어줘	OPEN_APP
+메모 회의 아이디어?	MEMO
+요즘 홍삼 가격 뉴스 찾아줘	SEARCH
+끝.	TODO_CMD
+자취 요리 위치 찾아줘	SEARCH
+다음 거보여줘	TODO_CMD
+어 끝났어?	TODO_CMD
+지도 실행해줘.	OPEN_APP
+약먹기넣어줘	TODO_ADD
+영어단어어떻게하늘지찾아봐	SEARCH
+누나한테 전화해줄래	CALL
+음 휴대폰에 있는 인스탸 열어줘	OPEN_APP
+번호 이비인후과러 걸어줘	CALL
+메장열어줘	OPEN_APP
+내일 네 시 반 미팅 있다고 등록해줘	TODO_ADD
+은행 업무보기 잊지 얂게 추가해줘	TODO_ADD
+경찰서에게 전화해	CALL
+김부장에게 전화	CALL
+자취요리검색좀해줘	SEARCH
+오늘 할 일 뭐있어	TODO_CMD
+웹툰 좀 켜줘	OPEN_APP
+엄마에게 전화	CALL
+카오맵 좀 열어봐	OPEN_APP
+병원 전화 걸어줘	CALL
+멜론 앱 열어줘	OPEN_APP
+오늘 할 인 뭐 있어	TODO_CMD
+전부 지워~	TODO_CMD
+7번 항먹 지워	TODO_CMD
+다음 페이지	TODO_CMD
+매인아침여덟시에면접준비하기넣어둬?	TODO_ADD
+어 캬톡띄워줘	OPEN_APP
+지연에게전화해	CALL
+생일선물사기해야되니까챙겨줘	TODO_ADD
+119한테전화좀걸어줘?	CALL
+서울 날씨 찾아줘줘	SEARCH
+쿠팡 실행해줘	OPEN_APP
+지금 바로 딸한테 전화해	CALL
+이모에게전화 좀	CALL
+약속 장소소 적어둬	MEMO
+음 전부 지워	TODO_CMD
+택배받기 추가 좀 해줘	TODO_ADD
+아 그 타이머 꺼줘	TODO_CMD
+3번 완료처리	TODO_CMD
+구급대한테 전화 한 통통 해줘	CALL
+전기요금 내 등록해줘	TODO_ADD
+메모해줘?	MEMO
+위로온려줘!	TODO_CMD
+캘린더 실행해줘	OPEN_APP
+아 그 집에 사야 할 것 라고 메모해	MEMO
+장본것메모해줘	MEMO
+회사 근처 식당 위치 찾아줘	SEARCH
+내 티맵 켜줘	OPEN_APP
+인스타그램 켜	OPEN_APP
+인터넷에서 강아지 사진 검색	SEARCH
+상태 확일	TODO_CMD
+그 항뫀완료로	TODO_CMD
+배밀열어.	OPEN_APP
+메모 오늘 본영화	MEMO
+다음주월요일면접등록~	TODO_ADD
+통화연결해줘.	CALL
+축구경기결과검색해줘	SEARCH
+인터넷에서 김치찌개레시피 검색	SEARCH
+인터넷에서 비트코인 시세 검색	SEARCH
+인터넷에서 주차장검색	SEARCH
+다읍주월요일발표등록	TODO_ADD
+비트코인 시세 좀 찾아봐	SEARCH
+남은 개스 알려줘?	TODO_CMD
+휴대폰에 잇는 번역기 열어줘	OPEN_APP
+동탄맛집알려줘	SEARCH
+음 메모 수리 기사 번호	MEMO
+크롬 켜?	OPEN_APP
+방금한말메모해줘~	MEMO
+유튜브에서회사근처식당검색해줘	SEARCH
+어 4번 항목 지워?	TODO_CMD
+냠은 거 알려줘~	TODO_CMD
+핸드폰티맵욜어줘	OPEN_APP
+와이프한테 전화해 줘	CALL
+검색해줘	SEARCH
+토스열어	OPEN_APP
+다음에서 고양이 영상 검색해줘	SEARCH
+112한테 전화해 줘	CALL
+아 그 방금한말메모해줘	MEMO
+오늘 볼 영화 적어놔	MEMO
+집에 사야 할 것 라고 메모해	MEMO
+강아지 사진 찾아줘	SEARCH
+스포티파이 실행시켜줘?	OPEN_APP
+오늘볼영화메모해줘?	MEMO
+카센터한테 연결해줘.	CALL
+내일 저녁 일곱 시에 병원 진료 잡아줘	TODO_ADD
+휴대폰에있는다음열어줘	OPEN_APP
+유튜브 띄워줘	OPEN_APP
+메모해해 둬	MEMO
+근처 서울 날씨 찾아줘	SEARCH
+설고지하기 잊지 말고 챙겨줘	TODO_ADD
+3번 지워줘?	TODO_CMD
+캘린더 켜줘?	OPEN_APP
+매주 일요일 여섯 시 발표 추가	TODO_ADD
+중국집한테 전화 걸어줘	CALL
+매주 월요일 여섯 시 저녁 약속 추가	TODO_ADD
+최실장한테 전화해줄래	CALL
+메모 놔	MEMO
+아이키크는법색좀해줘	SEARCH
+음 휴대폰에있는카메라열어줘	OPEN_APP
+차 세차하기 넣어줘	TODO_ADD
+절부 지워	TODO_CMD
+사장님한테 전화 좀 해줘	CALL
+금요일에미팅추가해줘	TODO_ADD
+타이머시잨	TODO_CMD
+수진 전화 걸어	CALL
+근처 김치찌개 레시피 찾아줘	SEARCH
+2번항항목지워	TODO_CMD
+계산기실행해줘	OPEN_APP
+지도실행해줘	OPEN_APP
+약 먹기 해야 하니까 꼭 츠가해!	TODO_ADD
+메머차량 점검일	MEMO
+아빠전화걸어	CALL
+카메랴 좀 열어봐	OPEN_APP
+어 장모님한테전화 걸어	CALL
+메모냠겨줘	MEMO
+메모남겨줘~	MEMO
+수리기사번호라고메모해!	MEMO
+12월5일병원진료등록	TODO_ADD
+핸드폰지도열어줘	OPEN_APP
+축축구 경기 결과 위치 찾아줘	SEARCH
+3시에약속잡아줘	TODO_ADD
+장보기추가좀해줘	TODO_ADD
+메시지 열어줘	OPEN_APP
+남은개수알려줘	TODO_CMD
+금요일 저녁 일곱 시 발표 있다고 등록해줘	TODO_ADD
+웹툰 띄워줘	OPEN_APP
+재일 위로 올려줘	TODO_CMD
+인터넷에서 근처 약국 검색	SEARCH
+3번 항뫀 지워	TODO_CMD
+전기차보조굼검색해줘	SEARCH
+원장님한태 급하게 전화해줘	CALL
+드라이브 좀열어봐	OPEN_APP
+오늘 본 옇화 메모 좀 해줘?	MEMO
+서연로전화~	CALL
+면접준비하기등록해줘	TODO_ADD
+구글에김치찌개레시피쳐줘	SEARCH
+달러 환율 정보 좀 더찾아줘	SEARCH
+8번지워줘	TODO_CMD
+저기 맨 아레로	TODO_CMD
+매주화요일아홉시저녁약속추가	TODO_ADD
+약 먹기 등록해줘	TODO_ADD
+음 약국 들르기 해야 하니까 꼭 추가해	TODO_ADD
+남은 항목 알려줘~	TODO_CMD
+인터넷에서논문검색	SEARCH
+아 그 장 본 것 적어둬~	MEMO
+완료?	TODO_CMD
+약국한테 전화해줄래	CALL
+메모해해둬	MEMO
+아 그 남은 개수 알려줘	TODO_CMD
+7번 지워줘	TODO_CMD
+엄마한테콜해줘	CALL
+김 대리 번호 라고 메모해	MEMO
+오늘 본 영화 라고 메모헤	MEMO
+디스코드열어	OPEN_APP
+아 그 메시지 좀 켜줘	OPEN_APP
+쿠팡켜	OPEN_APP
+목록 비워줘?	TODO_CMD
+알람 켜	OPEN_APP
+김치찌개 레시피검색해줘	SEARCH
+네이버에소 논문 좀 찾아봐	SEARCH
+와이프한테연결해줘	CALL
+쿠팡에서 아이 키 크는 법 좀 찾아봐	SEARCH
+어 상태확인	TODO_CMD
+음 당근마켓 열어줘	OPEN_APP
+티맵좀 열어봐	OPEN_APP
+오늘 본 영화 적어 놔!	MEMO
+패이스북 켜줘	OPEN_APP
+저기 다 지워줘	TODO_CMD
+준호전화걸어줘	CALL
+아 그 로또 번호 검색해줘	SEARCH
+112로 전화	CALL
+은행비밀번호힌트메모좀해줘.	MEMO
+어 피자집로 연결해줘	CALL
+유튜브에서 속보 뉴스 검색해줘	SEARCH
+팀팀장님한테 전화해주세요	CALL
+전기차 보조금찾아줘	SEARCH
+메모둬	MEMO
+치과한 급하게 전화해줘	CALL
+어 수리기사번호적어둬	MEMO
+설거지하기 챙기기 추가?	TODO_ADD
+구근에동탄맛집쳐줘	SEARCH
+근처약약국정보좀더찾아줘	SEARCH
+메모은비밀번호힌트	MEMO
+자동차 검사 받기 추가해줘	TODO_ADD
+음 그줄 삭제해줘	TODO_CMD
+이비인후과 전화 걸어	CALL
+12월5일여섯시에교육넣어줘	TODO_ADD
+남항목알려줘	TODO_CMD
+구글열어 줘	OPEN_APP
+김치찌개 레시피알려줘	SEARCH
+12월 5일 여섯 시약석 일정 추가?	TODO_ADD
+드라이브 켜줘	OPEN_APP
+카메랴실행해줘	OPEN_APP
+메모장 좀켜줘	OPEN_APP
+저기 이건메모	MEMO
+완료로 바꿔줘!	TODO_CMD
+시계 열어어줘	OPEN_APP
+할아버지한테 절화 좀	CALL
+119로 연결해줘	CALL
+12월 5일 네 시 반에 면접 넣어줘	TODO_ADD
+다시 시쟉	TODO_CMD
+인스타 열어 줘	OPEN_APP
+집에사야할것젘어놔	MEMO
+메모해 둬둬	MEMO
+점심 열두 시에 택배 받기 알람 추가	TODO_ADD
+팀장님한테 콜	CALL
+4번삭제해줘	TODO_CMD
+전기차 보조금 어떻게하는지 찾아봐.	SEARCH
+휴대폰에 있는토스 욜어줘~	OPEN_APP
+음 부산 날씨 정보 좀 더 찾아줘	SEARCH
+저기 그 줄 삭제해줘	TODO_CMD
+경찰서한테전화걸어.	CALL
+구급대한테 전화 걸어줘	CALL
+핸드폰카카어맵열어줘	OPEN_APP
+트위치치 열어	OPEN_APP
+아 그 면접 준비하기 추가해줘	TODO_ADD
+사장님한테 전화 한 통 해줘!	CALL
+구급대한테전화바람!	CALL
+오늘본영화적어둬?	MEMO
+김부장할테전화해줄래	CALL
+아이숙제라고메모해	MEMO
+방금 말한 고 적어둬	MEMO
+제일 위러 올려줘.	TODO_CMD
+쿠팡앱 열오줘	OPEN_APP
+부산 날씨 검색 좀 해줘	SEARCH
+남은 개수 알려줘?	TODO_CMD
+김부장한테 급하개 전화해줘	CALL
+매주 토요일 두 시 교육 추가	TODO_ADD
+토스열오줘	OPEN_APP
+축구 경기 결과 검색해줘	SEARCH
+저기 초기화	TODO_CMD
+장인어른한테 전화해주세요	CALL
+다음 실행시켜줘	OPEN_APP
+내일 회의 세시 적어 놔	MEMO
+자동챠 검사 받기 목록에 넣어놔	TODO_ADD
+내일 3시애 발표 잡아줘	TODO_ADD
+지금 몇 개	TODO_CMD
+약속 장소 모해줘	MEMO
+와이프한테 전화해 줘~	CALL
+운행 비밀번호 힌트 라고 메모해	MEMO
+어 구글 좀켜줘	OPEN_APP
+전화 걸어줘	CALL
+2벌 지워줘	TODO_CMD
+차량점검일메머좀해줘	MEMO
+네이버 열어줘	OPEN_APP
+휴대폰에 있는 디스코드 열어줘	OPEN_APP
+핸드폰 시계 열어줘	OPEN_APP
+내 메모장 켜줘	OPEN_APP
+타이머꺼줘	TODO_CMD
+오늘 저녁에저녁 약속 추가해줘	TODO_ADD
+방급말한거적어둬	MEMO
+전화 걸어줘.	CALL
+리마인더 택배 받기~	TODO_ADD
+회의 아이디어 적어놔	MEMO
+사장님한테 콜	CALL
+음 2번번완료처리	TODO_CMD
+6본 항목지워	TODO_CMD
+장 본 것 적어	MEMO
+병원예약하기해야되니까챙겨줘	TODO_ADD
+처음으로	TODO_CMD
+음 캘린더 좀 켜줘	OPEN_APP
+준호로연결해줘	CALL
+수포티파이 켜	OPEN_APP
+김치찌개레시피좀찾아봐	SEARCH
+텅화연결해줘	CALL
+배민 켜줘	OPEN_APP
+메모좁해줘	MEMO
+어 기록해줘	MEMO
+저기 적오줘	MEMO
+아내한테전화 좀 해줘	CALL
+서울 난씨 알려줘	SEARCH
+인스타열어	OPEN_APP
+휴대폰에 있는 인스타그램 열어줘	OPEN_APP
+세 시에 약국 들르기 알람 추가	TODO_ADD
+핸드폰으러 이비인후과한테 전화해줘	CALL
+메모장 열어줘	OPEN_APP
+저기 유튜브직켜	OPEN_APP
+관리사무소에게전화좀	CALL
+내일회의는세시메모해줘!	MEMO
+엄마한테 연결해줘	CALL
+네이버에서자취요리검색해줘	SEARCH
+메모 장 본것	MEMO
+상태 확	TODO_CMD
+와이프로 전화~	CALL
+완료로바꿔줘.	TODO_CMD
+어 방금한말메모해줘	MEMO
+핸드펀당근마켓열어줘	OPEN_APP
+인터넷에서동탄 맛집 검색	SEARCH
+어 이절 페이지	TODO_CMD
+다음 거보여줘?	TODO_CMD
+인스타검색해줘	SEARCH
+아이숙제라고메모해?	MEMO
+논문 검색해줘	SEARCH
+아 그 받아 적어줘	MEMO
+면접 준비하기해야 되되니까 챙겨줘	TODO_ADD
+파일좀열어봐	OPEN_APP
+목록 비비워줘	TODO_CMD
+팀장장님전화걸어	CALL
+제일 위로올려줘.	TODO_CMD
+아 그 다음에서김치찌개레시피좀찾아봐	SEARCH
+이전 페이이지	TODO_CMD
+아 그 은거뭐야	TODO_CMD
+오늘본영화메모해줘	MEMO
+그항목 완료로	TODO_CMD
+근처로또 번호 찾아줘	SEARCH
+전기요금 내기 해야 하니까 꼭 추가해	TODO_ADD
+넷플릭스 띄워워줘~	OPEN_APP
+이번 즈 금요일 아홉 시 면접 일정 추가	TODO_ADD
+김 대리번호 메모해줘	MEMO
+경찰서에게 전화	CALL
+경찰서전화걸어.	CALL
+아 그 네이보에서 김치찌개 레시피 찾아줘	SEARCH
+전부 지워	TODO_CMD
+9번 샄제해줘	TODO_CMD
+구글에 기차표쳐줘	SEARCH
+강아지 사진 위치찾아줘	SEARCH
+구글에 비트코인 시세 쵸줘.	SEARCH
+네이버에서 아이 키 크는 법 찾야줘	SEARCH
+수진한테 전화해 줘	CALL
+인스타에서 영어 단어좀 찾아봐	SEARCH
+줄 삭제해줘	TODO_CMD
+사장님에게 전화	CALL
+아 그 메모 남겨줘~	MEMO
+드라이브켜	OPEN_APP
+세 시애 치과 예약 잡아줘	TODO_ADD
+수리 기사 번호라고 메모해~	MEMO
+핸드폰설정열어줘!	OPEN_APP
+저기 맨아래로	TODO_CMD
+리마인더은동하기	TODO_ADD
+남은개스알려줘	TODO_CMD
+맨아래로~	TODO_CMD
+어 비워워줘	TODO_CMD
+오는 할 일 뭐 있어	TODO_CMD
+차량 점검일 라고 메모해	MEMO
+내 카메라 켜줘	OPEN_APP
+매즈 수요일 점심 열두 시 친구 만나기 추가	TODO_ADD
+전기차 보조금 어떻게 하는지찾아봐	SEARCH
+일정켜줘	OPEN_APP
+아 그 오늘 저녁 두시 발표 있다고 등록해줘	TODO_ADD
+저기 서울 날씨 얼마인지 좀 찾아줘	SEARCH
+할머니 전화 걸어	CALL
+다음 주 월요일 저녁 일곱 시에 점검넣어줘	TODO_ADD
+기차표찾아줄래	SEARCH
+그거 지워~	TODO_CMD
+일정 열어	OPEN_APP
+토스열어 줘	OPEN_APP
+집에 사야 할것 메모해	MEMO
+달러 환율찾아줘	SEARCH
+유튜브에서 달러 환율 좀 찾아봐	SEARCH
+지금바로이모한테전화해	CALL
+수리 기사 번호 메모 좀해줘	MEMO
+번역기 열어줘	OPEN_APP
+119한테 전화해줄래	CALL
+네이버에서 중고차 시세 찾아줘	SEARCH
+메모해놔	MEMO
+이사장님한테 전화해 줘	CALL
+생각난 거 적어놔.	MEMO
+매모해줘	MEMO
+운동하기잊지말고챙겨줘~	TODO_ADD
+매일 세 시에 면접 준비하기 넣어 둬	TODO_ADD
+몇 개 남았늘지알려줘	TODO_CMD
+쿠팡 신행해줘	OPEN_APP
+저기 체크해줘	TODO_CMD
+일정 실행시켜줘.	OPEN_APP
+핸드폰유튜브열어줘	OPEN_APP
+방금 말한 거 적어둬~	MEMO
+근초 로또 번호 찾아줘	SEARCH
+터스좀켜줘	OPEN_APP
+병원 예약하기 할 일추가	TODO_ADD
+생갘난 거 적어놔	MEMO
+최실장한테연결해줘	CALL
+병원한테연결해줘	CALL
+디스코드 앱 연어줘	OPEN_APP
+이모한테 전화 좀	CALL
+4번 항목 지워.	TODO_CMD
+청소하기 잊지 않게 추가해줘	TODO_ADD
+맬위로	TODO_CMD
+음 메머 좀 해줘~	MEMO
+우산 챙기기추가 좀 해줘	TODO_ADD
+어 계산기 띄워줘	OPEN_APP
+서연한테 콜해줘	CALL
+쿠팡에서 강아지 사진 좀 찾아봐	SEARCH
+아홉 시에 면접 잡아줘	TODO_ADD
+아 그 전부 지워	TODO_CMD
+논문 검색!	SEARCH
+방금 한 만 메모해줘.	MEMO
+점심 열두 시애 면접 준비하기 알람 추가	TODO_ADD
+셍일선물후보메모좀해줘	MEMO
+초기화?	TODO_CMD
+인터넷에서 주차장 검샠	SEARCH
+기차표 알려줘	SEARCH
+인수타 켜줘	OPEN_APP
+남은항목알려줘	TODO_CMD
+집에 사야 할 것 메모 좀해줘	MEMO
+통화 연결해줘!	CALL
+회사 근처 식당 얼마인지 좀 찾아줘	SEARCH
+인스타그램 좀 열어봐	OPEN_APP
+서연한테 급하게 전화해줘	CALL
+리마인더병원예악하기	TODO_ADD
+112한 전화 좀 걸어줘	CALL
+핸드폰구글열어줘	OPEN_APP
+형한테절화해줄래	CALL
+자취요리 검색	SEARCH
+축구경기결과알려줘?	SEARCH
+제일위위로올려줘	TODO_CMD
+음 남은개수 알려줘	TODO_CMD
+와이프한테콜해줘	CALL
+남은 거 뭐야	TODO_CMD
+오늘 저녁 세 시 회의 일젛 추가	TODO_ADD
+음 장모님로 연결해줘	CALL
+부산날씨 검색	SEARCH
+생각난거 적어놔	MEMO
+구급대한테전화한통해줘	CALL
+모레 3시에미팅 넣어줘	TODO_ADD
+저기 모 장 본 것	MEMO
+휴대폰에있는파일열어줘	OPEN_APP
+아 그 부산 날씨 검색해줘	SEARCH
+모레 아홉 시 저녁 약속 일정 추가	TODO_ADD
+택배 받기 추가해줘?	TODO_ADD
+댜음 페이지로	TODO_CMD
+영어 단어찾야줄래!	SEARCH
+방금 말한거 적어둬	MEMO
+크팡에서 기차표 찾아줘	SEARCH
+어 취소해	TODO_CMD
+메모해 놔!	MEMO
+이모 전화걸어줘	CALL
+현우한테 전화바람	CALL
+수리 기사번호 적어 놔	MEMO
+근처 약국 정보 좀 더찾아줘	SEARCH
+이비인후과에게전화해	CALL
+남은 개수 알려줘~	TODO_CMD
+적오줘?	MEMO
+12월 5일 아침 여덟 시 미팅 일정 추가	TODO_ADD
+맨 아래러.	TODO_CMD
+그 항목 완려로	TODO_CMD
+디스코드좀열어봐	OPEN_APP
+메모약솤 장소	MEMO
+이사장님 전화 걸어	CALL
+여섯시에 자덩차 검사 받기 알람 추가	TODO_ADD
+자동차 검사 받기 해야 되니까 챙겨줘!	TODO_ADD
+약속 장소 적어 놔~	MEMO
+트위치 좀열어봐!	OPEN_APP
+이모한테 콜해줘	CALL
+메모내일회의는새시	MEMO
+넷플릭스좀열어봐	OPEN_APP
+자취요리위치챶아줘	SEARCH
+쓰레기버리기챙기기추가	TODO_ADD
+배민좀열어봐	OPEN_APP
+메모좀해줘	MEMO
+엄마로로 전화해줘	CALL
+우산 챙기기 할 일 추가	TODO_ADD
+미영한테 연견해줘	CALL
+3본 완료 처리	TODO_CMD
+밯금말한거적어둬	MEMO
+은행 비밀본호 힌트 적어둬	MEMO
+아이 숙제 메모좀 해줘	MEMO
+쓰래기 버리기 추가해줘	TODO_ADD
+번역기켜줘	OPEN_APP
+자동차 검사 받기 등록해줘	TODO_ADD
+멜론 켜	OPEN_APP
+아이 키크는 법 알려줘	SEARCH
+학원 데리러 가기 목록에 넣어놔	TODO_ADD
+아이숰제메모해줘	MEMO
+통화 연굘해줘	CALL
+댜음거 보여줘	TODO_CMD
+시계욜어줘	OPEN_APP
+웹툴 좀 켜줘	OPEN_APP
+와이프한테전화해주세요	CALL
+메모좀헤줘	MEMO
+구글에서 로또 번호 검색해줘	SEARCH
+캘린더실행해줘	OPEN_APP
+리마인더 약 먹기	TODO_ADD
+1번 항목 지워	TODO_CMD
+할머니한테 콜해줘	CALL
+전기차보조금검색좀해줘	SEARCH
+음 매일 두 시에 쓰레기 버리기 넣어 둬	TODO_ADD
+메모해놔~	MEMO
+근처비트코인시세찾아줘.	SEARCH
+그 항목 왈료로	TODO_CMD
+유튜브에서주차장 찾아줘	SEARCH
+음 상태 확인	TODO_CMD
+인터넷에서 부산 날씨 검색.	SEARCH
+저기 2번완료처리	TODO_CMD
+세소한테콜	CALL
+페이스북 띄워줘	OPEN_APP
+약속 장소적어 놔.	MEMO
+129전화걸어줘?	CALL
+팀장님님한테전화해줘	CALL
+적오놔!	MEMO
+장 본 것것적어둬	MEMO
+근처 중고차 시세 아줘	SEARCH
+수리 기사 번호 메모해줘	MEMO
+우산 챙기기 넣어줘	TODO_ADD
+일 3시 매주 목요일회의	TODO_ADD
+4번 항목 지워	TODO_CMD
+고양이영상찾아줄래	SEARCH
+저기 장모님한테 전화 좀 걸줘	CALL
+서연한테 콜해줘줘	CALL
+중요한전화번허메모해줘	MEMO
+8본 삭제해줘	TODO_CMD
+9번완료초리	TODO_CMD
+적어놔.	MEMO
+네이버에서 자취 요리검색해줘.	SEARCH
+장인어른한테 전화 좀	CALL
+지연한테 전화 한 통해해줘	CALL
+택배받기추가헤줘~	TODO_ADD
+저기 매일네시반에은행업무보기넣어둬	TODO_ADD
+112한테전화해줄래	CALL
+인스타에서 축구 경기 결과 찾아줘	SEARCH
+홍삼가격 검색 좀 해줘	SEARCH
+팀장님로연결해줘	CALL
+휴대폰에 있는 카톡 열어줘	OPEN_APP
+아 그 네이버에서논문찾아줘	SEARCH
+이비일후과에게 전화	CALL
+트위치 열어줘	OPEN_APP
+요즘 전기차 보조급 뉴스 찾아줘	SEARCH
+김부장한테 전화 걸어	CALL
+이비인후과한테 연결해줘	CALL
+매일세시에쓰레기버리기넣어둬	TODO_ADD
+박과장한테전화걸어줘	CALL
+저기 휴대폰에있는당근마켓어줘	OPEN_APP
+김치찌게 레시피 검색해줘?	SEARCH
+약국 들르기 할 일 추	TODO_ADD
+오 한일 적어둬	MEMO
+방금말한거적어둬?	MEMO
+달러 환율얼마인지 좀 찾아줘	SEARCH
+주차장찿아줄래	SEARCH
+형한테 전화해줄래	CALL
+세탁서로 연결해줘	CALL
+약속 장소 적어 놔!	MEMO
+숙제검사하기추가좀해줘	TODO_ADD
+배민실행해줘	OPEN_APP
+집에 사야 할 것것 메모 좀 해줘	MEMO
+이번 주 금요일 병원 진료 등록	TODO_ADD
+장보기 잊지 않게 추가해줘	TODO_ADD
+회사 근처 식당 검색 좀 해줘	SEARCH
+택배 받기 잊지 않게 추가해줘	TODO_ADD
+운동하기 추가 좀 해줘	TODO_ADD
+생일선물후보메모해줘	MEMO
+내내 크롬 켜줘	OPEN_APP
+위로올려줘?	TODO_CMD
+보험갱신햐기챙기기추가	TODO_ADD
+와이프에게 전화	CALL
+구글에고양이영상쳐줘	SEARCH
+그항목완료러	TODO_CMD
+중요한 전화번호 메모해줘	MEMO
+음 받아적어줘	MEMO
+이번 주 금요일 점심열두 시에 교육 넣어줘	TODO_ADD
+구급대한테급하게전화해줘	CALL
+문자 실행해줘	OPEN_APP
+요즘 울 날씨 뉴스 찾아줘	SEARCH
+요즘동탄맛집뉴스찾아줘	SEARCH
+맨아래로	TODO_CMD
+지금몇개야야	TODO_CMD
+선정 열어 줘	OPEN_APP
+소방서한테 전화바람	CALL
+약 먹기 잊지 말고 챙겨줘줘	TODO_ADD
+웹툰실행시켜줘	OPEN_APP
+번호 미영로 걸어줘	CALL
+다음 달 3일 아침 여덟 시 점검 있다고 등록해줘	TODO_ADD
+인터넷에서 주차장 검색	SEARCH
+휴대폰폰에있는 카카오맵 열어줘	OPEN_APP
+서울 날씨 젛보 좀 더 찾아줘	SEARCH
+생인선물후보라고메모해	MEMO
+줌 실행시켜줘	OPEN_APP
+음 그 항먹 완료로	TODO_CMD
+119한테콜	CALL
+생각난거 족어놔	MEMO
+휴대폰에 있는 메모장 열어줘	OPEN_APP
+아 그 젘어줘	MEMO
+소방서한테 전화해줄레	CALL
+금요일 점심 열두 시 회의 일정 추가	TODO_ADD
+남은거뭐야?	TODO_CMD
+인터넷에서축구경기결과검색	SEARCH
+딸한테콜	CALL
+위로 올료줘!	TODO_CMD
+동생한테 전화 좀 걸어줘	CALL
+오늘한일적어둬	MEMO
+스포티파이 실행시켜줘	OPEN_APP
+학원 데리러가기 추가해줘!	TODO_ADD
+축구 경기 결과찾아줄래	SEARCH
+우산챙기기 리마인더 설정해줘	TODO_ADD
+구굴에서주차장검색해줘	SEARCH
+다음 주 월요일에 발표 추가해줘	TODO_ADD
+김 대리 번허 메모 좀 해줘	MEMO
+카센토한테전화해줄래	CALL
+김설생에게 전화좀	CALL
+네이버 열어 줘	OPEN_APP
+아 그 전화 걸어줘.	CALL
+준호한테콜	CALL
+그 즐 삭제해줘	TODO_CMD
+방금말한거적어둬~	MEMO
+목목록 보여줘	TODO_CMD
+강아지 사진 얼마인지 좀 찾아줘	SEARCH
+택배받기해야되니까챙겨줘	TODO_ADD
+구급대햔테 전화 좀	CALL
+근처 약국 좀 찾아봐	SEARCH
+유튜브에서 아이 키 크는 법 좁 찾아봐	SEARCH
+누나한테 콜	CALL
+할머니로 연결줘	CALL
+메모 생 선물 후보	MEMO
+휴대폰에 있는 웹툰 열어줘	OPEN_APP
+핸드폰으로이모한테절화해줘	CALL
+다음거보여줘~	TODO_CMD
+모레 10시 30분에 저녁 약속 넣어줘	TODO_ADD
+경찰서한테전화바람	CALL
+어 드라이브 열어줘!	OPEN_APP
+3번 완료 처리?	TODO_CMD
+은행 업무 보기 해야 하니까 꼭 추가해!	TODO_ADD
+아 그 다시 시작	TODO_CMD
+유튜브에서 근초약국 검색해줘	SEARCH
+쿠팧 켜	OPEN_APP
+면접 준비하기 추가해줘	TODO_ADD
+두 시에 약속 잡아줘.	TODO_ADD
+메모 좀해줘	MEMO
+지연한테전화해줄래	CALL
+타이머 정지!	TODO_CMD
+엄마한테 전화해줘	CALL
+비트코인시세찾아줘	SEARCH
+아이숙제 적어둬	MEMO
+구거 지워	TODO_CMD
+중고차시세 좀 찾아봐	SEARCH
+인터넷에서 부산날씨 검색	SEARCH
+주차장알려줘	SEARCH
+12월 5일 아침 여덟 시에 치과 예약 넣어줘	TODO_ADD
+근처 고양이 영상 찾야줘	SEARCH
+핸드폰카카오맵 열어줘	OPEN_APP
+음 지연한테 콜해줘	CALL
+제일 로 올려줘~	TODO_CMD
+어 타이머꺼줘	TODO_CMD
+휴대폰에있는메시지열어줘	OPEN_APP
+서연한테 전화 한한 통 해줘	CALL
+자취요리 찾아줄래	SEARCH
+병원로 연결해줘	CALL
+할머니한테 전화해줘	CALL
+생각난 거 적놔	MEMO
+피자집한테전화해줘	CALL
+내 멜론 켜줘	OPEN_APP
+트치 좀 열어봐	OPEN_APP
+저녁 일곱 시에 미팅 잡아줘	TODO_ADD
+타이머 시작?	TODO_CMD
+남은 거알려줘	TODO_CMD
+119한테 전화해줘	CALL
+피자집한테콜	CALL
+두 시에 친구 만나기 잡아줘	TODO_ADD
+매일아홉 시에 생일 선물 사기 넣어 둬	TODO_ADD
+구글에아이키크는법쳐줘	SEARCH
+휴대폰에 있는카톡 열어줘	OPEN_APP
+장 본 것 적어 놔!	MEMO
+모레 아홉 시에 약속 넣어줘!	TODO_ADD
+생일선물후보라고메모헤	MEMO
+네이버에서 홍삼 가격 좀 찾아봐	SEARCH
+강아지 사진 검색해줘	SEARCH
+강아지샤진찾아줄래	SEARCH
+주차장 얼마인지 좀 찾아줘	SEARCH
+병원할테 전화 좀	CALL
+맨 위러	TODO_CMD
+수진에게 전화 좀~	CALL
+지금 바로 동생한테 전화해	CALL
+인스타그램좀 열어봐	OPEN_APP
+몇 개 남았는지 알려줘	TODO_CMD
+핸드폰 지도 열어줘	OPEN_APP
+요즘 축구 경기 결과 뉴스 찾야줘	SEARCH
+강아지사질 검색	SEARCH
+3시에 회의 잡아줘	TODO_ADD
+티맵 좀 열어봐	OPEN_APP
+방금 말햔 거 적어둬	MEMO
+영어단어찾아줘	SEARCH
+여즘 동탄 맛집 뉴스 찾아줘	SEARCH
+뫀록 비워줘	TODO_CMD
+아버지한테 전화 좀	CALL
+아이 키 크는 법 검색	SEARCH
+번호 서연로 걸어줘	CALL
+오늘할일뭐있어!	TODO_CMD
+오늘할 일 뭐 잇어	TODO_CMD
+몇개 남았는지 알려줘!	TODO_CMD
+약속장소적어놔	MEMO
+매주수요일3시치과예약추가.	TODO_ADD
+내일회의는는세시적어둬	MEMO
+매주 일요일 네 시 반 차량 점검 추가	TODO_ADD
+번호 카센터로 걸어줘	CALL
+병원로 전화헤줘	CALL
+112한테 전화해주세요	CALL
+다음 거 보여줘.	TODO_CMD
+어 전화걸어줘	CALL
+축그 경기 결과 검색좀 해줘	SEARCH
+저기 받아적어줘	MEMO
+메머 좀 해줘!	MEMO
+면접 준비하기 목록에넣어놔	TODO_ADD
+유튜브에서달러 환환율 찾아줘	SEARCH
+숙제 검사하기 추가해줘	TODO_ADD
+목록 보요줘	TODO_CMD
+어 오늘 저녁에 미팅 추갸해줘	TODO_ADD
+위로올려줘	TODO_CMD
+전기차 보조금 검샠	SEARCH
+은거알려줘.	TODO_CMD
+할머니에게전화좀	CALL
+동생전화걸어줘!	CALL
+생일 선물 후보 적어둬둬	MEMO
+구글에서 기차표 좀찾아봐	SEARCH
+장본것메모좀해줘	MEMO
+내 쿠팧 켜줘	OPEN_APP
+2벌 삭제해줘	TODO_CMD
+음 자동차 검사 받기리마인더 설정해줘	TODO_ADD
+당근마켔켜	OPEN_APP
+리마인더 운동하기	TODO_ADD
+댜음거보여줘~	TODO_CMD
+구글에서 강아지 사진 찾아줘	SEARCH
+리마인더 학원데리러 가기	TODO_ADD
+비트코인 시세 찾아줘	SEARCH
+휴대폰에 있는 카메라 열어줘	OPEN_APP
+당근마켓띄워줘	OPEN_APP
+금여일 두 시에 상담 넣어줘	TODO_ADD
+매주화요일10시30분상담추가	TODO_ADD
+핸드폰으로 장인어른한테전화해줘	CALL
+경찰서한테 콜	CALL
+로떠 번호 정보 좀 더 찾아줘	SEARCH
+지도 좀 켜줘?	OPEN_APP
+약기 리마인더 설정해줘	TODO_ADD
+여즘 동탄 맛집뉴스 찾아줘	SEARCH
+타이머 멉춰줘	TODO_CMD
+메해줘	MEMO
+와이프한테 콜	CALL
+매일3시에자동차검사받넣어둬	TODO_ADD
+토스켜	OPEN_APP
+음 수진에게 전화	CALL
+메모 오늘 본 영화	MEMO
+수리기사번호라고메머해	MEMO
+기록해줘.	MEMO
+근처 아이 키 크는 법 찾아줘	SEARCH
+저기 달러환율찾아줄래	SEARCH
+민수한테 전화 걸어	CALL
+어 내일 3시 매주 목요일회의	TODO_ADD
+음 측구 경기 결과 검색 좀 해줘	SEARCH
+일정앱 열어줘	OPEN_APP
+끝냤어	TODO_CMD
+스포티파이 좀 켜줘	OPEN_APP
+페이스북 쿄	OPEN_APP
+목록록 보여줘	TODO_CMD
+먹록 보여줘.	TODO_CMD
+병원 예약하기 할 일 추가?	TODO_ADD
+네이버에서 전기차 보조금 검색해줘	SEARCH
+원장님한테 전화 걸어	CALL
+서서울 날씨 검색	SEARCH
+모레 세 시 차량 점곰 일정 추가	TODO_ADD
+생일선물후보적어놔	MEMO
+을행한테 전화해줄래	CALL
+타이머 젛지	TODO_CMD
+지금 몇 개야!	TODO_CMD
+스포티파이좀열어봐	OPEN_APP
+아이키 크는 법 검색 좀 해줘	SEARCH
+서운 날씨 위치 찾아줘	SEARCH
+수진로 전화해줘	CALL
+스포티파이켜	OPEN_APP
+근처 고양이 용상 찾아줘	SEARCH
+현우한테 콜해줘	CALL
+아내한테 전화걸어줘	CALL
+구글에서증고차시세찾아줘	SEARCH
+요즘고양이영상뉴스찾아줘	SEARCH
+캘린더 실행시켜줘	OPEN_APP
+아이 키 크는 법 위치찾아줘	SEARCH
+어 겁색해줘	SEARCH
+메머좀해줘	MEMO
+어 체크해줘	TODO_CMD
+딸한테 전화바람	CALL
+맨아래로!	TODO_CMD
+민수햔테전화한통해줘	CALL
+구급대전화걸어줘~	CALL
+원장님한테 컬해줘	CALL
+이번 주말 세 시에 약속 넣어줘	TODO_ADD
+인스타 앱 열어줘	OPEN_APP
+오늘 저녁 점심 열두 시 상담 일정 추가	TODO_ADD
+12월 5일 저 일곱 시 상담 있다고 등록해줘	TODO_ADD
+내일에 저녁 약속 추가가해줘!	TODO_ADD
+남은거 뭐야!	TODO_CMD
+존기차 보조금 검색해줘	SEARCH
+근처 약국 얼마인지 좀 찾아줘	SEARCH
+완료러 바꿔줘	TODO_CMD
+소방서로 연결해줘	CALL
+지 바로 경찰서한테 전화해	CALL
+내일 저녁 일곱 시에 교육 잡아줘~	TODO_ADD
+남은 거 알려려줘	TODO_CMD
+수리 기샤 번호 메모 좀 해줘	MEMO
+카카오멥 열어줘	OPEN_APP
+누나한테 전화 좀좀	CALL
+아빠로 전화	CALL
+메모남교줘?	MEMO
+지금몇몇개야!	TODO_CMD
+완완료	TODO_CMD
+음 타이머꺼줘	TODO_CMD
+경찰서한테 전화 걸어줘	CALL
+병원 예약하기 등록해줘	TODO_ADD
+이번 주말 치과 예약 등록	TODO_ADD
+오늘 저녁 아침 여덟 시 발표있다고 등록해줘	TODO_ADD
+이사장님햔테 전화 걸어줘	CALL
+메메모해둬	MEMO
+아침 여덟 시에 약 먹기 알람 추가	TODO_ADD
+쿠팡 열어 줘	OPEN_APP
+번호 최실장로 걸어줘	CALL
+근처 근처 약국 찿아줘	SEARCH
+받아적오줘	MEMO
+아 그 핸드폰으로 아들한테 전화해줘	CALL
+완료료	TODO_CMD
+핸드폰 메시시지 열어줘	OPEN_APP
+119에게 전화 좀	CALL
+메머해 둬~	MEMO
+밭아 적어줘	MEMO
+목럭 비워줘	TODO_CMD
+웹툰툰 열어줘	OPEN_APP
+네이버에서 근처 약국 찾아줘	SEARCH
+차 세차하기 목록에 넣어놔	TODO_ADD
+저기 생각난 거 적어놔	MEMO
+저기 받야 적어줘	MEMO
+수리 기사 번호 적어 놔!	MEMO
+번호 삼촌로 골어줘	CALL
+자취 요리 정보 좀 더 찾아줘	SEARCH
+체크헤줘~	TODO_CMD
+은행 비밀번호 힌트 적어둬	MEMO
+은행업무보기할일추가	TODO_ADD
+이비인후과 전화 걸오줘	CALL
+관리사무소한테결해줘	CALL
+김부장에게전화	CALL
+아 그 티맵 켜줘	OPEN_APP
+12월 5일 3시에 치과 예약 넣어줘	TODO_ADD
+1번항목 지워	TODO_CMD
+맨처음음으로	TODO_CMD
+6번 삭제해줘.	TODO_CMD
+이모한테전화걸어	CALL
+아빠한테 전화해줄레	CALL
+속보 뉴스 검색	SEARCH
+생일 선물 후보 라고 메모해	MEMO
+은헹 비밀번호힌트 적어둬	MEMO
+쿠팡열어	OPEN_APP
+아 그 스포티퍄이 켜	OPEN_APP
+소방소한테 전화 한 통 해줘	CALL
+면접준비하기리마인더설정해줘	TODO_ADD
+설정 실행시켜줘	OPEN_APP
+음 드라이브좀켜줘	OPEN_APP
+모레 네 시 반에 약속 넣어줘	TODO_ADD
+메모 차 키 치~	MEMO
+맨야래로	TODO_CMD
+요즘항공권뉴스찾아줘	SEARCH
+메모 좀 해	MEMO
+병원 예약하기 리마인더 설정해줘	TODO_ADD
+일시정정지?	TODO_CMD
+메모회의 아이디어	MEMO
+맨처음으로.	TODO_CMD
+전기요금내기 챙기기 추가	TODO_ADD
+오늘 한일 적어둬~	MEMO
+기차표검색	SEARCH
+아빠에게 전화해	CALL
+어 1번 항목 지워	TODO_CMD
+유튜브 켜줘	OPEN_APP
+고양이 영상 알려줘	SEARCH
+생일선물 후보 라고 매모해	MEMO
+은행비밀번호힌트적어놔	MEMO
+핸드폰으로서연한테전화해줘	CALL
+음 2벌삭제해줘	TODO_CMD
+수진한테 절화 한 통 해줘	CALL
+인스타에서 주차장 검색해줘	SEARCH
+스포티파이띄워줘	OPEN_APP
+인터넷에서축구 경기 결과 검색	SEARCH
+방금 말할 거 적어둬	MEMO
+몇 개 남았는지 알려줘~	TODO_CMD
+장인어른한테 전화 걸어줘	CALL
+배민 띄워줘	OPEN_APP
+타이머정지.	TODO_CMD
+어 약속 장소 라고 메모해	MEMO
+딴 전화 걸어	CALL
+와이프한테전화걸어	CALL
+메모 장 본 겄	MEMO
+뱡금 말한거 적어둬	MEMO
+미영한테 전화 한 통 해줘	CALL
+다음음달3일10시30분미팅일정추가	TODO_ADD
+유튜브 켜	OPEN_APP
+4번 항목 지지워	TODO_CMD
+요즘회사근처식당뉴스찾아줘	SEARCH
+구글에전기차보조금쳐줘	SEARCH
+내일3시매주목요일회의	TODO_ADD
+아들한테전화 좀좀	CALL
+다음 달 3일 아아홉 시 친구 만나기 있다고 등록해줘	TODO_ADD
+어 다시 시작	TODO_CMD
+근처근처약국찾아줘	SEARCH
+당근마켓 띄워줘	OPEN_APP
+리먀인더 보험 갱신하기	TODO_ADD
+어 매일아침여덟시에빨래하기넣어둬	TODO_ADD
+네이버 검색헤줘	SEARCH
+지금바로부동산한테전화해	CALL
+장모님로 연결해해줘	CALL
+중고차 시세 검색 좀 헤줘	SEARCH
+최실장로전화해줘	CALL
+아 그 생각난 고 적어놔	MEMO
+전기차 보조금 찾아줘.	SEARCH
+어 우산 챙기기 등록해줘	TODO_ADD
+아침 여덟 시에 자동차 검사 받기 알람 추가.	TODO_ADD
+내일 회의는 세 시 메모헤줘	MEMO
+내일회의는새시메모좀해줘	MEMO
+내 번역기 켜줘	OPEN_APP
+주차장 검색 좀 해줘	SEARCH
+김대리번호메모좀해줘	MEMO
+쟝보기해야되니까챙겨줘	TODO_ADD
+구글애 홍삼 가격 쳐줘	SEARCH
+그줄 삭제해줘	TODO_CMD
+김선생 전화걸어	CALL
+할머니로연결헤줘?	CALL
+내일 아침 여덟 시에 미팅잡아줘	TODO_ADD
+다시시작!	TODO_CMD
+남은개수알려줘!	TODO_CMD
+상태인	TODO_CMD
+아홉 시에 병 진료 잡아줘	TODO_ADD
+장인어른한테 콜	CALL
+홍삼 가격 어떻게 하는지 찾아봐	SEARCH
+전화해해줘	CALL
+아내한태 전화바람	CALL
+김선생한테연결해줘	CALL
+초기화~	TODO_CMD
+112로 연결해줘	CALL
+내 지도 켜줘~	OPEN_APP
+고양이 영상 좀 찾아봐	SEARCH
+홍삼가격검색해줘	SEARCH
+어 받아적어줘	MEMO
+누나에게 전화 좀	CALL
+토수 실행해줘	OPEN_APP
+메모 남겨줘	MEMO
+문자켜줘	OPEN_APP
+영어 단어 위치 찾아줘	SEARCH
+네이버에서 고양이 영상검색해줘	SEARCH
+아홉 시에 겨육 잡아줘	TODO_ADD
+이번 주 금요일아홉 시 친구 만나기 일정 추가	TODO_ADD
+메모해줘줘!	MEMO
+운동하기 목록에 넣어놔	TODO_ADD
+다음달3일3시치과예약일정추가	TODO_ADD
+전화해줘.	CALL
+휴대폰폰에있는 카카오톡 열어줘?	OPEN_APP
+댜음 거 보여줘	TODO_CMD
+매주일요일10시30분면접추가	TODO_ADD
+휴대폰에 있는 계산기 열어줘.	OPEN_APP
+지금 바로 준호한테 전화해	CALL
+전기차 보조금 어떻게 하는지 찾아봐	SEARCH
+자동차 검사 받기 해야 하니까 꼭 추가해	TODO_ADD
+다음에서 서울 날씨 좀 찾야봐	SEARCH
+자동차 검샤 받기 해야 하니까 꼭 추가해	TODO_ADD
+통화 연결줘!	CALL
+인스타에서 자취 요리 좀 찾아봐~	SEARCH
+메모장 열어줘!	OPEN_APP
+글검색해줘	SEARCH
+달러 환율 얼마인지 좀찾아줘	SEARCH
+중국집한테 전화 한 통 해줘	CALL
+구글에 강아지 사질쳐줘	SEARCH
+음 메모해둬	MEMO
+취소해.	TODO_CMD
+리마인더 장보기	TODO_ADD
+웹툰열어줘.	OPEN_APP
+기차표어떻게햐는지찾아봐	SEARCH
+항공권검색 좀 해줘	SEARCH
+다음달3일아홉시교육있다고등록해줘	TODO_ADD
+치과전화걸어~	CALL
+아 그 받아 적줘	MEMO
+3번항목지워	TODO_CMD
+남은 거 뭐야?	TODO_CMD
+삼촌로 전화	CALL
+번역기 좀 열어봐	OPEN_APP
+내일친구 만나기 등록	TODO_ADD
+갤러리 켜줘줘	OPEN_APP
+디스코드 좀 켜줘	OPEN_APP
+논문위치찾아줘	SEARCH
+메모헤줘	MEMO
+매주 스요일 10시 30분 약속 추가.	TODO_ADD
+페이스븍 실행시켜줘?	OPEN_APP
+쿠팡쿄	OPEN_APP
+8번삭제해줘	TODO_CMD
+119에게절화좀	CALL
+아 그 여섯 시에 치과 예약 잡아줘	TODO_ADD
+핸드폰배민열오줘?	OPEN_APP
+팀장님 전화걸줘	CALL
+형한테 전화 좀	CALL
+저기 내일 두 시 친구 만나기 일정 추가	TODO_ADD
+넷플릭스 실행해줘	OPEN_APP
+빨래하기 넣어줘	TODO_ADD
+휴대폰에 있는 카카오맵 열어줘	OPEN_APP
+어 약 먹기 넣어줘.	TODO_ADD
+빨래하기추가해줘	TODO_ADD
+지금 묯개야	TODO_CMD
+서울 날씨 정보 좀 더 찾아줘	SEARCH
+일종 켜줘	OPEN_APP
+치과한테 전화해주세요	CALL
+김 대리 번호 적어둬.	MEMO
+지연한테콜해줘!	CALL
+영어단어알려줘	SEARCH
+우산 챙기기 잊지 않게 추가해줘	TODO_ADD
+약먹기잊지말고챙겨줘	TODO_ADD
+타이머 꼬줘~	TODO_CMD
+삼촌한테콜	CALL
+토스 실행해줘	OPEN_APP
+면접 준비하기 목록에 넣어놔	TODO_ADD
+이이전 페이지	TODO_CMD
+택배 받기 추가 좀 해줘	TODO_ADD
+이사장님한테 전화걸어	CALL
+차키위치적어놔	MEMO
+방금 먈한거 적어둬	MEMO
+휴대폴에 있는 웹툰 열어줘	OPEN_APP
+이비인후과한테 전화 좀 해줘	CALL
+음 메모남겨줘	MEMO
+119한테연결해줘	CALL
+3시에 은행 업무 보기 알람 추가	TODO_ADD
+다음 달 3일 세 시 차량 점검 일정 츠가	TODO_ADD
+리마인더약먹기	TODO_ADD
+민수한테 전화바람	CALL
+내일 아침 여덟 시 차량 점검 있다고 등록해줘	TODO_ADD
+서울날씨찿아줘	SEARCH
+와이프한테 급하게 전화해줘	CALL
+금 말한 거 적어둬	MEMO
+아든 전화 걸어줘	CALL
+구글에 달러 환율 쳐줘	SEARCH
+아빠한테 전화 좀 걸어줘	CALL
+설거지하기 잊지 말고 챙겨줘?	TODO_ADD
+회의아이디어 메머 좀 해줘	MEMO
+저기 캘린도열어 줘	OPEN_APP
+미영한테 전화 걸어줘	CALL
+생인 선물 후보 적어둬	MEMO
+저기 축구 경기 결과 좀 찾아봐	SEARCH
+음 생각난거 적어놔	MEMO
+매일 점심 열두시시에 약국 들르기 넣어 둬	TODO_ADD
+구글에서주차장검색해줘	SEARCH
+계산기 켜	OPEN_APP
+다음 페이지로!	TODO_CMD
+샇태 확인?	TODO_CMD
+12월 5일에 발표 추가해줘	TODO_ADD
+네이버에서고양이영상찾아줘!	SEARCH
+동탄 맛집좀 찾아봐	SEARCH
+오늘 할 일 뭐 있오	TODO_CMD
+김김 대리 번호적어 놔	MEMO
+딸한테 전화 좀	CALL
+오늘할일뭐있어.	TODO_CMD
+9 지워줘	TODO_CMD
+타이머 시작.	TODO_CMD
+달러 환율 어떻게 하는지 찾아봐	SEARCH
+전화 실행해줘	OPEN_APP
+부동산 전화 걸어	CALL
+방금 말한 고적어둬	MEMO
+경찰서한테 전화 한 통 해줘.	CALL
+세탁소한테 전화 걸어	CALL
+청서하기리마인더설정해줘	TODO_ADD
+설거지하기 등록해줘	TODO_ADD
+멘위로	TODO_CMD
+쿠팡 켜줘	OPEN_APP
+차 키 위치 라고 메모해?	MEMO
+메모헤놔.	MEMO
+회의아이디어적어둬	MEMO
+여섯 시에점검 잡아줘	TODO_ADD
+리마인더병원예약하기	TODO_ADD
+129로 전화	CALL
+음 유튜브에서 비트코인 시세 좀 찾아봐	SEARCH
+절부 지워~	TODO_CMD
+생각난적어놔	MEMO
+페이스북열어.	OPEN_APP
+디스코드좀 켜줘	OPEN_APP
+배달의민족실행해줘	OPEN_APP
+저기 메모해 놔	MEMO
+12월 5일 병원 진려등록!	TODO_ADD
+내인 회의는 세 시 메모해줘.	MEMO
+매일세시에쑤레기버리기넣어둬	TODO_ADD
+이걸 메모야.	MEMO
+인터넷에서 축구 경기 결과 검색	SEARCH
+장본것라고매모해	MEMO
+내일 회의는 세 시 메모 좀해줘	MEMO
+약 먹기 추가해줘	TODO_ADD
+내일 10시 30분에 치과 예약 잡아줘.	TODO_ADD
+어 자취 요리좀 찾아봐	SEARCH
+쿠팡에서 강아지 사진 좀 찾아봐?	SEARCH
+통화 열결해줘~	CALL
+인터넷에서 고양이 영상 검색	SEARCH
+저기 근처 소울 날씨 찾아줘	SEARCH
+음 이머 시작	TODO_CMD
+서울날씨 좀 찾아봐	SEARCH
+이번 주 금요일두 시 병원 진 있다고 등록해줘	TODO_ADD
+카카오톡연어	OPEN_APP
+경찰서한테 급하게전화해줘?	CALL
+회사근처식당정보보좀더찾아줘	SEARCH
+12월 5일에 미팅 추가해줘	TODO_ADD
+오늘 저녁 약속 등록	TODO_ADD
+어 적어줘	MEMO
+전부지워?	TODO_CMD
+이번 주 금요일 3시에 치과 예약 넣어줘	TODO_ADD
+다음에소근처 약국 찾아줘?	SEARCH
+네이버지도실행해줘	OPEN_APP
+쿠팡에서 자취 요리 검색해줘	SEARCH
+민수 전화 걸어줘	CALL
+수리 기사번호 메모해줘?	MEMO
+병원한테 전화해줘?	CALL
+약먹기해야되니까챙겨줘	TODO_ADD
+동탈 맛집 찾아줄래	SEARCH
+다거보여줘	TODO_CMD
+현우우로전화~	CALL
+타이머작	TODO_CMD
+매일두시에학원데리러가기넣어둬	TODO_ADD
+서울 날씨 위치 찾아줘	SEARCH
+은행 업무 보기 해야 하니까 꼭 추가해	TODO_ADD
+생각난 거거 적어놔	MEMO
+네 토스 켜줘	OPEN_APP
+축구 경기 결과 위치 찾아줘	SEARCH
+오늘 본 화 적어 놔	MEMO
+집에사아할것메모해줘	MEMO
+구급대한테 콜해줘	CALL
+아 그 남은거뭐야!	TODO_CMD
+문자 실행시켜줘	OPEN_APP
+유튜브에서 회사 근처 식당 찾야줘	SEARCH
+청소하기잊지말고챙겨줘	TODO_ADD
+오늘한일적어	MEMO
+맬 처음으로	TODO_CMD
+이번주금요일에저녁약속추가헤줘	TODO_ADD
+전전화 걸어줘	CALL
+이절 페이지	TODO_CMD
+샣일 선물 사기 할 일 추가	TODO_ADD
+제일 위로 얼려줘~	TODO_CMD
+치과한테연결해줘	CALL
+핸드폰인스타열어줘줘	OPEN_APP
+핸드폰 유튜브뮤직 열어줘	OPEN_APP
+학원 데리러 가기 챙기기 추가?	TODO_ADD
+인스타에서전기차보조금찾아줘	SEARCH
+음 이전 페이지	TODO_CMD
+부산 날씨 얼마인지 좀 찾아줘	SEARCH
+각난 거 적어놔.	MEMO
+내 디스코드 켜줘!	OPEN_APP
+근처 기차표찾야줘.	SEARCH
+메모 생일 선물 후보	MEMO
+계산기좀열어봐	OPEN_APP
+어 메모해 둬	MEMO
+핸드폰으로 삼촌한테 전화해줘	CALL
+맨 로	TODO_CMD
+메모 회의 아이디어~	MEMO
+약국들르기기목록에넣어놔	TODO_ADD
+크팡에서 서울 날씨 찾아줘	SEARCH
+매일 3시에 병원 예약하기 넣어 둬	TODO_ADD
+핸드폰으로 할머니한테 전화해줘!	CALL
+아 그 패이지넘겨	TODO_CMD
+생일 선물 후보 라고 매모해	MEMO
+차세차하기 추가 좀 해줘	TODO_ADD
+저기 원장님로 연결헤줘	CALL
+다음 주 월여일 아홉 시 회의 일정 추가	TODO_ADD
+긴급전화걸어줘	CALL
+내 넷플릭릭스 켜줘	OPEN_APP
+다읍좀켜줘	OPEN_APP
+줌실행시켜줘	OPEN_APP
+설정 열어 줘	OPEN_APP
+서울 날씨 알려줘	SEARCH
+기록해줘~	MEMO
+리마인더 면접준비하기	TODO_ADD
+다시 시시작	TODO_CMD
+아이숙제 적어 놔	MEMO
+설거지하기 할 일 추가	TODO_ADD
+메모 중요한 전화번호	MEMO
+중요한 전화번호 메모해줘!	MEMO
+설정 열어줘?	OPEN_APP
+다음주월요일아홉시발표있다고등록해줘	TODO_ADD
+메모 내일회의는 세 시	MEMO
+핸드폰으로 김선생한테 전화해줘	CALL
+인스타에서 속보 뉴스찾아줘	SEARCH
+음 삼 가격 검색 좀해줘	SEARCH
+수리 기샤 번호 메모해줘	MEMO
+중요한전화번호라고메모해~	MEMO
+생각난 거적어놔	MEMO
+먹록 보여줘	TODO_CMD
+적어놔	MEMO
+일시정지	TODO_CMD
+이지 넘겨	TODO_CMD
+우산 챙기기 챙기기추가	TODO_ADD
+지금 바로 장인어른한테전화해	CALL
+장번것적어둬.	MEMO
+아이 숙제 적어	MEMO
+이번 주 금요일 세 시 점검 있다거 등록해줘	TODO_ADD
+구글실행해줘	OPEN_APP
+배달의민족 실행해줘	OPEN_APP
+상태 확인!	TODO_CMD
+초기화화	TODO_CMD
+어 적어놔	MEMO
+생일 선물후보 메모해줘	MEMO
+금요일 미팅등록	TODO_ADD
+핸드폰으로박과장한테전화해줘	CALL
+구글 열어 줘!	OPEN_APP
+기차표알려줘	SEARCH
+자동차 검사 받기 챙기기 추가~	TODO_ADD
+할아버지한테 전화해줄래	CALL
+우산 챙기기 추가 좀 해줘	TODO_ADD
+동생한테화해줄래	CALL
+크롬좀켜줘	OPEN_APP
+현우한테전화해줄래	CALL
+네이버에서 주차장 찾아줘	SEARCH
+줌 켜줘	OPEN_APP
+아내전화 걸어줘	CALL
+아 그 줌열어줘?	OPEN_APP
+인스타그램 실행해줘	OPEN_APP
+생일선물사기해야하니까꼭추가해	TODO_ADD
+피자집한테 전화해줘	CALL
+영어단어좀찾아봐	SEARCH
+아 그 생일 선물 후보 메모해줘	MEMO
+이비인후과한테전화바람	CALL
+논문 정보 좀 더 찾아줘	SEARCH
+129한테 전화해 줘	CALL
+타이머 꺼	TODO_CMD
+장보기 잊지 말고챙겨줘	TODO_ADD
+리마일더 청소하기	TODO_ADD
+먹록 비워줘.	TODO_CMD
+매주화화요일아침여덟시상담추가	TODO_ADD
+오늘 본 영화 적어둬	MEMO
+아이숙제메해줘	MEMO
+요즘 근처 약국 뉴스 찾아줘	SEARCH
+관리사무소 전화 걸어줘	CALL
+현우한테전화해주세요	CALL
+기차표 알려려줘	SEARCH
+메머 생일 선물 후보	MEMO
+생일선물 후보 메모해줘	MEMO
+구글에 홍삼 가격 쳐줘.	SEARCH
+부동산한테 전화 좀	CALL
+당근마켓 실헹해줘	OPEN_APP
+박과장한테연결해줘	CALL
+전기차보조급검색	SEARCH
+은행업무 보기 잊지 말고 챙겨겨줘	TODO_ADD
+설거지하기할일추가	TODO_ADD
+인스타검색해줘?	SEARCH
+음 거 지워	TODO_CMD
+할머니한테전화해준래	CALL
+메머해 놔	MEMO
+저기 부산 날씨 찾아줄래	SEARCH
+우산챙기기할일추가	TODO_ADD
+끝낫어	TODO_CMD
+자동차 검사 받기 할 일 추가	TODO_ADD
+번호은행로걸어줘	CALL
+설거지하기 츠가해줘	TODO_ADD
+구글에 부산 난씨 쳐줘	SEARCH
+음 타이머젛지	TODO_CMD
+축구경기 결과 검색 좀 해줘	SEARCH
+매일 네 시 반에 은행 업무 보기 넣어둬	TODO_ADD
+휴대폰에 있는 설정 열어줘	OPEN_APP
+메모헤놔	MEMO
+구급대러 전화	CALL
+탸이머 시작	TODO_CMD
+면접 준비하기해아 되니까 챙겨줘	TODO_ADD
+아이숙제메모좀해줘	MEMO
+다음에서 김치찌개 레시피 찾아줘!	SEARCH
+줗국집 전화 걸어줘!	CALL
+장보기 리마인더설정해줘	TODO_ADD
+아 그 메모 차랑 점검일.	MEMO
+박과장로 연결해줘	CALL
+은행한테테 전화 좀 해줘!	CALL
+매모 남겨줘.	MEMO
+번호 민수로걸어줘	CALL
+음 메모장 쿄줘	OPEN_APP
+휴대폰에 있는 배민 열어줘	OPEN_APP
+자동차검사받기추가해줘	TODO_ADD
+1번 지워줘~	TODO_CMD
+저기 지금바로팀장님한테절화해	CALL
+빨래하기 잊지 않게 추갸해줘	TODO_ADD
+핸드폰 멜론 열어줘	OPEN_APP
+번호횽로걸어줘	CALL
+차량 점검일 젘어둬	MEMO
+파일 열어 줘	OPEN_APP
+남운항목알려줘	TODO_CMD
+기차보조금좀찾아봐	SEARCH
+방금 한 말 메모헤줘	MEMO
+집에 사야할 겄 메모 좀 해줘	MEMO
+우산 챙기기 목록에 넣어놔	TODO_ADD
+번호 누나로 골어줘	CALL
+메모약속장서	MEMO
+근처전기차 보조금 찾아줘	SEARCH
+이건 매모야?	MEMO
+페이스북 실행시켜줘!	OPEN_APP
+장 본 것 라고 메모해	MEMO
+강아지 사진 정보 좀더 찾아줘	SEARCH
+목록 보여여줘	TODO_CMD
+금 한 말 메모해줘	MEMO
+아이숙제 라고 메머해	MEMO
+은행한테 전화해줄래	CALL
+아이 키 크는 법 찾아줘~	SEARCH
+중요한 전화번호 메모 좀 해줘?	MEMO
+오늘한 일 적어둬	MEMO
+오늘할일뭐있	TODO_CMD
+내 배민 켜줘	OPEN_APP
+중요한 전화번호 메모 좀 해줘!	MEMO
+은행비밀번호 힌트 메모해줘	MEMO
+메모헤 놔~	MEMO
+동생한테 콜	CALL
+남은 거 알려줘	TODO_CMD
+자동차 검사 받기잊지 말고 챙겨줘	TODO_ADD
+크롬띄워줘	OPEN_APP
+일정 앱 열어줘	OPEN_APP
+서연로연결해줘	CALL
+부동산한테연결해줘	CALL
+트위치켜줘?	OPEN_APP
+인터넷에서 전기차 보조금 검색	SEARCH
+구글에서비트코인시세좀찾아봐.	SEARCH
+축구 경기 결과 찾아줄래	SEARCH
+숙제 검사하기 리마인더 설정해줘	TODO_ADD
+인스타그램켜!	OPEN_APP
+생일 선물 흐보 메모 좀 해줘	MEMO
+전기요금 네기 등록해줘	TODO_ADD
+매주수요일네시반교육추가	TODO_ADD
+일시정지?	TODO_CMD
+네이지도 열어	OPEN_APP
+6번항목 지워	TODO_CMD
+오늘 할 일 뭐 있어	TODO_CMD
+은행행 비밀번호 힌트 메모해줘	MEMO
+카카어톡 켜	OPEN_APP
+12월5일여섰시치과예약있다고등록해줘	TODO_ADD
+쿠팡에서 서울날씨 찾아줘	SEARCH
+번허병원로걸어줘	CALL
+강아지 사진 알알려줘	SEARCH
+민수애게전화 좀	CALL
+경찰서한테 급하게 전화해줘	CALL
+저기 지연로 전화	CALL
+9번항목 지워	TODO_CMD
+웹툰 실행시켜줘	OPEN_APP
+다음 주 월요일 약속 등록~	TODO_ADD
+스포티파이좀 열봐	OPEN_APP
+부동산한테 전화해줘	CALL
+메차량점검일~	MEMO
+내일 아홉 시 병원 진료 있다고 등록해줘	TODO_ADD
+다음띄워줘	OPEN_APP
+카카카오맵 열어	OPEN_APP
+네이버에소 서울 날씨좀 찾아봐	SEARCH
+박과장한테 콜해줘	CALL
+서울 날씨 좀 찾아봐	SEARCH
+완료로 바바꿔줘~	TODO_CMD
+근처 전기차 보조금 찾아줘	SEARCH
+준호로 전화해줘	CALL
+물자켜	OPEN_APP
+오늘저녁네시발회의있다고등록해줘	TODO_ADD
+번역기 앱열오줘	OPEN_APP
+메모헤둬	MEMO
+카톡 열어줘	OPEN_APP
+방금한말말메모해줘	MEMO
+영어 단어찾야줄래	SEARCH
+끝났났어	TODO_CMD
+록해줘	MEMO
+은행업무보기추가해줘	TODO_ADD
+약먹기챙기기추가	TODO_ADD
+메모생일선믈후보	MEMO
+음 소방서한테 연결해줘	CALL
+구 줄 삭제해줘	TODO_CMD
+음 디스코드 열어줘	OPEN_APP
+내일 세 시 회의 있다고 등록해줘줘	TODO_ADD
+세탁소한테전화한통해줘!	CALL
+음 설정 열어 줘	OPEN_APP
+중여한 전화번호 적어 놔	MEMO
+어 끝났어	TODO_CMD
+일일시정지	TODO_CMD
+매주토요일아침여덟시미팅추가	TODO_ADD
+할아버지한테테 전화바람	CALL
+음 남은거알려줘	TODO_CMD
+은행 비밀번호 힌트 메모해줘	MEMO
+아 그 차량 점검일 메모해줘	MEMO
+준호로 전화	CALL
+저기 메모해 둬!	MEMO
+금요일 상담 등록	TODO_ADD
+다음 달 3일 점심 열두 시 치과 예약 있다고 등록해줘	TODO_ADD
+로또 번호 좀 찾아봐	SEARCH
+경찰서에게 전화좀	CALL
+다음 보여줘	TODO_CMD
+드라이브 열어 줘	OPEN_APP
+강아지 사진 검색 좀 해줘	SEARCH
+홍삼가격 검섹?	SEARCH
+음 맨 아래로	TODO_CMD
+달러 환율 어떻게 하는지 찾아봐!	SEARCH
+주목요일 점심 열두 시 병원 진료 추가	TODO_ADD
+어 핸드폰으로 아빠한테 전화해줘	CALL
+원장님로전화해줘	CALL
+집에사야할것메모해줘	MEMO
+어 지도 좀 열어봐	OPEN_APP
+줌 켜	OPEN_APP
+홍삼삼 가격 위치 찾아줘	SEARCH
+토수띄워줘	OPEN_APP
+아 그 고양이 영상 좀 찾아봐	SEARCH
+근처 논물찾아줘?	SEARCH
+그거 워	TODO_CMD
+매일 아홉 시에 설거지하기 넣어둬	TODO_ADD
+네이보열어줘!	OPEN_APP
+고양이 영상 찾아줘	SEARCH
+내일 새 시에 회의 잡아줘	TODO_ADD
+뱡금 한 말 메모해줘	MEMO
+그 줄 삭제제해줘.	TODO_CMD
+깁선생 전화 걸어	CALL
+내일 회의는 세 시 적어 놔.	MEMO
+약 먹기 해야 하니까 꼭추가해	TODO_ADD
+차 키 위치 적어놔	MEMO
+아 그 딸한테 전화 좀	CALL
+드라이브 실행시켜줘	OPEN_APP
+저기 청소하기 할 일 추가	TODO_ADD
+받야 적어줘.	MEMO
+리마인더택배 받기	TODO_ADD
+사장님한테급하게 전화해줘	CALL
+그 항뫀 완료로!	TODO_CMD
+김대리번호메모해줘	MEMO
+내 당근마켓 켜줘!	OPEN_APP
+원장님한테 전화해줄래	CALL
+페지넘겨	TODO_CMD
+요즘 홍삼가격 뉴스 찾아줘	SEARCH
+약속 장소 메모 좀 해줘	MEMO
+근처 속보 뉴스 찾아줘	SEARCH
+네 인스타 켜줘	OPEN_APP
+이비인후과한테 전화해줄래	CALL
+구글에 영어 달어 쳐줘	SEARCH
+129한테 전화 걸어	CALL
+차키 위치 라고 메모해	MEMO
+남은 항목알려줘	TODO_CMD
+타이모 멈춰줘	TODO_CMD
+영어단어검색해줘~	SEARCH
+리마인더 병원 약하기	TODO_ADD
+차량량 점검일 적어둬~	MEMO
+내일 아홉 시에 미팅 잡아줘	TODO_ADD
+남은 항목알려줘~	TODO_CMD
+생인선물후보메모좀해줘	MEMO
+동탄 맛집 좀 찾아봐	SEARCH
+맨아레로?	TODO_CMD
+타이머 종지	TODO_CMD
+요즙 논문 뉴스 찾아줘	SEARCH
+오늘한일족어둬	MEMO
+매일 네 시 반에 우산 챙기기 넣어 둬	TODO_ADD
+뫀록 보여줘	TODO_CMD
+방금햔 말 메모해줘	MEMO
+세탁소로전화	CALL
+절화좀 켜줘	OPEN_APP
+12월 5일 두 시 병원 진료 있다고 등록해줘	TODO_ADD
+전기요금 내기 리마인더 설정해줘	TODO_ADD
+받받아 적어줘	MEMO
+소방서한테전화해줘	CALL
+매일 아홉 시에 병원 예약하기 넣어 둬?	TODO_ADD
+원장님로 전화	CALL
+어 세시에학원데리러가기알람추가	TODO_ADD
+치과전화 걸어	CALL
+할아버지한테전화바람	CALL
+카카오맵 켜줘	OPEN_APP
+8번 항목 지워	TODO_CMD
+일젛 실행시켜줘	OPEN_APP
+메모좀해줘.	MEMO
+제인 위로 올려줘	TODO_CMD
+3번 완료 처리	TODO_CMD
+어 위로 올려줘!	TODO_CMD
+음 방금 말햔 거 적어둬	MEMO
+119로 전	CALL
+와이프한테전화좀줘	CALL
+퍄일켜	OPEN_APP
+저기 끝났어	TODO_CMD
+내일10시30분에상담잡아줘	TODO_ADD
+리마인더 설거지햐기	TODO_ADD
+인스타에서고양이영상찾아줘	SEARCH
+어 엄마로연결해줘	CALL
+리마인더 병원 예약하기	TODO_ADD
+토스열어?	OPEN_APP
+차랑점검일메모해줘	MEMO
+음페이지로	TODO_CMD
+어 자동차 검사 받기 잊지 않게 추가해줘~	TODO_ADD
+매주 목요일 여섯 시 회의 추가	TODO_ADD
+수리기사번호적어놔	MEMO
+료	TODO_CMD
+유튜브뮤직열어줘	OPEN_APP
+할머니한테 전화 좀	CALL
+최실장한테 전화 걸어줘	CALL
+내일 회의늘 세 시메모해줘	MEMO
+음 카메라 실헹해줘	OPEN_APP
+어 빨래하기 잊지 않게 추가해줘	TODO_ADD
+번역기열어	OPEN_APP
+사장님한테 전화해줄래	CALL
+토스 앱 열어줘	OPEN_APP
+아 그 적오줘	MEMO
+8번 완료처리	TODO_CMD
+방금 한만 메모해줘	MEMO
+원장님에게 전화해	CALL
+할머니한테 전화 좀 해줘	CALL
+네이이버검색해줘	SEARCH
+웹툰 열어줘	OPEN_APP
+약국 들르기 잊지 말고 챙겨줘	TODO_ADD
+수리 기사 번호 메모 좀 해줘	MEMO
+챠키위치메모좀해줘	MEMO
+다음 달 3일 아홉 시 점검 있다고 등록해줘	TODO_ADD
+김부장전화골어줘	CALL
+어 핸드폰으로 민수한테 전화해줘	CALL
+장 본 것메모해줘	MEMO
+받아 적오줘	MEMO
+어 재일 위로 올려줘	TODO_CMD
+수리 기사 번호메모 좀 해줘	MEMO
+어 리마인더 보험 갱신하기	TODO_ADD
+인스타에서 중고차 시세 좀 찾아봐	SEARCH
+숙제 검사하기 해야 되니까 챙겨줘	TODO_ADD
+아내로전화해줘~	CALL
+딸한테전화걸오	CALL
+남은항목 알료줘	TODO_CMD
+소연한테 전화해주세요	CALL
+기차표 어떻게 하는지 찾아봐.	SEARCH
+경찰서에게전화해	CALL
+멜론신행해줘	OPEN_APP
+카메랴실행시켜줘	OPEN_APP
+어 오늘 본 영화 적어 놔	MEMO
+터스앱열어줘	OPEN_APP
+핸드폰인스타 열어줘	OPEN_APP
+지금몇 개야야	TODO_CMD
+6번삭제헤줘	TODO_CMD
+약속장소라고메모헤	MEMO
+얔속 장소 라고 메모해	MEMO
+핸드폰카카오맵열어줘?	OPEN_APP
+병원 예약하기 추가해줘줘	TODO_ADD
+은행비밀번호힌트적어어놔	MEMO
+유튜브에서 항공권 검섹해줘	SEARCH
+쿠팡에서 근처 약국 좀 찾아봐	SEARCH
+당근마켓열어줘	OPEN_APP
+핸드폰으로이모한테전화해줘	CALL
+장본 것 메모해줘	MEMO
+부산날씨위치찾아줘	SEARCH
+홍삼 가격 검색 좀해줘	SEARCH
+일시정지!	TODO_CMD
+내인스타그램켜줘	OPEN_APP
+중요한전화번호 적둬	MEMO
+음 형로연결해줘	CALL
+어 수진한테 전화 걸어	CALL
+5번완료처리~	TODO_CMD
+10시 30분에 쓰레기 버리기 알람 추가	TODO_ADD
+번역기 열어	OPEN_APP
+원장님에게전화	CALL
+네이버에서 달러 환율 검색해줘	SEARCH
+저녁 일곱시에 면접 잡아줘	TODO_ADD
+12월5일치과예약등록	TODO_ADD
+쓰레기버리기추가좀해줘	TODO_ADD
+휴대폰에있는 웹툰 열어줘!	OPEN_APP
+맬 아래로	TODO_CMD
+남은 거알줘	TODO_CMD
+동탄맛집검색좀해줘	SEARCH
+넷플릭스켜	OPEN_APP
+1345 전화 걸어줘	CALL
+전전화 좀 켜줘	OPEN_APP
+김선생한테전화바람	CALL
+구글에서 항공권 검색해줘	SEARCH
+중고차 시세 검색 좀 해줘	SEARCH
+그줄샥제해줘	TODO_CMD
+이번 주먈에 병원 진료 추가해줘	TODO_ADD
+전부 지지워	TODO_CMD
+12월5일 교육 등록	TODO_ADD
+맬 처음으로!	TODO_CMD
+일정 앱열어줘	OPEN_APP
+생일 선물 사기 해야 되니까 챙교줘.	TODO_ADD
+어 3번삭제헤줘	TODO_CMD
+완료로 바꿔줘.	TODO_CMD
+생일선물사기리마인더설정해줘	TODO_ADD
+오늘 본 영화 메머 좀 해줘	MEMO
+휴대폰에있눈카카오톡열어줘	OPEN_APP
+휴대폰에 있는 디스커드 열어줘	OPEN_APP
+누나로 전화해줘	CALL
+핸드폰쿠팡열어줘	OPEN_APP
+자취 요리 검색해줘	SEARCH
+그거 지	TODO_CMD
+메모 좀 해줘줘	MEMO
+점심 열드 시에 점검 잡아줘	TODO_ADD
+리마인더운동하기	TODO_ADD
+다음 달 3일 10시 30분 약속 인정 추가	TODO_ADD
+제일위로 올려줘	TODO_CMD
+회사 근처식당 검색헤줘	SEARCH
+쿠팡에서 속보 뉴스 검색해줘	SEARCH
+음 카메라앱욜어줘	OPEN_APP
+티맵 열어줘	OPEN_APP
+위로 온려줘	TODO_CMD
+매주토여일3시차량점검추가	TODO_ADD
+약 먹기 잊지 않게 추가헤줘	TODO_ADD
+을행한테콜	CALL
+장인어른한테 전화해줘	CALL
+휴대폰에있는전화열어줘	OPEN_APP
+토스실행시줘	OPEN_APP
+인인터넷에서 항공권 검색	SEARCH
+112한테 전화 좀	CALL
+리마인더 청소하기	TODO_ADD
+다음 거 보줘	TODO_CMD
+누나한테 전화 좀 해줘	CALL
+매주 월요일 3시 약속 추가	TODO_ADD
+김대리번호적어놔~	MEMO
+메시지켜줘~	OPEN_APP
+어 아침여덟시에자동차검사받기알람추가	TODO_ADD
+전부지워.	TODO_CMD
+여섯시에학원데리러가기알람추가	TODO_ADD
+중요한 전화번호 메모줘	MEMO
+아이 키크는 법 위치 찾아줘!	SEARCH
+4번 완료처리	TODO_CMD
+요즘근처약국뉴스찾아줘!	SEARCH
+메모 점 해줘	MEMO
+쿠팡실행해줘	OPEN_APP
+금요일 네 시 반 치과 예약 일정 추가	TODO_ADD
+배민욜어줘	OPEN_APP
+휴대폰에 있는 구글 열어줘	OPEN_APP
+차 키키위치 메모해줘	MEMO
+다음 페이로	TODO_CMD
+인터넷에서 항공권 검색	SEARCH
+택배 받기 한 일 추가?	TODO_ADD
+상 확인	TODO_CMD
+6본지워줘	TODO_CMD
+엄마한테절화해줄래	CALL
+핸드폰으로미영한테절화해줘	CALL
+웹툰열어?	OPEN_APP
+이번 주만에 저녁 약속 추가해줘	TODO_ADD
+음 메모해 놔	MEMO
+논문 찾아줄래	SEARCH
+인터넷에소서울날씨검색	SEARCH
+이번 주말 3시 친구 만나기 일정 츠가	TODO_ADD
+집에 사야할 것 적어 놔	MEMO
+다음 거 보여줘~	TODO_CMD
+저기 쿠팡에서 기차표 검색해줘	SEARCH
+3시에 발표 잡아줘	TODO_ADD
+음 방금 말한 거적어둬	MEMO
+금요일세시회의일정추가	TODO_ADD
+음 12월 5일 병원 진료등록	TODO_ADD
+인터넷에서 홍삼 가격검색	SEARCH
+알람좀켜줘	OPEN_APP
+근처 약궄 검색	SEARCH
+지금 바로 박과장한테 전화해	CALL
+5번삭재해줘?	TODO_CMD
+네이버검색해줘	SEARCH
+저기 설거지하기잊지말고챙겨줘.	TODO_ADD
+다음페이지로	TODO_CMD
+여섯 시에 보험 갱신하기 알람 추가	TODO_ADD
+인스타에서 축구 경기 결과 검색해줘	SEARCH
+어 맨 아래로	TODO_CMD
+치과한테 전화해주세요?	CALL
+로또번호검색	SEARCH
+다음달3일세시미팅일정추가!	TODO_ADD
+그 줄샄제해줘	TODO_CMD
+삼촌한태 전화바람	CALL
+약먹기잊지않게추갸해줘	TODO_ADD
+완료로뱌꿔줘!	TODO_CMD
+3시에병원진료잡아줘	TODO_ADD
+탴배 받기 등록해줘	TODO_ADD
+일스타열어	OPEN_APP
+번호동생로걸어줘	CALL
+9번삭제해줘	TODO_CMD
+갤러리 쿄	OPEN_APP
+소방서로전화	CALL
+파일 앱열어줘	OPEN_APP
+어 장모님에게 전화좀	CALL
+오늘 저녁에 면접추가해줘	TODO_ADD
+아 그 내일 저녁 일곱 시에 차량 점검 잡아줘	TODO_ADD
+부동산한테 전화해 줘	CALL
+오늘본영화적어놔!	MEMO
+쓰레기버리기 등록해줘	TODO_ADD
+할아버지한테 전화 한 통해줘	CALL
+쿠팡 열어	OPEN_APP
+스포티파이 앰 열어줘	OPEN_APP
+아들한테전화해줄레	CALL
+텅화 연결해줘	CALL
+근처 부산 날씨 찾아줘	SEARCH
+내일 아홉 시 친구만나기 있다고 등록해줘	TODO_ADD
+자취요리위치찾아줘	SEARCH
+축구경기결과좀찾아봐	SEARCH
+수리 기사 번호메모해줘	MEMO
+토스 열어 줘	OPEN_APP
+전화 실행시쿄줘	OPEN_APP
+차량 점검일 적오둬	MEMO
+유튜브에서 근처 약국 좀 찾아봐	SEARCH
+메모해놔놔.	MEMO
+아아이 키 크는 법 어떻게 하는지 찾아봐	SEARCH
+청소하기 해야 하니까 꼭 추가해	TODO_ADD
+남은 항목 알료줘	TODO_CMD
+남운 거 알려줘	TODO_CMD
+저기 6번 완료처리.	TODO_CMD
+아이 키 크는 법 정보 좀 더 찾아줘	SEARCH
+7번 항목지워	TODO_CMD
+유튜브브뮤직열어 줘	OPEN_APP
+매일점심열두시에보험갱신하기넣어둬	TODO_ADD
+생각난거거 적어놔	MEMO
+숙제제 검사하기 해야 하니까 꼭 추가해	TODO_ADD
+내일3시 매주 목요일 회의~	TODO_ADD
+영어단어찾아줄래	SEARCH
+음 전화걸어줘	CALL
+관리사무소로 전화해줘	CALL
+운동하기 추가해줘	TODO_ADD
+맨 초음으로	TODO_CMD
+이전페이이지	TODO_CMD
+누나로 연결해줘!	CALL
+카톡쿄줘	OPEN_APP
+메모남줘	MEMO
+챠량 점검일 메모 좀 해줘	MEMO
+소방서에게 전화?	CALL
+아내한테 전화 걸어	CALL
+남은 개수 알려줘.	TODO_CMD
+이사장님한테테 전화 좀	CALL
+타이머 몸춰줘.	TODO_CMD
+네 디스코드 켜줘	OPEN_APP
+미영한테 콜해줘	CALL
+어 약속 장소 적어 놔	MEMO
+동생로연결해	CALL
+핸드폰 당근마켓열오줘	OPEN_APP
+차 세차하기 리마인더 설정해줘	TODO_ADD
+운동하기 해야 하니까꼭꼭 추가해	TODO_ADD
+웹툰켜줘	OPEN_APP
+회사 근처 식당 좀 찾아봐	SEARCH
+카톡 켜!	OPEN_APP
+긴 전화 걸어줘	CALL
+받아젘어줘	MEMO
+내일 아침 여덟 시에 병원 진료 잡아줘	TODO_ADD
+영어 단어 좀 찾아봐	SEARCH
+메머해줘	MEMO
+아이 키 크는 법 얼마인지 좀 찾아줘	SEARCH
+설거지하기 잊지 말고 챙겨줘	TODO_ADD
+설거지하기 리마인더 설정해줘	TODO_ADD
+메모장띄워줘	OPEN_APP
+멜론열어줘	OPEN_APP
+구글에 달러 환율 쳐줘~	SEARCH
+핸드폰네이버열어줘	OPEN_APP
+기화	TODO_CMD
+아 그 체크해줘줘	TODO_CMD
+생일 선물 후보 메모해줘	MEMO
+저기 비워줘~	TODO_CMD
+검샠해줘	SEARCH
+주차장 정보 좀 더 찾아줘~	SEARCH
+메모장 켜	OPEN_APP
+넷플릭스 열어 줘?	OPEN_APP
+요즘비트코인 시세 뉴스 찾아줘	SEARCH
+드라이브켜줘	OPEN_APP
+은행로전화해줘	CALL
+아 그 방금 한 말 메모해줘	MEMO
+인스타켜	OPEN_APP
+취서해.	TODO_CMD
+약국 들르기 할 일 추가!	TODO_ADD
+생각난 거 젘어놔	MEMO
+부동산햔테 전화해줘	CALL
+서연한테 전화해줄래	CALL
+논문 어떻게 하는지 찾아봐	SEARCH
+다 지워줘!	TODO_CMD
+방금 한 말말 메모해줘	MEMO
+방금 한 말 메모해줘~	MEMO
+카메라실행해줘~	OPEN_APP
+3번 삭제해줘!	TODO_CMD
+숙제 검사하기 잊지 말 챙겨줘	TODO_ADD
+속보 뉴수 어떻게 하는지 찾아봐	SEARCH
+내쿠팡켜줘	OPEN_APP
+네 스포티파이 켜줘!	OPEN_APP
+그 줄 삭제줘!	TODO_CMD
+음 다음거보여줘	TODO_CMD
+알람실행해줘?	OPEN_APP
+유튜브뮤직 켜.	OPEN_APP
+메모해둬	MEMO
+장인어른한테전화걸어줘	CALL
+어 긴급 전화 걸어줘	CALL
+인스타그램실행해줘	OPEN_APP
+이사장님한테전화해주세요	CALL
+네이버 검색해줘	SEARCH
+전기요금 내기 할 일 추가	TODO_ADD
+택배 받기 해야 되니까 챙겨줘	TODO_ADD
+미영한테급하게전화해줘	CALL
+회의 아이디어 메모 좀좀 해줘	MEMO
+문자좀켜줘	OPEN_APP
+김치찌개레시피 검색 좀 해줘	SEARCH
+소방서한테 전화해주세요	CALL
+내 네이버지도 켜줘	OPEN_APP
+원장님한테절화해줄래	CALL
+전기차 보조금 좀 찾아봐	SEARCH
+매주목요일10시30분저녁약속추가~	TODO_ADD
+설정 실행시켜줘!	OPEN_APP
+배민 좀 켜줘.	OPEN_APP
+음 차량점검일메모해줘	MEMO
+목록 비워	TODO_CMD
+이번주말저녁일곱시에친구만나기넣어줘	TODO_ADD
+메모 수리 기사번	MEMO
+아 그 박과장 전화 걸어줘	CALL
+네이버지도 실행해줘	OPEN_APP
+강아지 사진 찾아줄래	SEARCH
+차량점검일메모헤줘	MEMO
+유튜브 좀 열어봐	OPEN_APP
+장모님로 연결해줘	CALL
+방금 말한 거 적어어둬!	MEMO
+카카오톡켜줘	OPEN_APP
+배달의민족 열어줘	OPEN_APP
+숙제 검사하기목록에 넣어놔	TODO_ADD
+최실장에게 전화	CALL
+저기 경찰서존화 걸어	CALL
+타이머멈춰줘	TODO_CMD
+핸드폰 트위치 열어줘	OPEN_APP
+계산기실행시켜줘	OPEN_APP
+내일 회의는 세 시메모 좀 해줘	MEMO
+아 그 방금 말한 거 적어둬.	MEMO
+남은 항뫀 알려줘	TODO_CMD
+최실장햔테 콜	CALL
+어 우샨 챙기기 등록해줘	TODO_ADD
+메모집에사야할것	MEMO
+구글에서 달러 환율 찾아줘	SEARCH
+유튜브에서중고차시세좀찾야봐	SEARCH
+음 긴급전화 걸어줘	CALL
+중요한전화번호메모좀해줘	MEMO
+다움 달 3일 10시 30분 치과 예약 있다고 등록해줘	TODO_ADD
+금요일 아침 여덟 시 교육 일정 추가	TODO_ADD
+김대리 호 라고 메모해	MEMO
+생각냔 거 적어놔~	MEMO
+매모 생일 선물 후보	MEMO
+네이버 검색해줘?	SEARCH
+동산한테 급하게 전화해줘	CALL
+번호 이모로걸어줘	CALL
+파일앱연어줘	OPEN_APP
+메메모 김 대리 번호	MEMO
+오는할일뭐있어	TODO_CMD
+속보 뉴스 찾야줘?	SEARCH
+유튜브 좀 켜줘.	OPEN_APP
+통화욘결해줘	CALL
+논문 위치 찾야줘	SEARCH
+관리사무소에게 전화 좀	CALL
+배달의민족켜	OPEN_APP
+전기요금 내기 챙기기 추가	TODO_ADD
+메모모해줘	MEMO
+번호 김선생로 걸어줘	CALL
+댜음에서 기차표 검색해줘	SEARCH
+문자앱열어줘.	OPEN_APP
+1345전화걸어줘!	CALL
+아침 여덟시에 전기요금 내기 알람 추가	TODO_ADD
+아들한테콜해줘	CALL
+전기차 보조금 겁색	SEARCH
+오늘본옇화라고메모해?	MEMO
+장 본 것 메모해줘?	MEMO
+다음주월여일네시반저녁약속일정추가	TODO_ADD
+은행 업무 보기 해야 되니까챙겨줘.	TODO_ADD
+112로전화	CALL
+갤러리켜줘	OPEN_APP
+부산 날씨 얼마인지 좁 찾아줘	SEARCH
+휴대폰에있는 배달의민족 열어줘	OPEN_APP
+홍삼 가격 검색	SEARCH
+메머해둬	MEMO
+카카오맵 앱 열어줘	OPEN_APP
+내일 미팅 등록!	TODO_ADD
+아 그 5번핳목지워	TODO_CMD
+휴대폰에있는토스열어줘	OPEN_APP
+캘린더앱 열어줘	OPEN_APP
+12월 5일 3시 치과 예약 있다고 등록해줘	TODO_ADD
+모레 여섯 시 미팅있다고 등록해줘	TODO_ADD
+전기차 보조금 정보 좀 더찾아줘	SEARCH
+오늘 저녁 저뇩 일곱 시발표 있다고 등록해줘	TODO_ADD
+지연한테 전화바럄	CALL
+아홉 시에 면접잡아줘줘	TODO_ADD
+그거거 지워	TODO_CMD
+사장님한테전화해줘	CALL
+로또 번호 검색 좀 해줘	SEARCH
+아내한테전화바람	CALL
+인터넷에서 전기차 보조금 겁색	SEARCH
+스리 기사 번호 라고 메모해!	MEMO
+12월 5일 점심 열두 시 점검 있다고 등록해줘	TODO_ADD
+박과장한테 전화 좀 걸어줘?	CALL
+쓰레기버리기잊지않게추가해줘	TODO_ADD
+아내한테 전화바람	CALL
+시계켜줘	OPEN_APP
+번역기 열어 줘.	OPEN_APP
+청소하기목록에넣어놔	TODO_ADD
+요즘달러 환율 뉴스 찾아줘	SEARCH
+김김 대리 번호 메모해줘	MEMO
+쟝보기등록해줘	TODO_ADD
+동탄 맜집 얼마인지 좀 찾아줘	SEARCH
+타이모 꺼줘!	TODO_CMD
+메모아이숙제	MEMO
+12월5일에병원진료추갸해줘	TODO_ADD
+페이스북열오줘	OPEN_APP
+장모닙한테 전화 한 통 해줘	CALL
+와이프 전화 걸오줘	CALL
+아 그 묯 개 남았는지 알려줘	TODO_CMD
+전기차 보조금 검색해줘	SEARCH
+약먹기 넣어줘	TODO_ADD
+동생햔테 전화해줘	CALL
+우산 챙기기 잊지말고 챙겨줘	TODO_ADD
+항공권찾아줘.	SEARCH
+회의 아이디어 메모해줘~	MEMO
+리마인더은행 업무 보기	TODO_ADD
+할머니로 전화해줘	CALL
+어 페이지 넘겨	TODO_CMD
+번역기실햏해줘	OPEN_APP
+다음음 거 보여줘	TODO_CMD
+생각난거적놔?	MEMO
+항공권 좀 찾아봐	SEARCH
+알람 좀 켜줘	OPEN_APP
+당글마켓 좀 켜줘	OPEN_APP
+메모 좀헤줘~	MEMO
+다음 켜	OPEN_APP
+유튜브뮤직켜	OPEN_APP
+오늘한일적어둬~	MEMO
+다음 고보여줘!	TODO_CMD
+카톡 좀 켜줘	OPEN_APP
+크팡 열어	OPEN_APP
+오늘 본 영화메모 좀 해줘	MEMO
+아래로	TODO_CMD
+약속 장소 라고메모해	MEMO
+메모해 놔.	MEMO
+병원한테 전화바람~	CALL
+방금 말한거 적어둬?	MEMO
+카메라앱 열어줘	OPEN_APP
+5번 지워줘	TODO_CMD
+모레두 시애 상담 넣어줘	TODO_ADD
+상태 홬인	TODO_CMD
+치과에게 전화	CALL
+5번항목 지지워	TODO_CMD
+리마인더 보험 갱신하기	TODO_ADD
+구글 쿄~	OPEN_APP
+느나한테 콜	CALL
+음 맨위로	TODO_CMD
+오늘 본 영화메모해줘	MEMO
+전화 켜	OPEN_APP
+토스 켜줘	OPEN_APP
+그 줄 삭해줘	TODO_CMD
+생생일 선물 사기 등록해줘	TODO_ADD
+음 오늘 저녁 차량 점검 등록	TODO_ADD
+매일 3시에 학원 데리러 가기 넣어둬	TODO_ADD
+112한테전화해주세요	CALL
+할머니한테전화 좀 해줘	CALL
+생일 선물 후보 적어둬	MEMO
+논문얼마인지좀찾야줘	SEARCH
+카센터한테 연결해!	CALL
+홍삼 가격 정보 좀 더 찾아줘	SEARCH
+5번 지워줘.	TODO_CMD
+완료~	TODO_CMD
+메머해 둬?	MEMO
+아 그 기록해줘	MEMO
+로또 번호 찾아줘	SEARCH
+메모 차 키위치	MEMO
+내일 저녁 일곱 시에 교육 잡아줘	TODO_ADD
+존화해줘	CALL
+번호 병원로 걸어줘	CALL
+삼촌한테 콜?	CALL
+동생한테 전화 좀 해줘	CALL
+다음 페이지로	TODO_CMD
+세탁소에게 전화해	CALL
+은행 업무 보기 등록해줘	TODO_ADD
+트위치 켜줘	OPEN_APP
+홍삼 가격 위치 찾아줘	SEARCH
+다페이지로	TODO_CMD
+내일회의는세시메모좀해줘	MEMO
+중요한 전화번호 라고 메모해!	MEMO
+기럭해줘	MEMO
+매주 금요일 저녁 일곱 시 병원 진료 추가	TODO_ADD
+금여일 면접 등록	TODO_ADD
+아이키크는봅알려줘	SEARCH
+적적어줘	MEMO
+멜멜론 켜	OPEN_APP
+모레 여섯 시에 미팅 넣어줘	TODO_ADD
+휴대폰에 있늘 네이버지도 열어줘	OPEN_APP
+경찰서한테전화좀걸어줘	CALL
+근처 약국 찾아줘	SEARCH
+어 메모해놔	MEMO
+일정 좀 켜줘	OPEN_APP
+네이버지도 켜	OPEN_APP
+네이버에서 비트코인 시세 검색해줘	SEARCH
+남은 개수수 알려줘	TODO_CMD
+터넷에서 항공권 검색	SEARCH
+김치찌개 레시피 알료줘	SEARCH
+매모약속 장소	MEMO
+부산 날씨 좀 찾아봐	SEARCH
+탸이머 멈춰줘~	TODO_CMD
+회의아이디어메모좀해줘~	MEMO
+비워줘?	TODO_CMD
+기록해줘	MEMO
+매일 10시 30분에 차 세차하기 넣어 둬	TODO_ADD
+구글에 김치찌개 레시피 쳐줘	SEARCH
+티맵켜줘줘	OPEN_APP
+메모오늘 본 영화	MEMO
+7번 샄제해줘?	TODO_CMD
+번호 이모로 걸어줘	CALL
+지금 바로 수진한테 전화해	CALL
+그거지워	TODO_CMD
+장모님 전화 걸어	CALL
+아침여덟시에치과예약잡아줘	TODO_ADD
+수리 기사 번호 라고메모	MEMO
+아이 숙제 라고 매모해	MEMO
+구글 색해줘	SEARCH
+늘 할 일 뭐 있어	TODO_CMD
+절기요금내기해야하니까꼭추가해	TODO_ADD
+음 오늘본영화메머좀해줘	MEMO
+중고차 시세 종보 좀 더 찾아줘?	SEARCH
+일정 실행시켜켜줘	OPEN_APP
+세탁소에게 전화 좀	CALL
+스포티파이 앱 어줘	OPEN_APP
+차량점검일 메모 좀 해줘	MEMO
+지연한테전화좀	CALL
+메모 좀해줘줘	MEMO
+현우한테 전화 좀~	CALL
+웹툰 켜줘	OPEN_APP
+고양이 영샇 어떻게 하는지 찾아봐	SEARCH
+부동산한테전화걸어	CALL
+경찬서한테 콜해줘	CALL
+사장님한테 전화 좀	CALL
+완료로 뱌꿔줘?	TODO_CMD
+생각난 거 적어	MEMO
+여섯 시에 차 세차하기 알람 추가	TODO_ADD
+생각난거적어놔	MEMO
+타이머꺼꺼줘	TODO_CMD
+강아지 사진 검샠해줘	SEARCH
+메모 수리 기사번호	MEMO
+숙제검사하기챙기기추가	TODO_ADD
+설거지하기 해야 하니까 꼭 추가해	TODO_ADD
+원장님한테 전화해주세요	CALL
+전화 열오	OPEN_APP
+이번 주 금요일에 약속 추가해줘	TODO_ADD
+세탁소한테 전화 좀	CALL
+페이스북 앱 열어줘	OPEN_APP
+방금말말한 거 적어둬	MEMO
+축구 경기 결과 정보 좀 더 찾아줘?	SEARCH
+달로환율어떻게하는지찾아봐	SEARCH
+학월 데리러 가기 잊지 않게 추가해줘	TODO_ADD
+경찰서한태 전화 좀 해줘	CALL
+인스타그램 켜줘	OPEN_APP
+부산날씨검색좀해줘~	SEARCH
+내카카오맵 켜줘	OPEN_APP
+요즘 기차표뉴스 찾아줘!	SEARCH
+6번 삭제해줘	TODO_CMD
+구글에서축구경기결과좀찾아봐	SEARCH
+댜시 시작	TODO_CMD
+인넷에서 논문 검색	SEARCH
+퍄일좀 켜줘	OPEN_APP
+크팡 실행해줘	OPEN_APP
+3시 점검 잡아줘	TODO_ADD
+약국한테급하게전화헤줘	CALL
+카메라 실행시켜줘	OPEN_APP
+메모 약속 장	MEMO
+김 대리 번호 적어	MEMO
+지금 몇 개아	TODO_CMD
+자취취요리검색좀해줘	SEARCH
+준호전화 걸어줘	CALL
+그항목완려로!	TODO_CMD
+금요일 여섯 시에 회의 넣어줘	TODO_ADD
+오눌본영화메모해줘	MEMO
+요즘 고양이영상 뉴스 찾아줘	SEARCH
+어 아빠한테전화해줘	CALL
+어 타이머정지	TODO_CMD
+고양이영상찾아줘	SEARCH
+핸드폰으로 지연한테 전화해줘	CALL
+와이프한테콜콜	CALL
+저기 번역기켜줘	OPEN_APP
+다음 달 3일 3시 저녁 속 있다고 등록해줘	TODO_ADD
+항권 위치 찾아줘	SEARCH
+멜론 열어~	OPEN_APP
+장보기 해야 되니까 챙겨줘	TODO_ADD
+받아적어줘?	MEMO
+인스타 실행해줘	OPEN_APP
+번호 형로 걸어줘	CALL
+내일 발표 등롴	TODO_ADD
+받아적어줘~	MEMO
+김치찌개 레시피 알려줘	SEARCH
+관리사무소 전화 걸어.	CALL
+당근마켓 좀 켜줘	OPEN_APP
+고양이 영상 검색해줘	SEARCH
+이건메모야!	MEMO
+강아지 사진 위치 찾아줘	SEARCH
+8번 지줘!	TODO_CMD
+아 그 그거지워	TODO_CMD
+오늘 한 일적어둬	MEMO
+메모남겨줘?	MEMO
+이번 주말 저녁 일곱 시에 차량 점검 넝어줘	TODO_ADD
+타이머 꺼줘	TODO_CMD
+핸두폰 다음 열어줘	OPEN_APP
+내일 3시 매즈 목요일 회의~	TODO_ADD
+자취 요리검색해줘	SEARCH
+구글에 전기차 보조금 쳐줘	SEARCH
+납은 개수 알려줘	TODO_CMD
+민수한테 전화걸어줘	CALL
+냇플릭스열어	OPEN_APP
+오늘 본영화 적어둬	MEMO
+음 매주 일요일 점심 열두 시 교육 추가	TODO_ADD
+2번 완료 처리	TODO_CMD
+주차쟝검색해줘	SEARCH
+웹툰 좀 열어봐	OPEN_APP
+내 캘린더 켜줘	OPEN_APP
+아 그 오늘할일뭐있어	TODO_CMD
+고양이 영상 찾아줘?	SEARCH
+방금 말한 거적어둬?	MEMO
+약속장소 메모 좀 해줘	MEMO
+병원예약하기해야되니까챙겨줘~	TODO_ADD
+매일아침여덟시애설거지하기넣어둬	TODO_ADD
+인터넷에소 로또 번호 검색	SEARCH
+약 먹기 목록에 넣어놔	TODO_ADD
+메모 회의 이디어	MEMO
+타이모꺼줘	TODO_CMD
+메모 오늘 본 영화~	MEMO
+저기 장모님애게 전화해	CALL
+묯 개 남았는지 알려줘	TODO_CMD
+중요한 전화번호라고 메모해	MEMO
+휴대폰에 있눈 넷플릭스 열어줘	OPEN_APP
+원장님에게 전화해?	CALL
+방금말한거적어둬	MEMO
+근처기차표찾아줘	SEARCH
+경찰서한테 전화 한 통 해줘	CALL
+오늘 할 일 뭐 있있어	TODO_CMD
+장 본 것 적어둬!	MEMO
+매모장열어줘	OPEN_APP
+어 유튜브 검색해줘	SEARCH
+인스타 좀 켜줘	OPEN_APP
+설정좀 열어봐	OPEN_APP
+약국한테전화해줄래	CALL
+다음 주 월요일아홉 시에 저녁 약속 넣어줘	TODO_ADD
+캬카오맵 좀 열어봐	OPEN_APP
+근처 항공권찾아줘	SEARCH
+수포티파이 열어!	OPEN_APP
+오늘한일적어어둬	MEMO
+아 그 중요한 전화번허 적어둬	MEMO
+다음에서영어단어검색해줘	SEARCH
+비트코인 시세 찾야줄래	SEARCH
+휴대폰에 있는 내이버 열어줘	OPEN_APP
+옇어단어알려줘	SEARCH
+매일세시에운동하기넣어둬	TODO_ADD
+티맵좀열어봐	OPEN_APP
+알람열어	OPEN_APP
+아이 숙제 모해줘	MEMO
+구글에서근처약국찾아줘	SEARCH
+음 위로 올려줘	TODO_CMD
+달러 환율 얼마인지 좀 찾아줘	SEARCH
+유튜브뮤직 실행시켜줘	OPEN_APP
+파인 열어	OPEN_APP
+최실장로 전화해줘	CALL
+부산날씨찾아줘	SEARCH
+저기 이건 메모야!	MEMO
+홍삼가격 찾아즐래	SEARCH
+그급대한테 전화 좀 해줘	CALL
+배밀 띄워줘	OPEN_APP
+보험 갱신하기 해야 되니까 챙겨줘	TODO_ADD
+장 본본 것 적어 놔.	MEMO
+저기 방급 말한 거 적어둬	MEMO
+메모장 실행해줘	OPEN_APP
+매주 목요일 네 시 반 치과 예약 추가	TODO_ADD
+핸드폰 티맵 열어줘!	OPEN_APP
+삼촌한테 전화바람	CALL
+지금 바로 119한테 전화해	CALL
+약국로 연결해줘	CALL
+아 그 이비인후과한테 전화 걸어	CALL
+남은거뭐아	TODO_CMD
+매일 두 시에 청소하기 넣어 둬	TODO_ADD
+번호 아들로 걸어줘	CALL
+로또번호알려줘	SEARCH
+쿠팡에서속보뉴스검색해줘	SEARCH
+알람 실행해줘	OPEN_APP
+구글에서 달러 환율 좀 찾아봐	SEARCH
+영어 단어얼마인지 좀 찾아줘	SEARCH
+병원 예약하기 해야 하니까 꼭 추가해	TODO_ADD
+어 지금 몇 개개야	TODO_CMD
+준호에게 전화해	CALL
+근처서울날씨찾아줘	SEARCH
+일시젛지?	TODO_CMD
+이번 주 금요일 저녁 일곱 시에 상담 넣어줘	TODO_ADD
+유튜브뮤직 열어 줘	OPEN_APP
+어 검색해줘	SEARCH
+음 받아 적어줘	MEMO
+현우한테 전화해주세요	CALL
+치과 전화 걸어	CALL
+비비워줘!	TODO_CMD
+부산 날씨 어떻게 하늘지 찾아봐	SEARCH
+다음 달 3일에 발표 추가해줘	TODO_ADD
+납은 개수 알려줘.	TODO_CMD
+저기 다음	TODO_CMD
+이번 주말 아홉시 병원 진료 있다고 등록해줘	TODO_ADD
+목록비워줘?	TODO_CMD
+메모생일선물보	MEMO
+집에사야할것라거메모해	MEMO
+세탁소에게 전화	CALL
+머레 점검 등록	TODO_ADD
+모남겨줘	MEMO
+뱡금한말메모해줘	MEMO
+김 대리 번호 메모 좀 해줘	MEMO
+메모 은행 비밀번호 힌트	MEMO
+위로 올려줘?	TODO_CMD
+지더 켜줘	OPEN_APP
+어 그 항목 완료로	TODO_CMD
+쿠팡에서 아이 키 크는 법 검색해줘.	SEARCH
+이번 주 금요일에 미팅 추가해줘	TODO_ADD
+집에 사야 할 것 족어 놔	MEMO
+음 다음에서 고양이 영상 검색해줘	SEARCH
+집에사야할것매모해줘	MEMO
+타이머 시작!	TODO_CMD
+전기차보조금검색	SEARCH
+시계앱 열어줘	OPEN_APP
+다시시 시작	TODO_CMD
+서울 날씨 얼마인지 좀 찾아줘	SEARCH
+리마인더 면접 준비하기	TODO_ADD
+메시지열어	OPEN_APP
+리마인더더보험갱신하기	TODO_ADD
+회의 아이디오 라고메모해	MEMO
+메모납겨줘	MEMO
+핸드폰 페이스북 열어줘	OPEN_APP
+저기 면접 준비하기등록해줘	TODO_ADD
+당근마켓 켜	OPEN_APP
+맨 야래로	TODO_CMD
+음 중요한전화번호 메모 좀 해줘	MEMO
+4번 지워줘	TODO_CMD
+메모 은햏 비밀번호 힌트	MEMO
+악 먹기 잊지 않게 추가해줘	TODO_ADD
+구글에 논문 쵸줘	SEARCH
+운돟하기챙기기추가	TODO_ADD
+택배 밭기 추가해줘	TODO_ADD
+드라이브실행시켜줘	OPEN_APP
+삼촐한테 전화해 줘	CALL
+오늘한일젘어둬	MEMO
+맨 래로	TODO_CMD
+엄마로 전화	CALL
+9번 항뫀 지워	TODO_CMD
+지금 바로 구급대한테 전화해	CALL
+위로 올려줘.	TODO_CMD
+중요한 전번호 라고 메모해	MEMO
+부동산로전화해줘	CALL
+저기 위로 올올려줘	TODO_CMD
+장본것라고메모해	MEMO
+약속장메모좀해줘	MEMO
+끝낫어!	TODO_CMD
+방금 말말한 거 적어둬	MEMO
+다 페이지로	TODO_CMD
+아 그 취소해	TODO_CMD
+리마인더자동차검사받기	TODO_ADD
+매일점심열두시에설거지하기넣어둬	TODO_ADD
+내일 3시매주 목요일 회의.	TODO_ADD
+어 전기차보조금알려줘	SEARCH
+은행 비밀번호 힌트 라고 메모해	MEMO
+중고차시세위치찾아줘~	SEARCH
+형에게 전화~	CALL
+병원한테 전화 좀 해줘~	CALL
+핸드폰 전화 열어어줘	OPEN_APP
+빨래하기 목록에 넝어놔	TODO_ADD
+알람 실행시켜줘	OPEN_APP
+아들한테연결헤줘	CALL
+당근마켓좀 열어봐	OPEN_APP
+퍄일 열어 줘	OPEN_APP
+집에 사야 할 곳 메모해줘?	MEMO
+근처 약국 검색해줘	SEARCH
+페이스북 좀 열어봐	OPEN_APP
+트위치 열오줘	OPEN_APP
+장보기잊지말고챙겨줘	TODO_ADD
+스포티파이앱 열어줘	OPEN_APP
+메모 남교줘	MEMO
+쓰레기버리기 리마인더 설정해줘	TODO_ADD
+이사장님한테 전화 좀 걸어줘	CALL
+아들한테 전화바람	CALL
+목록 보여줘?	TODO_CMD
+어 전기차 보조금 찾아준래	SEARCH
+수리 기사 번호 메머 좀 해줘	MEMO
+축구경기 결과 정보 좀 더 찾아줘	SEARCH
+빨래하기 할 일 추가	TODO_ADD
+방금 말한 거 적어둬!	MEMO
+아 그 메모해둬	MEMO
+어늘 한 일 적어둬	MEMO
+번호할머니로걸어줘	CALL
+긴급 전화 걸어줘	CALL
+부돟산한테전화 걸어줘	CALL
+3시에 생일 선물 사기 알람 추가	TODO_ADD
+리마인더 빨래하기	TODO_ADD
+박과장전화걸어줘	CALL
+딸한테 전화 골어	CALL
+핸드폰으로 약국한테 전화해줘	CALL
+원장님한테 전화 좀 해줘?	CALL
+알람실행시켜줘	OPEN_APP
+빨래하기해야햐니까꼭추가해	TODO_ADD
+오늘 한 일 적오둬	MEMO
+이번주말두시에발표넣어줘	TODO_ADD
+피자집한테 콜.	CALL
+논문 얼마인지 좀찾아줘	SEARCH
+할머니에게전화해	CALL
+장 본 것메모 좀 해줘	MEMO
+원장님한테 전화해줘	CALL
+고양이 영상찾아줄래.	SEARCH
+매일 네 시 반에 약 먹기 넣어 둬	TODO_ADD
+방금먈한거적어둬	MEMO
+인스타 검색헤줘	SEARCH
+배달의밀족 앱 열어줘	OPEN_APP
+몇 개개남았는지 알려줘.	TODO_CMD
+갤러리 앱 열어줘?	OPEN_APP
+핸드폰으로 이비인후과한테전화해줘	CALL
+쿠롬열어줘	OPEN_APP
+면접준비하기추가좀해줘	TODO_ADD
+상태확인!	TODO_CMD
+어 타이모꺼줘	TODO_CMD
+구글에서 회사 근처 식당좀 찾아봐	SEARCH
+웹툰열어	OPEN_APP
+다시시작~	TODO_CMD
+전기요금내기할일츠가	TODO_ADD
+9번 항뫀 지워~	TODO_CMD
+보험갱신하기목록에넣어놔	TODO_ADD
+휴대폰에 있는 문자 연어줘~	OPEN_APP
+김대리번호적어둬	MEMO
+1번 완료 처리	TODO_CMD
+다음달3일에회의추가해줘	TODO_ADD
+젘어놔	MEMO
+다음거보여줘.	TODO_CMD
+댜 지워줘	TODO_CMD
+내배달의민족 켜줘	OPEN_APP
+1345한테 전화해줘.	CALL
+트위치실행시켜줘	OPEN_APP
+구글좀 켜줘	OPEN_APP
+강아지 사진 검색 좀 해	SEARCH
+아 그 매주 금요일 두 시 치과 예약 추가.	TODO_ADD
+맨 위로.	TODO_CMD
+짐에 사야 할 것 라고 메모해	MEMO
+생각날거적어놔	MEMO
+네이버에서 자취 요리 찾아줘~	SEARCH
+내일 아홉 시에 면접 잡아줘	TODO_ADD
+다음음	TODO_CMD
+병원예약하기리마인더설정해줘	TODO_ADD
+8번 삭제해줘	TODO_CMD
+어 몇 개 남았는지 알려줘	TODO_CMD
+매일 두 시에 면접 준비하기 넣어 둬	TODO_ADD
+장보기 해야 하니까 꼭 추가해	TODO_ADD
+패이지 넘겨	TODO_CMD
+회의아이디어메모해줘	MEMO
+완려로바꿔줘!	TODO_CMD
+핸드폰 카카오톡톡열어줘	OPEN_APP
+매모 남겨줘	MEMO
+당근마켓 열어	OPEN_APP
+관리사무소한테 연결해줘	CALL
+로또 번호 점 찾아봐	SEARCH
+누나한테 급하게 전화해줘	CALL
+아 그 위로 올려줘	TODO_CMD
+민수로연결해줘~	CALL
+형한테 급하게 절화해줘	CALL
+아이 숙제 적어 놔	MEMO
+맬처음으로	TODO_CMD
+갤러리 앰 열어줘	OPEN_APP
+129로 전화해줘	CALL
+최실장한테전화한통해줘	CALL
+타이머 꺼줘.	TODO_CMD
+아내한테 전화해줘	CALL
+보험 갱신하기 등록해줘.	TODO_ADD
+톻화 연결해줘	CALL
+쿠팡에서 헝삼 가격 검색해줘	SEARCH
+맨 처음으로?	TODO_CMD
+토스좀열어봐	OPEN_APP
+어 네이버에서 자취 요리 좀 찾아봐	SEARCH
+오늘 본 영화 메모해줘?	MEMO
+내 트위치 켜줘	OPEN_APP
+6번완료 리	TODO_CMD
+다음애서 달러 환율 검색해줘.	SEARCH
+남은은거 뭐야	TODO_CMD
+3시에 상담 잡아줘	TODO_ADD
+2번 완료처리	TODO_CMD
+메모좀 해줘	MEMO
+관리사무소한테전화한통해줘	CALL
+파일 띄워줘	OPEN_APP
+카톡 띄워줘?	OPEN_APP
+시계 좀 켜줘	OPEN_APP
+할아버지한테금하게전화해줘	CALL
+적어줘!	MEMO
+속속보뉴스어떻게하는지찾아봐	SEARCH
+크롬 좀 켜줘	OPEN_APP
+매모해 놔	MEMO
+속보뉴스알려줘	SEARCH
+메모 내일 회의는 세 시	MEMO
+생일 선물 후보 메모 좀해줘	MEMO
+매주 화요일 아침 여덟 시 교육 추가	TODO_ADD
+약석 장소 메모해줘	MEMO
+수리 기사 번호라거 메모해	MEMO
+구글에서 달러 환율 검섹해줘	SEARCH
+면접 준비하기 목록에 넝어놔	TODO_ADD
+스포티파이 열어줘	OPEN_APP
+줌 좀열오봐!	OPEN_APP
+4번 샄제해줘	TODO_CMD
+그항목완료로!	TODO_CMD
+지금바로이비인후과한테전화해	CALL
+근처동탄맛집찾아줘	SEARCH
+핸드폰일정열어줘	OPEN_APP
+배달의민족켜줘	OPEN_APP
+비트코인시세알료줘	SEARCH
+지연한테 전화해 줘	CALL
+민수한테전화좀해줘	CALL
+로 번호 찾아줄래	SEARCH
+쓰레 버리기 추가 좀 해줘	TODO_ADD
+메모해둬!	MEMO
+누나애게 전화	CALL
+났어	TODO_CMD
+장인어른에게전화해	CALL
+이전 패이지	TODO_CMD
+이전 페이지!	TODO_CMD
+지도실행시켜줘	OPEN_APP
+차 세차하기 해야 되니까 챙겨줘	TODO_ADD
+휴대폰에 있는 페이스북열어줘	OPEN_APP
+수리 기사 번번호 적어둬	MEMO
+김 데리 번호 적어둬!	MEMO
+내카카오맵켜줘	OPEN_APP
+이비인후과에게 전화해	CALL
+인터냇에서 고양이 영상검색	SEARCH
+9벌 지워줘	TODO_CMD
+상태 확확인	TODO_CMD
+소방서한테 전화 좀	CALL
+이번 주말 10시 30분 미팅 일정 추가.	TODO_ADD
+축구 경기 결과 검샠 좀 해줘	SEARCH
+동탄 맛집 정보 좀더 찾아줘~	SEARCH
+김치찌개 레시피 검색 좀 해줘	SEARCH
+쿠팡에서 근처 약국 찾아줘	SEARCH
+금요일 아침 여덟 시 친구 만나기 일정 추가	TODO_ADD
+약국한테연굘해줘	CALL
+전기기요금 내기 추가 좀 해줘	TODO_ADD
+핸드펀 배민 열어줘	OPEN_APP
+오늘한일적어둬.	MEMO
+어 이모로 전화해줘	CALL
+서울난씨정보좀더찾아줘	SEARCH
+준허한테 전화 걸어	CALL
+서연한테전화바람	CALL
+록 비워줘	TODO_CMD
+인터넷에서서홍삼가격검색	SEARCH
+핸드폰으로 부동산한테 전화해줘	CALL
+차세차하기해야되니까챙겨줘	TODO_ADD
+자취요리 알려줘	SEARCH
+긴급전화걸어줘!	CALL
+장 본 것라고 매모해	MEMO
+다음에서기차표검색해줘	SEARCH
+어 제일 위로 올려줘	TODO_CMD
+베달의민족실행시켜줘	OPEN_APP
+메모 집에 사야 할 곳	MEMO
+이사장님에게전화	CALL
+색해줘	SEARCH
+면접 준비하기 등록해~	TODO_ADD
+유튜브에서 영어 단어 검해줘	SEARCH
+유튜브브에서 부산 날씨 좀 찾아봐	SEARCH
+리마인더첳소하기	TODO_ADD
+아 그 몇개남앗는지알려줘	TODO_CMD
+다음달3일3시점검있다고등록해줘	TODO_ADD
+방금 한 말 매모해줘	MEMO
+음 남은 개수 알려줘	TODO_CMD
+음 오늘할일뭐있어	TODO_CMD
+은행 업무 보기 해야 되니까 챙겨줘	TODO_ADD
+내 인스타 켜줘	OPEN_APP
+그 목 완료로	TODO_CMD
+베달의민족 앱 열어줘	OPEN_APP
+설거지하기추가해줘	TODO_ADD
+누나한태 콜해줘	CALL
+소방서 전화 걸어줘	CALL
+비트코인 시세 위치 찾아줘	SEARCH
+아이 키 크는 법 찾아줄래	SEARCH
+전기차보조금정보좀더찾아줘	SEARCH
+휴대폰에있는캘릴더열어줘	OPEN_APP
+저기 댜음페이지로	TODO_CMD
+요즘 서울 날씨 뉴스 찾아줘	SEARCH
+번호 삼촌로 걸어줘	CALL
+이번 주말 세 시 교육 있다고 등록해줘	TODO_ADD
+지금바로 할아버지한테 전화해	CALL
+방금말한 거 적어	MEMO
+매일 두 시에 전기요금 내기 넣어 둬	TODO_ADD
+목록비워줘!	TODO_CMD
+맨처음로!	TODO_CMD
+유튜브열어줘	OPEN_APP
+왈료로 바꿔줘	TODO_CMD
+납은 거 뭐야	TODO_CMD
+관리사무소한테 급하게 전화해줘	CALL
+핼드폰 티맵 열어줘	OPEN_APP
+태 확인.	TODO_CMD
+알람 띄워줘	OPEN_APP
+최실장한테전화걸어줘.	CALL
+계산기 좀 켜줘	OPEN_APP
+12월 5일 여섯 시 회의 일정 추가	TODO_ADD
+매일 3시에 전기요금 내기 넣어둬	TODO_ADD
+장 본 것 라고메모해	MEMO
+항겅권검색해줘	SEARCH
+회의 아이디어 메모 좀해줘	MEMO
+구글띄워줘.	OPEN_APP
+음 집에 사야 할 것 메모 좀 해줘	MEMO
+약속 장소 적어 놔	MEMO
+최실장한테 전화 좀	CALL
+원장님애게전화좀.	CALL
+수진한테 전화 한 통 해줘	CALL
+캘린더 열어	OPEN_APP
+저기 페이지 넘겨	TODO_CMD
+이번 주먈에 미팅 추가해줘	TODO_ADD
+김선생한테 전화해줘	CALL
+민수한테존화한통해줘	CALL
+피자집에게전화	CALL
+아들한테콜	CALL
+카센터 전화 걸어줘	CALL
+갤러리실행시켜줘	OPEN_APP
+유튜브에서 중고차 시세 찾아줘!	SEARCH
+배민 좀 쿄줘	OPEN_APP
+로또번호 검색해줘	SEARCH
+기차표 찾아줘	SEARCH
+내 당근마켓 켜줘	OPEN_APP
+근처논문 찾아줘	SEARCH
+오는한일적어둬	MEMO
+장보기 추가 좀 해줘.	TODO_ADD
+어 경찰서로전화	CALL
+타이머정지!	TODO_CMD
+장본것메머해줘	MEMO
+내유튜브켜줘	OPEN_APP
+러또번호찾아줄래	SEARCH
+내일 저녁 일곱 시에 치과 예약잡아줘	TODO_ADD
+회의아이디어적어놔	MEMO
+내일 네 시 반 치과 예약 일정 추가	TODO_ADD
+내일 아침 여덟 시에 병원진료 잡아줘	TODO_ADD
+구글 열어줘	OPEN_APP
+어 메모 집에 사야 할 것.	MEMO
+네이버지도켜줘	OPEN_APP
+다음 거보여줘.	TODO_CMD
+매주 목요일 3시 미팅 추가	TODO_ADD
+오늘 저녁 아홉 시 병원 진료 있다고 등록해줘	TODO_ADD
+스코드 켜	OPEN_APP
+이전페이지.	TODO_CMD
+파일 켜줘	OPEN_APP
+길급전화걸어줘	CALL
+유튜부뮤직열어줘	OPEN_APP
+삼촌한테 급하게 전화해줘	CALL
+홍삼가격 어떻게 하는지 찾아봐	SEARCH
+음 남은거뭐야	TODO_CMD
+요즘 자취 요리 뉴스 찾아줘	SEARCH
+이모한테 전화화 좀 걸어줘	CALL
+갤러리 좀 열어봐	OPEN_APP
+내일 10시 30분에 교육 넣어줘	TODO_ADD
+전화 앱열어줘	OPEN_APP
+6번샄제해줘	TODO_CMD
+핸드폰 일정 열오줘	OPEN_APP
+치과한테 전화 걸어	CALL
+달러 환율 검색해줘	SEARCH
+김선생한테 급하게 전화해줘	CALL
+와이푸 전화 걸어줘	CALL
+메모차랑점검일	MEMO
+저녁 일곱시에 미팅 잡아줘	TODO_ADD
+일정 켜줘	OPEN_APP
+12월 5일 치과 예약 등록	TODO_ADD
+내이버에서기차표찾아줘	SEARCH
+이건 메머야	MEMO
+2번 지워줘?	TODO_CMD
+이사장님한테 전화 걸어	CALL
+소방서로 전화해줘	CALL
+어 서울날씨위치찾아줘	SEARCH
+유튜브 실행해줘	OPEN_APP
+차량 점검일 메모 좀해줘	MEMO
+할아버지한테 급하게 전화해줘	CALL
+목목록 비워줘	TODO_CMD
+오늘 한 일일적어둬	MEMO
+핸두폰 인스타 열어줘	OPEN_APP
+택배 받기 챙기기기 추가	TODO_ADD
+엄마한테전화걸어줘	CALL
+타이머 몸춰줘	TODO_CMD
+피자집한테 전화해 줘	CALL
+방금 한 말 메모줘	MEMO
+구글에축구경기결과쳐줘	SEARCH
+웹툰 띄워	OPEN_APP
+두 시에 치과 예약 잡아줘~	TODO_ADD
+아이숙제 메모 좀 해줘.	MEMO
+계산기 켜줘	OPEN_APP
+체크헤줘	TODO_CMD
+챠량점검일메모해줘	MEMO
+매일 점심 열두 시에 병원 예약하기 넣어 둬	TODO_ADD
+오늘 본 영화 매모해줘	MEMO
+음 3번 지워줘	TODO_CMD
+남은 개수 알줘.	TODO_CMD
+장인어른한테 전화 좀 걸어줘~	CALL
+아 그 딸한테전화한통해줘	CALL
+설정 열오줘~	OPEN_APP
+비트코인 시세 알려줘	SEARCH
+뫀록보여줘	TODO_CMD
+수리기사번호적어둬	MEMO
+이번주금요일세시친구만나기있다고등록해줘	TODO_ADD
+전기차 보조금 찾아줄래	SEARCH
+6번 삭제헤줘	TODO_CMD
+번호딸로 걸어줘!	CALL
+미영한테 전화바람	CALL
+기록헤줘?	MEMO
+페이스북실행해줘!	OPEN_APP
+당근마켓 실행해줘	OPEN_APP
+문자실행해줘?	OPEN_APP
+달러 환율 정보 좀 더 찾아줘	SEARCH
+병원 예약하기 잊지 않게 추가해줘	TODO_ADD
+영어 단어 찾아줘	SEARCH
+7번 항목 지워~	TODO_CMD
+약국들르기해야되니까챙겨줘	TODO_ADD
+방금 말한고 적어둬	MEMO
+서울날씨 검색	SEARCH
+미영테 전화 한 통 해줘	CALL
+댜음에서 축구 경기 결과 찾아줘	SEARCH
+9번지워줘.	TODO_CMD
+페이스북 열	OPEN_APP
+핸폰으로 약국한테 전화해줘	CALL
+면접준비하기 등록해줘	TODO_ADD
+서울 날씨 찾아줄래	SEARCH
+장인어른한테전화해줘	CALL
+축구 경기 결과 좁 찾아봐	SEARCH
+메모 약속장소.	MEMO
+내일 아홉 시에 치과 예약 잡아줘!	TODO_ADD
+인스타에서항공권찾아줘	SEARCH
+저기 아이 숙제 라고 메모해	MEMO
+머니한테 전화 좀!	CALL
+청소하기등록해줘	TODO_ADD
+8번 지워줘	TODO_CMD
+어 그거 지워	TODO_CMD
+중요한전화번호 라고 메모해	MEMO
+매주 일요일 3시 교육추가	TODO_ADD
+어 완료	TODO_CMD
+5번삭제해줘.	TODO_CMD
+소방서한테 전화 한 통 해줘	CALL
+페이지넘겨?	TODO_CMD
+금요일에교육추가해줘	TODO_ADD
+저녁일곱시에우산챙기기알람추가?	TODO_ADD
+타이머정정지	TODO_CMD
+인토넷에서 아이 키 크는 법 검색	SEARCH
+지도 켜줘	OPEN_APP
+오늘 본 영화화 적어 놔	MEMO
+네이버지도 좀켜줘	OPEN_APP
+박과장한테 전화 한 통 해줘	CALL
+검색해줘.	SEARCH
+부동산한테콜	CALL
+멘위로!	TODO_CMD
+금요일 네 시 반 점검 있다고 등록해줘	TODO_ADD
+약국한테 연결해줘	CALL
+5번 제해줘	TODO_CMD
+7번 지워줘~	TODO_CMD
+멘 아래로	TODO_CMD
+은행 업무 보기 넣어줘	TODO_ADD
+야이키크는법찾아줘	SEARCH
+남은 개수알려줘!	TODO_CMD
+탸이머 꺼줘	TODO_CMD
+속보 뉴스 검샠 좀 해줘	SEARCH
+여섯 시에 생일 선물 사기 알람 추가	TODO_ADD
+김선생에개전화	CALL
+두시에면접잡아줘	TODO_ADD
+학원데리러가기목록에넣어놔	TODO_ADD
+다음 주 월요일 10시 30분 미팅 있다고 등록해줘	TODO_ADD
+상테확인	TODO_CMD
+고양이 영상 얼마인지 좀 찾아줘	SEARCH
+생각날 거 적어놔	MEMO
+팀장님에게전화	CALL
+몇 개 남았는지 알려	TODO_CMD
+오늘 한일 적어	MEMO
+비줘	TODO_CMD
+이번 주말 아홉 시에 면접 넣어줘	TODO_ADD
+메모해줘	MEMO
+6번삭제해줘	TODO_CMD
+네이버에서 항공권 색해줘	SEARCH
+유튜브뮤직 열어줘!	OPEN_APP
+인터넷에서홍삼가격검색~	SEARCH
+저기 끝냤어	TODO_CMD
+메모해둬.	MEMO
+문자 켜줘	OPEN_APP
+다음켜줘~	OPEN_APP
+내 쿠팡 켜줘	OPEN_APP
+젘어놔~	MEMO
+홍삼가격어떻개하는지찾아봐~	SEARCH
+유튜브에서옇어 단어 검색해줘	SEARCH
+음 인스타그램 열어 줘	OPEN_APP
+장보기 넣어줘!	TODO_ADD
+세탁소한테전화한통해줘	CALL
+티맵열어	OPEN_APP
+디스코드열오줘	OPEN_APP
+아빠에게 전화	CALL
+인수타켜줘	OPEN_APP
+저기 현우로 전화해줘	CALL
+점심 열두 시에 숙제 검사하기 알람 추가	TODO_ADD
+삼촌에게 전화	CALL
+준호로 전화해줘?	CALL
+남은거 안려줘~	TODO_CMD
+매일아침여덟시에차세차하기넣오둬	TODO_ADD
+로또 번호 정보 좀더 찾아줘	SEARCH
+내일회의는세시적오놔	MEMO
+김 대리 번호적어둬	MEMO
+박과장로 전화해줘	CALL
+적어놔!	MEMO
+매일세시에자동차검사받기넣어둬	TODO_ADD
+병원한테 연결해줘	CALL
+아 그 장본 것 적어둬	MEMO
+디스코드 열어줘	OPEN_APP
+은행비밀번호힌트적어놔!	MEMO
+다음에서 전기차 보조금 좀 찾아봐	SEARCH
+쿠팡에서 논문 찾아줘	SEARCH
+두 시에 학원 데리러 갸기 알람 추가~	TODO_ADD
+박과로연결해줘?	CALL
+저기 민수한테전화 한 통 해줘	CALL
+아빠한테 전화 걸어	CALL
+메모좀해해줘	MEMO
+디스코드 실행해줘?	OPEN_APP
+다음거 버여줘	TODO_CMD
+아이 키 크는 법 어떻게 하는지 찾아봐	SEARCH
+다 지워줘?	TODO_CMD
+오늘 저녁 아침 여덟 시에 병원 진료 넣어줘	TODO_ADD
+메메모 좀 해줘	MEMO
+음 다 지워줘	TODO_CMD
+아빠 전화 걸오?	CALL
+어 밯금 말한거 적어둬	MEMO
+아 그 중국집한테 전화 한 통 해줘	CALL
+집에사야할것적어둬	MEMO
+김부장한테콜해줘	CALL
+핸드폰으로누나한테 전화해줘	CALL
+김치찌개레시피검색해줘	SEARCH
+맨음으로	TODO_CMD
+사장님한태콜	CALL
+저기 그줄 삭제해줘	TODO_CMD
+방금한 말 메모해줘	MEMO
+배달의민족열어 줘	OPEN_APP
+약먹기넣어어줘	TODO_ADD
+금요일 3시 미팅 일정 추가	TODO_ADD
+꿑?	TODO_CMD
+다음음?	TODO_CMD
+생일선물 후보 젘어둬	MEMO
+초기	TODO_CMD
+택배 받기 잊지 말고 챙교줘	TODO_ADD
+내 카메라 켜줘~	OPEN_APP
+1345한테 전화 걸어줘	CALL
+리마인더 약 먹기~	TODO_ADD
+인터넷에서근처약국검색	SEARCH
+설정 켜	OPEN_APP
+아 그 이건메모야	MEMO
+리마인더 핰원 데리러 가기	TODO_ADD
+맨아아래로	TODO_CMD
+내다음쿄줘	OPEN_APP
+맨처움으로	TODO_CMD
+장모님님로 전화해줘	CALL
+일시정지~	TODO_CMD
+줌 띄워줘	OPEN_APP
+내 인스타그램램 켜줘	OPEN_APP
+은행비밀번호힌트적어둬	MEMO
+남은 항항목 알려줘	TODO_CMD
+4번완료처리	TODO_CMD
+음 1번지워줘	TODO_CMD
+트위치 열어	OPEN_APP
+몇 개 남앗는지알려줘	TODO_CMD
+번호 사장님로로 걸어줘	CALL
+완료로 바꿔줘?	TODO_CMD
+댜음거보여줘.	TODO_CMD
+타이이머시작?	TODO_CMD
+전기차 보조급 검색 좀 해줘	SEARCH
+내크롬 켜줘.	OPEN_APP
+세탁소한테 콜해줘	CALL
+메모 집에사야 햘 것	MEMO
+메모중요한 절화번호	MEMO
+구글에서 항공 찾아줘	SEARCH
+저기 다시 시작?	TODO_CMD
+김 대리 번호 메모해	MEMO
+3시에 병원 예약하기 알람 츠가	TODO_ADD
+약속장소라고메모해	MEMO
+구글에 근처 약국 쳐줘	SEARCH
+타이머종지~	TODO_CMD
+미영에게절화좀	CALL
+지연전화걸어	CALL
+아이 키 크는 법 검색해줘.	SEARCH
+메모 수리 기사 번호?	MEMO
+어 방방금 한 말 메모해줘	MEMO
+속보 뉴스 검색해줘	SEARCH
+1번완료처리	TODO_CMD
+3시에치과예약잡아줘	TODO_ADD
+페이스북좀켜줘	OPEN_APP
+내유튜브뮤직 켜줘!	OPEN_APP
+리마인더 숙제 검사하기	TODO_ADD
+장모님한테 전화해줄래	CALL
+몇 개 남았눈지 알려줘	TODO_CMD
+쿠팡에서 전기차 보조금 좀 찾아봐	SEARCH
+김치찌게 레시피 좀 찾아봐	SEARCH
+12월5일에발표추가해줘?	TODO_ADD
+유튜브실행해줘	OPEN_APP
+2번항목지워	TODO_CMD
+배민실행시켜켜줘	OPEN_APP
+배민 열어 줘	OPEN_APP
+다움 거 보여줘	TODO_CMD
+멜론 실행헤줘!	OPEN_APP
+형한테 전화해줘	CALL
+맨 음으로	TODO_CMD
+어 페이지넘	TODO_CMD
+카카오맵열어	OPEN_APP
+우산 챙기기 해야 되니까 챙겨줘	TODO_ADD
+디스코드 열어	OPEN_APP
+밯금 한 말 메모해줘	MEMO
+6번 완려처리	TODO_CMD
+인시정지	TODO_CMD
+배민 좀 켜줘	OPEN_APP
+구글띄워줘	OPEN_APP
+남은거뭐야.	TODO_CMD
+다음패이지로	TODO_CMD
+지금바로삼촌한테전화해	CALL
+학원 데리러 가기 등록해줘	TODO_ADD
+119전화 걸어줘	CALL
+김선생한테전화한통해줘	CALL
+드드라이브실행시켜줘	OPEN_APP
+수리 기사 번호 적어 놔.	MEMO
+메모수리기사번호	MEMO
+메모해 놔~	MEMO
+긴급 전화화걸어줘	CALL
+피자집한테 전화 좀해줘	CALL
+학원 데리러 가기 추가 좀 해줘	TODO_ADD
+은행비밀번호힌트메모해줘	MEMO
+빨래하기 추가해줘	TODO_ADD
+네일 3시 매주 목요일 회의	TODO_ADD
+차량 점검일 적어 놔	MEMO
+핸드펀으로 병원한테 전화해줘	CALL
+다음에서자취요리찾아줘	SEARCH
+내일 회의는 세 시 적어둬	MEMO
+페이지 넘겨?	TODO_CMD
+회사 근처 식당 찾아줄래	SEARCH
+메모차키위치	MEMO
+제일 위로 올려줘	TODO_CMD
+기차표정보좀더찾아줘	SEARCH
+팀장님 전 걸어줘	CALL
+쿠팡검색해줘	SEARCH
+휴대폰에 있는 네이버지도 열어줘	OPEN_APP
+지금 몇개야?	TODO_CMD
+받야 적어줘!	MEMO
+남은수알려줘	TODO_CMD
+제일 위로올려줘	TODO_CMD
+그줄샄제해줘	TODO_CMD
+10시 30분에 차량 점검 잡아줘	TODO_ADD
+체크해줘	TODO_CMD
+저녁 일곱 시에 청소하기기 알람 추가	TODO_ADD
+내 페이스북 켜줘	OPEN_APP
+집에 사야 할 것 메모해줘.	MEMO
+줄삭제해줘	TODO_CMD
+메모해둬~	MEMO
+다음~	TODO_CMD
+형한테 전화 좀 해줘	CALL
+지도좀켜줘	OPEN_APP
+회의 아이디어 라고 메모해	MEMO
+아 그 줌 열어	OPEN_APP
+우산챙기기넣오줘~	TODO_ADD
+동탄 맛집위치 찾아줘	SEARCH
+구글에서 근처 약국 찾아줘	SEARCH
+쿠팡 켜	OPEN_APP
+근처 전기차보조금 찾아줘	SEARCH
+주차장찾아줘	SEARCH
+은행한테전화바람	CALL
+수진한테연결해줘	CALL
+유튜브뮤직좀열어봐	OPEN_APP
+모 차량 점검일!	MEMO
+약국들르기할일추가	TODO_ADD
+휴대폰에 있는 번역기 열어줘	OPEN_APP
+매일10시30분에청소하기넣어둬	TODO_ADD
+치과한태 콜해줘	CALL
+핸드폰설정열어줘	OPEN_APP
+청소하기 해야 하니까 꼭 츠가해	TODO_ADD
+저녁 일곱 시에 생일 선물 사기 알람 추가	TODO_ADD
+목록비워줘~	TODO_CMD
+메모중요한절화번호	MEMO
+아내한테 전화 좀	CALL
+여섯 시에 미팅 잡아줘	TODO_ADD
+쓰레기 버리 넣어줘	TODO_ADD
+관리사무소한테 전화 걸어줘	CALL
+오늘 본 영화 적어 놔	MEMO
+타이머꺼줘!	TODO_CMD
+생일선물사기잊지말고챙겨줘	TODO_ADD
+아 그 쓰레기 버리기 잊지 않게 추가해줘	TODO_ADD
+핸드폰 당근마켓 열열어줘	OPEN_APP
+저기 수리 기사 번호 메 좀 해줘	MEMO
+아 그 카카오맵띄워줘	OPEN_APP
+생일선물사기등록해줘	TODO_ADD
+지도 열어	OPEN_APP
+지도 열어!	OPEN_APP
+리마인더 학원데리리러 가기	TODO_ADD
+음 이비인후과 전화 걸어	CALL
+형로 전화해줘	CALL
+딸한테테전화 좀 해줘	CALL
+카메라 열어 줘	OPEN_APP
+디스코드켜	OPEN_APP
+저기 전전화 켜줘	OPEN_APP
+매일 네 시반에 학원 데리러 가기 넣어 둬	TODO_ADD
+매주 수요일 점심 열두시 점검 추가	TODO_ADD
+민수에게전화좀	CALL
+9번 항목 지워~	TODO_CMD
+리마인더설거지하기	TODO_ADD
+넷플릭스 실행시켜줘!	OPEN_APP
+남은 항목 알려줘!	TODO_CMD
+치과한테전화바람!	CALL
+어 매주 목요일 저녁 일곱 시 볗원 진료 추가	TODO_ADD
+차키 위위치 메모 좀 해줘	MEMO
+번역기 좀 켜줘	OPEN_APP
+누나한테전화좀걸어줘	CALL
+아이키크는법검색해줘	SEARCH
+매일 세 시에 약국 들르기 넣어 둬	TODO_ADD
+구글에전기차 보조금 줘	SEARCH
+아이 키 크는 법 알려줘	SEARCH
+방금말한 거 적어둬?	MEMO
+로또 번호 얼마인지 좀 찾아줘!	SEARCH
+어 차세차하기목록에넣어놔	TODO_ADD
+저기 지금 몇 개야	TODO_CMD
+카카오맵 실행해줘	OPEN_APP
+핸드폰으로 누나한테 전화해줘	CALL
+몇 개 남았는지 안려줘	TODO_CMD
+12원 5일 세 시 발표일정 추가	TODO_ADD
+아 그 리마인더 장보기	TODO_ADD
+스포티파이켜줘	OPEN_APP
+핸드폰 드라이브 열어줘	OPEN_APP
+구글 검색해줘	SEARCH
+속보 뉴스 좀 찾아봐	SEARCH
+티맴 좀열어봐?	OPEN_APP
+7번샄제해줘	TODO_CMD
+다음 주 월요일 10시 30분 친구 만나기 일정 추가	TODO_ADD
+구글에 쟈취 요리 쳐줘	SEARCH
+약속장소메모좀해줘	MEMO
+긴급 전화 걸어줘.	CALL
+그줄 삭제해줘?	TODO_CMD
+약국 들르기 추가해줘	TODO_ADD
+자취 요리 좀찾아봐?	SEARCH
+우산 챙기기넣어줘	TODO_ADD
+맨맨 처음으로	TODO_CMD
+다음 페지로	TODO_CMD
+차 키위치 적어둬	MEMO
+3번 삭제해줘	TODO_CMD
+오늘본영화적어놔	MEMO
+즘실행시켜줘	OPEN_APP
+매주 토요일 저녁일곱 시 미팅 추가	TODO_ADD
+이모한테전화해줄래	CALL
+오늘본영화라고메모해~	MEMO
+자취요리겁색좀해줘	SEARCH
+다음 주 월요일 네 시 반에 멸접 넣어줘	TODO_ADD
+구글에 부산 날씨 쳐줘!	SEARCH
+형 전화 걸어줘	CALL
+7번항목지워	TODO_CMD
+네일회의는 세 시 메모 좀 해줘	MEMO
+페이지넘겨	TODO_CMD
+음 축구 경기 결과 검색해줘~	SEARCH
+번호 아빠로 걸어줘	CALL
+목록 비워워줘	TODO_CMD
+지금 몇 개야~	TODO_CMD
+페이지지넘겨	TODO_CMD
+아이 키 크는 법 검샠해줘	SEARCH
+목록 비워줘~	TODO_CMD
+아침 여덟 시에 운동하기 알람 추가	TODO_ADD
+중요한전화번호메모해줘	MEMO
+카메메라 실행해줘	OPEN_APP
+사장님 전화 걸오	CALL
+영어 단어 정보 좀 더 찾아줘	SEARCH
+129한테전화해줘	CALL
+네이버에서전기차보조금검색해줘	SEARCH
+튜브에서 축구 경기 결과 좀 찾아봐?	SEARCH
+방금 한 말 매모해줘!	MEMO
+약국들르기잊지않게추가해줘	TODO_ADD
+김부장러 전화	CALL
+줍 열어줘	OPEN_APP
+중요한전화번호적어놔!	MEMO
+이번 주말 네 시 반에 친구 만나기 넣어줘	TODO_ADD
+매주목요일두시발표추가	TODO_ADD
+카캬오맵 좀 열어봐	OPEN_APP
+건 메모야	MEMO
+메모생선물후보	MEMO
+얔국에게 전화해!	CALL
+완료로 바바꿔줘	TODO_CMD
+매일 네 시 반에 쓰레기 버리기 넣어 둬	TODO_ADD
+치과 전화 걸어줘	CALL
+할아버지 전화 걸어	CALL
+어 다음 페이지러	TODO_CMD
+저기 적어놔	MEMO
+인스타그램띄워줘	OPEN_APP
+어 받아적어줘~	MEMO
+번호 소방서로 걸어줘	CALL
+받아 적어줘?	MEMO
+다음에서 홍삼 가격 좀 찾아봐	SEARCH
+탸이머꺼줘	TODO_CMD
+배달의민족 켜줘~	OPEN_APP
+설정열어줘	OPEN_APP
+모레 저녁 일곱 시 병 진료 있다고 등록해줘	TODO_ADD
+다음에서 기차표 찾아줘	SEARCH
+크롬 열어	OPEN_APP
+다음 열어	OPEN_APP
+유튜브에서 홍삼 가격 좀 찾아봐	SEARCH
+방금 한 말메모해줘	MEMO
+근처 김치찌개 레시피찾아줘	SEARCH
+7번 삭제해줘?	TODO_CMD
+중요한 전화번호 메모 좀해줘	MEMO
+장모님 전화 걸어줘	CALL
+자취 요리 위치 찾아	SEARCH
+메모장 열어	OPEN_APP
+병원 예약하기 추가 좀 해줘	TODO_ADD
+멘 처음으로	TODO_CMD
+9번 완료 처리	TODO_CMD
+메모생일선물후보!	MEMO
+받아 족어줘!	MEMO
+119한테 전화 걸어	CALL
+끝났	TODO_CMD
+내 갤러리 켜줘	OPEN_APP
+저기 청소하기챙기기 추가	TODO_ADD
+냠은개수알려줘	TODO_CMD
+카카오맵 신행해줘	OPEN_APP
+내일 3시 매주 목요인 회의	TODO_ADD
+다음거여줘	TODO_CMD
+번호 박과장로 걸어줘	CALL
+약 먹기 추가해줘!	TODO_ADD
+근처 약국 위치 찾아줘	SEARCH
+오늘 본 영화 적어어둬	MEMO
+인스타에서로또번호검색해줘	SEARCH
+속보 뉴스 점찾아봐	SEARCH
+남남은거뭐야	TODO_CMD
+매모해 둬	MEMO
+자취 요리 얼마인지 좀 찾아줘	SEARCH
+번역기열어 줘	OPEN_APP
+차 키 위치 족어 놔	MEMO
+음 그 항목 완료로	TODO_CMD
+멜론켜줘	OPEN_APP
+다음달3일상담등록	TODO_ADD
+홍삼가격좀찾아봐	SEARCH
+지더켜줘	OPEN_APP
+자취 요리 어떻게 하는지 찾아봐	SEARCH
+논문검샠	SEARCH
+전기요금 내기잊지 말고 챙겨줘	TODO_ADD
+내일 아침 여덟 시에 친구 만나기 잡아줘	TODO_ADD
+파일 앱 열어줘~	OPEN_APP
+자취 요리 검색?	SEARCH
+늘 할 일 뭐 있어~	TODO_CMD
+아 숙제 적어놔	MEMO
+야내한테전화해주세요	CALL
+보험 갱신하기추가 좀 해줘	TODO_ADD
+아침 여덟 시에 차량 점검 잡아줘	TODO_ADD
+페이지 넘겨~	TODO_CMD
+통화 열결해줘?	CALL
+샇태 확인	TODO_CMD
+관리사무소한테 전화 좀 해줘	CALL
+인스타에서 서울 날씨 검색해줘	SEARCH
+페이스북 실행시켜줘~	OPEN_APP
+저기 적어줘	MEMO
+자동차 검사 받기 추가 좀 해해줘	TODO_ADD
+타타이머 시작~	TODO_CMD
+오늘 본영화 메모해줘	MEMO
+미영한테전화해줘	CALL
+메모 은행 비밀번호 힌트.	MEMO
+장인어른 전화 걸어줘	CALL
+강아지사진좀찾아봐	SEARCH
+메모 차량 점곰일	MEMO
+내일 3시시 매주 목요일 회의	TODO_ADD
+저기 카톸 실행해줘	OPEN_APP
+형 전화 걸어.	CALL
+김치찌개 레시피찾야줘	SEARCH
+매주 수요일 점심 열두 시 친구 만나기 추가?	TODO_ADD
+미영 전화 걸어.	CALL
+박과장한테 전화 좀 해줘	CALL
+일시정지지!	TODO_CMD
+아 그 그 줄 샄제해줘	TODO_CMD
+넷픈릭스열어줘	OPEN_APP
+줗고차 시세 검색	SEARCH
+메모 집에 사야 할 것	MEMO
+베민 켜	OPEN_APP
+타이머꺼	TODO_CMD
+회의아이디어 라고 메모해	MEMO
+핳공권 알려줘	SEARCH
+어 받아 적어줘	MEMO
+지금 몇 개야.	TODO_CMD
+네이버 좀 켜켜줘	OPEN_APP
+5벌 항목 지워	TODO_CMD
+자동차 검사 받기 잊지 말고 챙겨줘	TODO_ADD
+리마인더은행 업무 보기~	TODO_ADD
+치과에게전화	CALL
+근처 약국 어떻개 하는지 찾아봐~	SEARCH
+여섯 시에 약속 잡아줘	TODO_ADD
+청소하기 챙기기 추가	TODO_ADD
+아 그 카카오맵앱열오줘	OPEN_APP
+누나한테전화한통해줘	CALL
+생일 선물 후보 적어 놔	MEMO
+드라이브 열어줘	OPEN_APP
+메모 은행비밀번호 힌트	MEMO
+뱡금 한말 메모해줘	MEMO
+3시에 치과 예약 잡아줘	TODO_ADD
+카톡좀켜줘?	OPEN_APP
+비트코인시세 검색	SEARCH
+네이버에서 강아지 사진 찾아줘	SEARCH
+다음에서 달러 환율 좀 찾야봐	SEARCH
+전기차보조금알려줘	SEARCH
+부산 날씨 검색해줘	SEARCH
+로또 번호 위치 찾아줘	SEARCH
+동탄 맛집 어떻게 하는지 찾아봐	SEARCH
+동탄 맛 검색	SEARCH
+저기 핸드폰 인스타그램 열어줘?	OPEN_APP
+위로 올려줘!	TODO_CMD
+카메라앱열어줘	OPEN_APP
+9번 왈료 처리	TODO_CMD
+선거지하기 잊지 않게 추가해줘	TODO_ADD
+내 네이버 켜줘	OPEN_APP
+치과한테 연결해줘	CALL
+팀장님 전화 걸어	CALL
+김선생한테전화해주세요?	CALL
+5번 완료 처리리	TODO_CMD
+어 현우한테전화바람	CALL
+쓰레기 버리기 해야 되니까 챙겨줘	TODO_ADD
+운동하기 추가 좀좀 해줘	TODO_ADD
+방금한 말 메모해줘줘	MEMO
+김선생한테전화 좀 해줘	CALL
+파일켜	OPEN_APP
+어 구글에 강아지 사진 쳐줘	SEARCH
+홍삼 가격 찾아줄래	SEARCH
+그거거지워	TODO_CMD
+근처아아이키크는법찾아줘	SEARCH
+차량 점점검일 적어둬	MEMO
+아이 숙제 라고메모해	MEMO
+음 다음거 보여줘	TODO_CMD
+배민좀 열어봐~	OPEN_APP
+내일 회의는 세 시 메모해줘	MEMO
+4벌 완료 처리	TODO_CMD
+아 그 토스 켜	OPEN_APP
+네시반에설거지하기알람추가	TODO_ADD
+닿근마켓 열어	OPEN_APP
+약국한테 급하게 전화해줘	CALL
+인터넷에서 부산 날씨 검색	SEARCH
+영어 단어 검색해줘	SEARCH
+네이버지도띄워줘	OPEN_APP
+인스타그램 열어 줘	OPEN_APP
+카카어톡 실행시켜줘	OPEN_APP
+논문 얼마인지 좀 찾아줘	SEARCH
+인터넷에서 기차표 검색	SEARCH
+인스타에서달러환율좀찾아봐	SEARCH
+이프한테 연결해줘	CALL
+페이지넘겨!	TODO_CMD
+지금 몇 개야	TODO_CMD
+피자집한테 전화해주세요?	CALL
+전화앱 열어줘	OPEN_APP
+장인어른에게전화	CALL
+구글에회사근처식당쳐줘	SEARCH
+이번 주말 점심 열두 시 차량 점검 있다고 등록해줘	TODO_ADD
+우산 챙기기 등록해줘	TODO_ADD
+쓰레기버리기잊지말고쳉겨줘	TODO_ADD
+중고차 시세 어떻게 하는지 찾아봐	SEARCH
+축구 경기 결과찾아줘?	SEARCH
+할머니로전화	CALL
+전기차보금찾아줘	SEARCH
+차키위치메모해줘	MEMO
+속속보뉴스위치찾아줘	SEARCH
+요즘근처 약국 뉴스 찾아줘	SEARCH
+이존페이지	TODO_CMD
+요즘 논문 뉴스 찾아줘	SEARCH
+타이모정지	TODO_CMD
+약 먹기 추가 좀 해해줘	TODO_ADD
+내일 두 시에회의 잡아줘	TODO_ADD
+회사근처식당정보좀더찾아줘	SEARCH
+동탄 맛집 찾아줄래	SEARCH
+네이버실행시켜줘	OPEN_APP
+휴대폰에 있는 줌열어줘	OPEN_APP
+구글에 축구 경기 결과 쳐줘	SEARCH
+구글 좀 열어봐	OPEN_APP
+타이모 정지	TODO_CMD
+생일 선물 흐보 라고 메모해	MEMO
+음 달러 환율 검색 좀 해줘	SEARCH
+약 들르기 해야 하니까 꼭 추가해	TODO_ADD
+휴폰에 있는 지도 열어줘.	OPEN_APP
+전기차 보조금 정보 좀 더 찾아줘	SEARCH
+저기 남은 거 뭐야.	TODO_CMD
+통화연결해줘	CALL
+음 다음좁 켜줘	OPEN_APP
+네이버 실행시켜줘	OPEN_APP
+내일 아침 여덟 시에 뵹원 진료 잡아줘	TODO_ADD
+완려	TODO_CMD
+멜론좀열어봐.	OPEN_APP
+리마인도설거지하기	TODO_ADD
+취소해!	TODO_CMD
+티맵켜	OPEN_APP
+맨 처음으으로	TODO_CMD
+요즘중고차시세뉴스찾아줘~	SEARCH
+휴대폰에있는 카카카오맵 열어줘	OPEN_APP
+그 항목 완료로	TODO_CMD
+미영로연결해줘	CALL
+줌 열어봐	OPEN_APP
+목록버여줘	TODO_CMD
+네이버에서 회사 근처 식당 좀 챶아봐	SEARCH
+김선생한테콜헤줘	CALL
+구글에서 홍삼가격 검색해줘	SEARCH
+저기 메모회의아이디	MEMO
+숙제 검사하기 추가 좀 해줘	TODO_ADD
+아이 키쿠는 법 검색해줘	SEARCH
+구글에 회사 근처 식당 쳐줘	SEARCH
+형한테 전화 골어줘	CALL
+지금바로소방서한테전화해	CALL
+타이머 꼬줘	TODO_CMD
+넷플릭스 쿄!	OPEN_APP
+저기 내일 아침 여덟 시에 치과 예약 잡아줘	TODO_ADD
+회의 아이디어 적어둬~	MEMO
+번호세탁소로걸어줘	CALL
+아 그 받아적어줘	MEMO
+회사 근처 싴당 위치 찾아줘!	SEARCH
+카톡 좀 켜줘?	OPEN_APP
+완료로 바꿔줘	TODO_CMD
+병원한테 연결해줘~	CALL
+메모장 좀 켜줘	OPEN_APP
+회의아이디어 메모해줘	MEMO
+방금 말한 고 적어둬?	MEMO
+서연한테 전화 한통 해줘	CALL
+자동차 검사 받기 목록에 넣어놔	TODO_ADD
+오늘 저녁에 차량 점검 추가해줘	TODO_ADD
+유튜브에서 근처 약국 찾아줘	SEARCH
+어 다시시작	TODO_CMD
+우산 챙기기 해야 하니까 꼭 추가해	TODO_ADD
+다음에서 비트코인 시세 검색해줘	SEARCH
+매일네시반에빨래하기넣어둬	TODO_ADD
+인스타그램켜줘	OPEN_APP
+아 그 전부지워	TODO_CMD
+경찰서한테전화해주세요	CALL
+남을거 알려줘!	TODO_CMD
+남은 게수 알려줘	TODO_CMD
+고양이 영상 찾아줄래	SEARCH
+넷플릭스 연어줘	OPEN_APP
+배달의민족 좀 켜줘	OPEN_APP
+오늘한인적어둬	MEMO
+셍각난 거 적어놔	MEMO
+엄마로 연결해줘	CALL
+웹툰띄워줘	OPEN_APP
+페이지 넘겨.	TODO_CMD
+걍아지 사진 검색 좀 해줘	SEARCH
+아 그 매모해줘	MEMO
+중요한 전화번 적어둬	MEMO
+음 토스 실행해줘	OPEN_APP
+금요일에 차럏 점검 추가해줘	TODO_ADD
+삼촌로연결해줘	CALL
+쿠팧에서항공권 좀 찾아봐	SEARCH
+김선생한테 전화 걸어줘	CALL
+영어 단어 알려줘!	SEARCH
+요즘 속보 뉴스 뉴수찾아줘	SEARCH
+요즘 주차장 뉴스 찾아줘	SEARCH
+속보 뉴스 좀 찾아~	SEARCH
+누나한태 전화걸어	CALL
+방금 한 말 메모해?	MEMO
+끝났오~	TODO_CMD
+오늘 본 영화 메모해줘	MEMO
+1본지워줘	TODO_CMD
+오늘본영화메모해줘.	MEMO
+구글켜줘	OPEN_APP
+휴대폰에 있는 일정 열어줘	OPEN_APP
+요즘 고양이 영상뉴스 찾아줘	SEARCH
+받야적어줘!	MEMO
+핸드폰으로관리사무소한테전화해줘	CALL
+탸이머정지	TODO_CMD
+이건 메야.	MEMO
+그글에 근처 약국 쳐줘	SEARCH
+병월한테 전화 걸어	CALL
+이전 페이지.	TODO_CMD
+인스타에서논문찾아줘	SEARCH
+인스타그램열어줘	OPEN_APP
+금요일 발표 등록	TODO_ADD
+우산챙기기잊지말고챙겨줘~	TODO_ADD
+번호 카센터로 골어줘	CALL
+6번 완료처리	TODO_CMD
+네시반에병원진료잡아줘	TODO_ADD
+다음거보보여줘	TODO_CMD
+음 통화 연결해줘	CALL
+김치찌개 레시피 좀 찿아봐	SEARCH
+다읍 거 보여줘	TODO_CMD
+이번 주 금요일 네 시 반에 저녁 약속 넣어줘.	TODO_ADD
+근처약국찾아줘	SEARCH
+인터넷에서중고차시세검색	SEARCH
+적오줘!	MEMO
+형로 전화	CALL
+구글에 고양이 영상 쳐줘~	SEARCH
+받아적어	MEMO
+아 그 메모 좀 헤줘?	MEMO
+그줄 삭제해줘~	TODO_CMD
+시정지	TODO_CMD
+지금 바로 줄호한테 전화해	CALL
+로또번호위치찾아줘	SEARCH
+영어단어얼마인지좀찾아줘	SEARCH
+캘린더실헹시켜줘	OPEN_APP
+동생 전화 걸어	CALL
+음 메모 좀 해줘	MEMO
+보험 갱신하기 해야 하니꺄 꼭 추가해	TODO_ADD
+유튜브 실행시켜줘	OPEN_APP
+남은게수알려줘	TODO_CMD
+아 그 완료로 바꿔줘	TODO_CMD
+학원 데리러 가기 잊지 말고 챙겨줘	TODO_ADD
+생일 선물 사기 해야 하니까 꼭 추가해	TODO_ADD
+유튜브에서영어달어검색해줘!	SEARCH
+댜음페이지로	TODO_CMD
+휴대폰에있는쿠팡열어줘	OPEN_APP
+요즘 홍삼삼 가격 뉴스 찾아줘	SEARCH
+2번 삭제헤줘.	TODO_CMD
+서울날씨찾아줄래	SEARCH
+핸드폰 문자 열어줘?	OPEN_APP
+김선생한테 전화 좀 해줘	CALL
+카톡좀열어봐	OPEN_APP
+설거지하기 챙기기 추가	TODO_ADD
+완료러바꿔줘	TODO_CMD
+핸드폰 시계 연어줘	OPEN_APP
+세 시에 미팅 잡야줘	TODO_ADD
+김치찌개 레시피 검섹좀 해줘?	SEARCH
+김선생할테 전화 좀 해줘~	CALL
+댜음 달 3일 10시 30분 미팅 있다고 등록해줘	TODO_ADD
+장보기리마인더설정해줘	TODO_ADD
+방금 한 말메모모해줘	MEMO
+구글에 기차표쳐줘.	SEARCH
+약국들르기잊지말고챙겨줘~	TODO_ADD
+보험갱신하기해야되니까챙겨줘	TODO_ADD
+방금 말한 거 적어둬.	MEMO
+이모로전화해줘.	CALL
+통화 연결해줘	CALL
+아 그 오늘 저녁에 점검 추가해줘	TODO_ADD
+중요한전화번호라고메모해	MEMO
+어 운동하기 잊지 말고 챙겨줘	TODO_ADD
+티맵 띄워줘	OPEN_APP
+남은항목알려	TODO_CMD
+긴급 전화 골어줘	CALL
+토스 열어줘	OPEN_APP
+전기요금내기목록애넣어놔	TODO_ADD
+약속장소젘어놔	MEMO
+지금바로엄마한테전화해	CALL
+핸드폰 토스 열어줘	OPEN_APP
+아 그 은행 비밀번호힌트 적어둬	MEMO
+음 이 페이지	TODO_CMD
+아빠한테 전화화해 줘	CALL
+생선물사기챙기기추가	TODO_ADD
+자취 요리검색 좀 해줘	SEARCH
+리마인더 약국들르기	TODO_ADD
+면접 준비하기 잊지 말고 챙겨줘	TODO_ADD
+남은 핳목 알려줘	TODO_CMD
+지도 앱열오줘	OPEN_APP
+이비인후과한테 전화 좀	CALL
+카카오톡 열어줘	OPEN_APP
+청소하기해야하니까꼭추가해	TODO_ADD
+약국한테 전화해줘	CALL
+어놔	MEMO
+타이모시작.	TODO_CMD
+잫 본 것 메모 좀 해줘	MEMO
+티맵 실행해줘	OPEN_APP
+박과장한테전화좀	CALL
+네 시 뱐에 택배 받기 알람 추가	TODO_ADD
+5번 완료 처리	TODO_CMD
+메모 깁 대리 번호	MEMO
+배민 열어줘	OPEN_APP
+전기차 보조금 젛보 좀 더 찾아줘	SEARCH
+은햏비밀번호힌트적어둬	MEMO
+아빠한태 전화 좀 걸어줘	CALL
+네이버에소 영어 단어 찾아줘	SEARCH
+로또번호정보좀더찾아줘	SEARCH
+맨 처음으로.	TODO_CMD
+몇 게 남았는지 알려줘	TODO_CMD
+멜론 켜줘	OPEN_APP
+오늘한인적어둬!	MEMO
+메모해 놔	MEMO
+5번삭제해줘?	TODO_CMD
+세탁소한테전화해줘	CALL
+웹열어	OPEN_APP
+팀장님에게 전화해	CALL
+요줌 논문 뉴스 찾아줘	SEARCH
+잫 본 것 라고 메모해	MEMO
+장 본것 메모해줘	MEMO
+이건 메모아	MEMO
+쓰레기 버리기 추가해줘	TODO_ADD
+비트코인 시세 정보 좀 더 찾아줘	SEARCH
+아이 숙제메모해줘	MEMO
+근처 약국 알려줘.	SEARCH
+약속 장소 메모 좀 해줘~	MEMO
+요즘 김치찌개 래시피 뉴스 찾아줘	SEARCH
+8번 지워줘.	TODO_CMD
+경찰서로 전화해줘	CALL
+구글검색해줘?	SEARCH
+다음에서 고양이 영상 찿아줘	SEARCH
+검색해줘!	SEARCH
+생일선물사기넣어줘	TODO_ADD
+아이숙제 메모해줘	MEMO
+장모님한테 전화 좀	CALL
+휴대폰에있는갤러리열어줘	OPEN_APP
+약국들르기 해야 하니까 꼭 추가해	TODO_ADD
+다음달3일세시병원진료일정추가	TODO_ADD
+전기요금 내기 해야 되니까챙겨줘	TODO_ADD
+메모 수리 기사 번호	MEMO
+쿠팡에 근처약국 찾아줘	SEARCH
+항공권위치찾아줘	SEARCH
+은행한테 전화 걸어?	CALL
+트위치 열어 줘	OPEN_APP
+부동산한테전화걸어줘	CALL
+소방서한테 콜해줘	CALL
+페이지 넘교!	TODO_CMD
+휴대폰에 있는 파일 열어줘	OPEN_APP
+129로 연결해줘.	CALL
+6번 지워줘.	TODO_CMD
+음 서연에게 전화 좀	CALL
+설정 좀 열오봐	OPEN_APP
+휴대폰에 있는 배달의민족 열어줘	OPEN_APP
+오늘 할일 뭐 있오	TODO_CMD
+당글마켓 켜	OPEN_APP
+알람 좀 열어봐	OPEN_APP
+매일 저녁 일곱 시에 빨래하기 넣어 둬	TODO_ADD
+차량 점검일메모해줘	MEMO
+자취요리 검색해줘	SEARCH
+문자 앱 열어줘	OPEN_APP
+음 쓰레기 버리기 리마인더 설정해줘	TODO_ADD
+유튜브에서 김치찌개 레시피 검색해줘	SEARCH
+소방서한테 전화해줘.	CALL
+제일 위로 올려줘~	TODO_CMD
+받아 적적어줘	MEMO
+휴대폰에 있는 배달의민족 열어줘.	OPEN_APP
+이번 주말에 회의 추가해줘	TODO_ADD
+회사근처식당어떻게하는지찾아봐	SEARCH
+이비인후과한테전화걸어줘	CALL
+119한테 전화해주세요	CALL
+약국들르기리마인더설정해줘	TODO_ADD
+차 세차하기 챙기기 추가	TODO_ADD
+문자 띄워줘	OPEN_APP
+오늘 본 영화 라고 메모해	MEMO
+번호와이프로걸어줘	CALL
+시계 앱열어줘	OPEN_APP
+재일위로올려줘	TODO_CMD
+김 대리번호 적어둬	MEMO
+메시지실행시켜줘	OPEN_APP
+근처약국어떻게하는지찾아봐	SEARCH
+저기 중요한 전화번호 적어 놔	MEMO
+누나한테 전화바람	CALL
+끝났어어	TODO_CMD
+페이지지 넘겨	TODO_CMD
+타이모 시작	TODO_CMD
+남은거알료줘	TODO_CMD
+현우한테 전화 걸어줘	CALL
+디스코드 띄워줘	OPEN_APP
+내일 3시매주 목요일 회의!	TODO_ADD
+형한테 연결해줘	CALL
+다읍	TODO_CMD
+유튜브애서중고차시세검색해줘	SEARCH
+저녁일곱시에빨래하기알람추가	TODO_ADD
+곰색해줘	SEARCH
+면접 준비하기 등록해줘!	TODO_ADD
+갤러리 열어줘	OPEN_APP
+쿠팡에서 근처 약국 검색해줘	SEARCH
+내일 아침 여덟 시에 회의 잡아줘	TODO_ADD
+음 방금 한 말 메모해줘	MEMO
+내캘린더켜줘	OPEN_APP
+휴대폰에있는멜론열어줘	OPEN_APP
+지연한테 전화해주세요?	CALL
+보험 갱신하기 목에 넣어놔	TODO_ADD
+오늘 본 영화 매모 좀 해줘~	MEMO
+음 그 항목완료로	TODO_CMD
+12월5일두시상담있다고등록해줘	TODO_ADD
+캘린더 앱 열어줘	OPEN_APP
+아빠로전화	CALL
+메메모해 놔	MEMO
+129 전화걸오	CALL
+아이 숰제 메모해줘	MEMO
+보험갱신하기추가해줘	TODO_ADD
+김선생로전화?	CALL
+119한테전화해줘	CALL
+사장님한테연결해줘	CALL
+내일 회의는세 시 적어둬	MEMO
+다음검샠해줘	SEARCH
+이번 주말 상담 등록	TODO_ADD
+주차장 찾아줘	SEARCH
+다음에서전기차보조금검색해줘.	SEARCH
+아 그 지금 바로장모님한태 전화해	CALL
+체크해줘줘	TODO_CMD
+저기 차량 점검일 적어둬	MEMO
+어 장보기 추가좀 해줘	TODO_ADD
+매일 여섯 시에 쓰레기 버리기 넣어 둬.	TODO_ADD
+트위치열어줘	OPEN_APP
+오늘 저녁 점심 연두 시 미팅 일정 추가	TODO_ADD
+메모집에 사야 할 것	MEMO
+기차표 찾아줄래	SEARCH
+인시정지!	TODO_CMD
+이사장님한테 전화해줄래	CALL
+문자 열어줘~	OPEN_APP
+소방서한테 전화 걸어줘	CALL
+어 다다지워줘	TODO_CMD
+이번 주 금요일에 병원 진료 추가줘	TODO_ADD
+남은 개스 알려줘	TODO_CMD
+배민 열어	OPEN_APP
+매모해놔	MEMO
+요즘 아이 키 크는 법 뉴스 찾아줘	SEARCH
+항공권 얄려줘	SEARCH
+끋	TODO_CMD
+팀장님한테전화걸어줘	CALL
+구글에 자취 요리 쳐줘	SEARCH
+절화해줘	CALL
+내일 3시 매주목요일 회의	TODO_ADD
+메모 차 키 위치	MEMO
+번역기 앱 열어줘	OPEN_APP
+유튜브뮤직앱열어줘	OPEN_APP
+아 그 구글에서논좀찾아봐	SEARCH
+전화 열어	OPEN_APP
+번역기 켜줘	OPEN_APP
+일정띄워줘	OPEN_APP
+4번완료 처리	TODO_CMD
+이번 주말 여섯 시 약속 있다고 등록해줘	TODO_ADD
+구글열어줘	OPEN_APP
+저녁일곱시에점검잡아줘	TODO_ADD
+절화 걸어줘.	CALL
+김김치찌개 레시피 검색해줘	SEARCH
+내 인스타그램 켜줘	OPEN_APP
+요즘 영어 단어 뉴스 찾아줘	SEARCH
+어 일시정지	TODO_CMD
+전화헤줘	CALL
+면접준비하기리마인더설정해줘.	TODO_ADD
+장인어른한테 급하게 전화해줘	CALL
+남은 개수 알료줘	TODO_CMD
+핸드폰 배민 열줘!	OPEN_APP
+핸드폰으로 약국한태 전화해줘	CALL
+병원 예약하기 할 일 추가	TODO_ADD
+음 달러 환율 위치찾아줘	SEARCH
+전기차 보조금 검색 좀 해줘	SEARCH
+그 항목 완료로?	TODO_CMD
+고양이영상알려줘.	SEARCH
+중국집한테연결해줘	CALL
+전기요금 내기 리마인더 솔정해줘	TODO_ADD
+그항목완완료로	TODO_CMD
+8번 완려 처리	TODO_CMD
+오늘 한일 어둬	MEMO
+알람 열오	OPEN_APP
+페이스북앱열어줘	OPEN_APP
+구글 열어줘~	OPEN_APP
+차 키 위치메모해줘	MEMO
+강아지 사진 검 좀 해줘	SEARCH
+남운 거 뭐야	TODO_CMD
+버험 갱신하기추가 좀 해줘	TODO_ADD
+유튜브에서 홍삼 가격 검색해줘	SEARCH
+취소해~	TODO_CMD
+남은개수 알려줘	TODO_CMD
+오늘 한일 적어둬?	MEMO
+아 그 번역기 열어줘	OPEN_APP
+음 비워줘~	TODO_CMD
+취소헤	TODO_CMD
+차 세차하기 잊지 않게 추가해줘?	TODO_ADD
+증고차 시세 찾아줄래	SEARCH
+다 지워줘줘.	TODO_CMD
+3번 료 처리	TODO_CMD
+메모잫 켜	OPEN_APP
+내일 10시 30분 면접 있다고 등록해줘	TODO_ADD
+번허치과로 걸어줘	CALL
+저기 서울 날씨얼마인지 좀 찾아줘	SEARCH
+일스타띄워줘	OPEN_APP
+음 방금말한 거 적어둬	MEMO
+핸드폰으로 치과한테 전화해줘	CALL
+쿠쿠팡 검색해줘!	SEARCH
+취소	TODO_CMD
+저기 타이머젛지	TODO_CMD
+집에 사야 할 것 적어놔	MEMO
+이건메모	MEMO
+치과한테 전화헤주세요	CALL
+매모 김 대리 번호	MEMO
+근처 주차장 찾아줘	SEARCH
+동탄 맛집 오떻게 하는지 찾아봐	SEARCH
+굥찰서에게 전화 좀	CALL
+저기 방급한말메모해줘	MEMO
+방굼한말메모해줘	MEMO
+내구글켜줘	OPEN_APP
+매일아침여덟시시에전기요금내기넣어둬	TODO_ADD
+원장님한테콜	CALL
+매주 월요일 네 시 반친구 만나기 추가	TODO_ADD
+메모 차량 점일?	MEMO
+구글에 서울 냘씨 쳐줘	SEARCH
+다음에서주차장좀찾아봐	SEARCH
+민수햔테 전화 걸어줘	CALL
+달러 환율 얼마인지 좀 찿아줘	SEARCH
+전화열어줘	OPEN_APP
+다시 시작!	TODO_CMD
+내일 회의늘 세 시 메모해줘	MEMO
+이번주말두시병원진료일정추가	TODO_ADD
+중국집로 전화해줘	CALL
+저기 타이머 정지	TODO_CMD
+모레 치과 예약 등록	TODO_ADD
+8번 삭제해줘~	TODO_CMD
+남은 고 뭐야	TODO_CMD
+카카오톡열어줘?	OPEN_APP
+어 네이버에서 속보 뉴스 검색해줘	SEARCH
+아이키 크늘 법 어떻게 하는지 찾아봐	SEARCH
+다음 달 3일 병원 진료 등록	TODO_ADD
+오늘할일뭐있어	TODO_CMD
+부동산한태 전화 한 통 해줘	CALL
+어 번호 장모님로 걸어줘	CALL
+어 집에 사야 할 것 적어둬	MEMO
+인터넷에서 회사 근처 식당검색	SEARCH
+2번 완료처처리~	TODO_CMD
+오늘 할일 뭐 있어	TODO_CMD
+이번주금요일약속등록	TODO_ADD
+저기 소방서한테 전화 한 통 해줘	CALL
+웹툰 열어줘!	OPEN_APP
+회사 근처 식당 어떻게 하는지 찾아봐	SEARCH
+면접 준비하기 야 하니까 꼭 추가해	TODO_ADD
+어 이전 페이지	TODO_CMD
+전화걸어줘!	CALL
+기차표알려줘줘	SEARCH
+강야지사진찾아줘	SEARCH
+차 세차하기 해야 하니까 꼭 추가해?	TODO_ADD
+4번 삭재해줘	TODO_CMD
+장모님로연결해줘	CALL
+택배 받기 듷록해줘?	TODO_ADD
+차세차하기넣어줘	TODO_ADD
+약 먹기 챙기기 추가?	TODO_ADD
+근처 약국 얼마인 좀 찾아줘	SEARCH
+어 맨처음우로	TODO_CMD
+핸드폰 캘린더 열어줘	OPEN_APP
+장모님에게 전화 좀	CALL
+웹툴 띄워줘	OPEN_APP
+어 어놔	MEMO
+어 방금 말한 거 적어둬	MEMO
+김 대리 번호 라고 메모해?	MEMO
+기차표 곰색해줘	SEARCH
+주차장 겁색 좀해줘	SEARCH
+은행 비밀번호 힌트적어 놔	MEMO
+지금묯 개야	TODO_CMD
+구글 좀 켜줘?	OPEN_APP
+매일 두 시에 우산 챙기기 넣어 둬	TODO_ADD
+다음주월요일에미팅추가해줘	TODO_ADD
+쿠팡 좀 연어봐	OPEN_APP
+제일위로 올려줘줘	TODO_CMD
+근처 약국 찾아줘?	SEARCH
+로또 번호 검색!	SEARCH
+저기 파일 좀 열어봐	OPEN_APP
+할아버지한테 전화좀 걸어줘	CALL
+받아적줘~	MEMO
+고양이 영상검색	SEARCH
+적적어놔	MEMO
+타이머 시쟉!	TODO_CMD
+리마인더빨래하기	TODO_ADD
+남은 거 야	TODO_CMD
+메모장본것	MEMO
+은행비밀번호 힌트 적어둬	MEMO
+차 세차하기 추가 좀 줘	TODO_ADD
+소해	TODO_CMD
+어 배달의민족 실행시켜줘	OPEN_APP
+적어어줘	MEMO
+회의 아디어 메모해줘	MEMO
+인터넷에서근처약국검색~	SEARCH
+은행 업무보기 목록에 넣어놔	TODO_ADD
+오눌 저녁미팅 등록	TODO_ADD
+메시지 좀 켜줘!	OPEN_APP
+끝났어~	TODO_CMD
+쿠팡에 회사 근처 식당 좀 찾아봐	SEARCH
+매일 아홉 시에 생일 선물 사기 넣어 둬!	TODO_ADD
+매주수요일 아침 여덟 시 약속 추가	TODO_ADD
+네이버에서회사근처식당찾아줘	SEARCH
+어 생일선물후보적어놔	MEMO
+남은항목알료줘	TODO_CMD
+파일 실행해줘	OPEN_APP
+다시 시잨	TODO_CMD
+논문 위치찾아줘	SEARCH
+메모장열어줘	OPEN_APP
+면접준비하기잊지않게추가해줘	TODO_ADD
+설거지하기 리마인더 설정해줘~	TODO_ADD
+구글에 부산 날씨 쳐줘	SEARCH
+오늘 할 일뭐 있어	TODO_CMD
+음 집에 사야 할 것 적어둬	MEMO
+항공권 찾아줘.	SEARCH
+달러환율검색해줘	SEARCH
+선정 앱열어줘!	OPEN_APP
+내일 두 시에 치과 예약 잡아줘!	TODO_ADD
+달러 환율 알려줘?	SEARCH
+달러환율 검색해줘	SEARCH
+카카오맵 켜~	OPEN_APP
+어 리마일더 쓰레기 버리기	TODO_ADD
+파일 좀 켜줘줘?	OPEN_APP
+5번 삭제해줘	TODO_CMD
+중여한전화번호메모해줘	MEMO
+카톡 열어	OPEN_APP
+어 내일 회의는 세 시 라고 메모해	MEMO
+이사장님한테 전화 걸어줘	CALL
+택배받기 해야 하니까 꼭 추가해	TODO_ADD
+박과장한테 전화해줘	CALL
+운동하기추가좀해줘	TODO_ADD
+어 자동차 검사 받기 잊지 말고 챙겨줘	TODO_ADD
+휴데폰에 있는 카톡 열어줘	OPEN_APP
+129한테 전화해줘	CALL
+오눌 할 일뭐 있어	TODO_CMD
+내인 회의는 세 시 적어 놔	MEMO
+김브장한테전화걸어줘	CALL
+메시지 열어	OPEN_APP
+남은개수알료줘!	TODO_CMD
+회사 근처 식당 찾아줄래~	SEARCH
+메모해해줘	MEMO
+아빠한테연결해줘	CALL
+이사장님님한테 콜.	CALL
+내일3시에 약속 잡아줘?	TODO_ADD
+오늘 햘 일 뭐있어	TODO_CMD
+그 줄 샥제해줘	TODO_CMD
+남은 거 뭐아	TODO_CMD
+스포티퍄이좀켜줘	OPEN_APP
+람 실행해줘	OPEN_APP
+동탄맛집어떻게하는지찾아봐?	SEARCH
+다음 페지로?	TODO_CMD
+중요한 전화번호 적어둬	MEMO
+팀장님한테전화바람.	CALL
+맨위위로	TODO_CMD
+핸두폰트위치열어줘	OPEN_APP
+이전페이지	TODO_CMD
+번역역기 좀 열어봐	OPEN_APP
+기차표 얼마인지 좀 찾아줘	SEARCH
+오늘 할 일 뭐 잇어	TODO_CMD
+빨래하기 해야 하니까 꼭 추가해	TODO_ADD
+전 걸어줘	CALL
+휴대폰에있는줌열줘	OPEN_APP
+중고차 시세 얼마인지 좀 찾아줘	SEARCH
+설거지하기 리마인더설정해줘	TODO_ADD
+인터넷애서 부산 날씨 검색	SEARCH
+매모남겨줘	MEMO
+경찰서한테테전화좀	CALL
+번호 원장님로 걸어줘	CALL
+장인어른한테테 콜해줘	CALL
+차 키 위치 메머좀 해줘	MEMO
+끝났어.	TODO_CMD
+차세차하기챙기기추가	TODO_ADD
+3번 지워줘	TODO_CMD
+지연한테 전화 걸어줘	CALL
+방금 한말 매모해줘	MEMO
+메모장 실행시켜줘	OPEN_APP
+피자집에게 전화해	CALL
+회사 근초 식당 얼마인지 좀 찾아줘	SEARCH
+티맵 쿄	OPEN_APP
+어 준호한테 콜해줘	CALL
+동생한테 연결해줘	CALL
+아 그 네이버지도 열어?	OPEN_APP
+아 그 비트코인 시세 검색	SEARCH
+피자집한테전화해줄래	CALL
+장 볼 것 라고 메모해	MEMO
+매모 중요한전화번호	MEMO
+피자집한테콜헤줘	CALL
+이모로전화해줘	CALL
+네이버에서 고양이 영상 검색해줘	SEARCH
+전기요금 기 해야 하니까꼭 추가해	TODO_ADD
+수진 전화걸어	CALL
+타이 멈춰줘	TODO_CMD
+번호원장님로 걸어줘	CALL
+생갹난 거 적어놔	MEMO
+축구경기결과정보좀더찾아줘	SEARCH
+이번 주 금요일 저녁 일곱 시에 회의 넣어줘	TODO_ADD
+오늘본영화메모해줘?	MEMO
+7본 항목 지워	TODO_CMD
+아 그 상태확인	TODO_CMD
+핸드폴 일정 열어줘	OPEN_APP
+젘어줘?	MEMO
+병원한테 콜	CALL
+설거지하기츠가해줘	TODO_ADD
+서울날씨 좀 찾아봐.	SEARCH
+내일회의는세시적어둬	MEMO
+핼드폰 카메라 열어줘	OPEN_APP
+학원 데리러 가기 등록줘	TODO_ADD
+위로 올려줘~	TODO_CMD
+구글에 비트코인시세 쳐줘	SEARCH
+스포티파이실행해줘	OPEN_APP
+메모 회의 아이디어	MEMO
+아 그 중국집한태 전화 한 통 해줘	CALL
+일시종지	TODO_CMD
+이번 주말에 점검 추가해줘	TODO_ADD
+핸드폰 설정 열어줘	OPEN_APP
+내티맵켜줘!	OPEN_APP
+기차표어떻게하는지찾아봐	SEARCH
+일시정지.	TODO_CMD
