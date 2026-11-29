@@ -3,6 +3,11 @@
 //! `model.bin`(<=1MB)만 읽어 추론하고, [`IntentClassifier::learn`]으로 사용자 말투
 //! 보정 가중치(`user_adapt.bin`)를 1스텝씩 누적한다.
 //!
+//! 나아가 [`IntentClassifier::consolidate`]는 그 보정치를 **원본 `model.bin` 가중치 자체에
+//! 반영(full-weight update)**해, `user_adapt.bin` 없이도 새 `model.bin` 하나로 적응된
+//! 상태가 되도록 한다. 덮어쓰기 전에 `model.bin.bak` 백업을 남기고, 재양자화 후
+//! `test.tsv` 검증 게이트로 정확도 하락을 막는다.
+//!
 //! model.bin (리틀엔디언):
 //!   "IKM1" | i32 buckets | i32 classes | f32 scale | f32 temp | i32 labelLen |
 //!   labelLen바이트('\n'로 연결된 라벨) | int8 weights[classes*buckets] (class-major)
@@ -12,16 +17,22 @@
 //!
 //! 사용 예:
 //! ```no_run
-//! use intent_classifier::IntentClassifier;
+//! use intent_classifier::{ConsolidateOptions, IntentClassifier};
 //! let mut clf = IntentClassifier::from_file("model.bin").unwrap();
 //! let p = clf.predict("엄마한테 전화해줘");
 //! assert_eq!(p.label, "CALL");
 //! clf.learn("엄니 폰 좀 똑딱여줘", "CALL").unwrap();
 //! clf.save_adapt("user_adapt.bin").unwrap();
+//!
+//! // 보정치를 원본 가중치에 직접 반영하고 새 model.bin으로 저장(자동 백업)
+//! let report = clf.consolidate(&ConsolidateOptions::default()).unwrap();
+//! clf.save_model_with_backup("model.bin").unwrap();
+//! println!("{}개 버킷 갱신", report.changed_buckets);
 //! ```
 
 use std::collections::HashMap;
 use std::fs;
+use std::io::Write;
 use std::path::Path;
 
 pub const MAGIC: &[u8; 4] = b"IKM1";
@@ -41,7 +52,79 @@ pub struct Prediction {
     pub probs: Vec<f32>,
 }
 
+/// 재양자화 방식.
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub enum RescaleMode {
+    /// 최대 절댓값에 맞춰 scale까지 다시 계산(기본). 127을 넘는 가중치가 생기면 전체를 비례 축소.
+    Scale,
+    /// scale은 그대로 두고 ±127로 자른다(변경 버킷만 손대므로 기존 가중치가 1비트도 안 바뀜).
+    Clip,
+}
+
+/// 원본 가중치 직접 갱신(`consolidate`) 옵션.
+#[derive(Debug, Clone, Copy)]
+pub struct ConsolidateOptions {
+    /// L2 앵커: 누적 델타를 원본에 반영하는 비율(0.0~1.0). 1.0이면 전부 반영,
+    /// 0.5면 절반만 반영해 과적합·망각을 더 보수적으로 막는다.
+    pub anchor: f32,
+    /// 버킷당 반영 델타 상한(int8 단위). 기본 127.
+    pub max_step: i32,
+    /// 재양자화 방식.
+    pub mode: RescaleMode,
+    /// 반영 후 메모리의 델타를 비울지 여부(기본 true — 두 번 반영 방지).
+    pub clear_adapt: bool,
+}
+
+impl Default for ConsolidateOptions {
+    fn default() -> Self {
+        Self { anchor: 1.0, max_step: 127, mode: RescaleMode::Scale, clear_adapt: true }
+    }
+}
+
+/// `consolidate` 실행 결과(수치 보고용).
+#[derive(Debug, Clone)]
+pub struct ConsolidateReport {
+    /// 원본 가중치가 바뀐 버킷 수.
+    pub changed_buckets: usize,
+    /// 반영된 델타의 최대 절댓값.
+    pub max_delta: i32,
+    /// ±127로 잘린 가중치 수.
+    pub clipped: usize,
+    /// 반영 전 scale.
+    pub old_scale: f32,
+    /// 재양자화 후 scale.
+    pub new_scale: f32,
+    /// 새 model.bin 크기(바이트).
+    pub bytes: usize,
+    /// 반영 후 temperature(가중치가 실제 값으로 바뀌므로 보통 그대로).
+    pub temp: f32,
+    /// 재양자화 반올림 오차의 최대값(int8 단위, 1.0 = 가중치 한 칸).
+    pub max_round_err: f32,
+}
+
+/// `consolidate` + 검증 게이트 결과.
+#[derive(Debug, Clone)]
+pub struct ConsolidateOutcome {
+    pub report: ConsolidateReport,
+    /// 반영 전(순수 기본 모델) 평가 정확도.
+    pub base_acc: f64,
+    /// 반영 전(델타 적용 상태) 평가 정확도.
+    pub adapted_acc: f64,
+    /// 반영 후 새 모델 단독 평가 정확도.
+    pub new_acc: f64,
+}
+
+/// `learn(..., update_base=true)` 결과.
+#[derive(Debug, Clone)]
+pub struct LearnOutcome {
+    /// 이번 학습으로 델타가 바뀌었는지.
+    pub learned: bool,
+    /// 원본 가중치 반영까지 했으면 그 결과.
+    pub consolidated: Option<ConsolidateOutcome>,
+}
+
 /// 한국어 의도 분류기.
+#[derive(Clone)]
 pub struct IntentClassifier {
     buckets: usize,
     classes: usize,
@@ -89,6 +172,31 @@ impl IntentClassifier {
 
     pub fn labels(&self) -> &[String] {
         &self.labels
+    }
+
+    /// 버킷 수.
+    pub fn buckets(&self) -> usize {
+        self.buckets
+    }
+
+    /// 클래스 수.
+    pub fn classes(&self) -> usize {
+        self.classes
+    }
+
+    /// 현재 양자화 scale.
+    pub fn scale(&self) -> f32 {
+        self.scale
+    }
+
+    /// 현재 temperature.
+    pub fn temp(&self) -> f32 {
+        self.temp
+    }
+
+    /// int8 가중치(클래스 메이저) 참조.
+    pub fn weights(&self) -> &[i8] {
+        &self.weights
     }
 
     pub fn predict(&self, text: &str) -> Prediction {
@@ -179,6 +287,272 @@ impl IntentClassifier {
         }
         self.delta = map;
         Ok(n)
+    }
+
+    // ------------------------------------------------------------ 원본 가중치 직접 갱신
+    /// 현재 가중치·scale·temp·라벨을 `model.bin` 바이트로 직렬화한다.
+    pub fn to_model_bytes(&self) -> Vec<u8> {
+        let label_bytes = self.labels.join("\n").into_bytes();
+        let mut out = Vec::with_capacity(24 + label_bytes.len() + self.weights.len());
+        out.extend_from_slice(MAGIC);
+        out.extend_from_slice(&(self.buckets as i32).to_le_bytes());
+        out.extend_from_slice(&(self.classes as i32).to_le_bytes());
+        out.extend_from_slice(&self.scale.to_le_bytes());
+        out.extend_from_slice(&self.temp.to_le_bytes());
+        out.extend_from_slice(&(label_bytes.len() as i32).to_le_bytes());
+        out.extend_from_slice(&label_bytes);
+        out.extend(self.weights.iter().map(|v| *v as u8));
+        out
+    }
+
+    /// 현재 가중치를 `model.bin`으로 저장한다(백업 없음). 저장한 파일 크기를 돌려준다.
+    pub fn save_model<P: AsRef<Path>>(&self, path: P) -> Result<usize, String> {
+        let bytes = self.to_model_bytes();
+        fs::write(&path, &bytes).map_err(|e| format!("model.bin 저장 실패: {e}"))?;
+        Ok(bytes.len())
+    }
+
+    /// 원본 `model.bin`을 덮어쓰기 전에 `model.bin.bak`으로 백업한 뒤 저장한다.
+    /// (백업 파일이 이미 있으면 덮어쓰지 않고 그대로 둔다 — "가장 깨끗한 원본" 보존)
+    pub fn save_model_with_backup<P: AsRef<Path>>(&self, path: P) -> Result<usize, String> {
+        let path = path.as_ref();
+        if path.exists() {
+            let backup = backup_path(path);
+            if !backup.exists() {
+                fs::copy(path, &backup).map_err(|e| {
+                    format!("model.bin.bak 백업 실패: {e}")
+                })?;
+            }
+        }
+        self.save_model(path)
+    }
+
+    /// 지금까지의 `user_adapt.bin` 델타를 원본 가중치에 반영(베이크)한 `model.bin` 바이트를
+    /// 만든다. 모델 상태는 바꾸지 않으므로 미리보기·검증에 안전하게 쓸 수 있다.
+    ///
+    /// - 각 버킷의 새 가중치 = `기존 int8 가중치 + clamp(round(델타 × anchor))`
+    ///   → 원본 값과 같은 int8 단위로 합산되므로 적응된 점수가 그대로 보존된다.
+    /// - 재양자화: 127을 넘는 가중치가 생기면(`Scale`) scale을 새 최댓값에 맞춰 다시 잡고,
+    ///   반올림 오차를 보고한다. `Clip`이면 scale을 두고 ±127로 자른다.
+    /// - `temperature`는 그대로 둔다(가중치가 실제 값으로 바뀌고 scale이 따라가므로 확률 스케일 불변).
+    pub fn consolidated_bytes(
+        &self,
+        opts: &ConsolidateOptions,
+    ) -> Result<(Vec<u8>, ConsolidateReport), String> {
+        if !(0.0..=1.0).contains(&opts.anchor) {
+            return Err("--anchor는 0.0~1.0 사이여야 합니다".to_string());
+        }
+        let c_n = self.classes;
+        let b_n = self.buckets;
+        let mut touched: Vec<(usize, Vec<i32>)> = Vec::with_capacity(self.delta.len());
+        let mut max_delta = 0i32;
+        for (&b, d) in self.delta.iter() {
+            if b >= b_n {
+                return Err(format!("델타 버킷 {b}이 모델 범위를 벗어났습니다"));
+            }
+            let mut row = Vec::with_capacity(c_n);
+            let mut any = false;
+            for c in 0..c_n {
+                let dv = ((d[c] as f32) * opts.anchor).round() as i32;
+                let dv = dv.clamp(-opts.max_step, opts.max_step);
+                if dv != 0 {
+                    any = true;
+                    max_delta = max_delta.max(dv.abs());
+                }
+                row.push(self.weights[c * b_n + b] as i32 + dv);
+            }
+            if any {
+                touched.push((b, row));
+            }
+        }
+
+        // 기존 최대 절댓값(변경되지 않는 버킷까지 포함)을 먼저 구한다.
+        let mut max_abs = 0i32;
+        for &w in &self.weights {
+            max_abs = max_abs.max((w as i32).abs());
+        }
+        for (_, row) in &touched {
+            for v in row {
+                max_abs = max_abs.max(v.abs());
+            }
+        }
+
+        let old_scale = self.scale;
+        let new_scale = if opts.mode == RescaleMode::Clip {
+            old_scale
+        } else if max_abs == 0 {
+            old_scale
+        } else {
+            old_scale * (max_abs as f32) / 127.0
+        };
+        // int8 값 → 새 int8 값 변환 배율
+        let factor = if opts.mode == RescaleMode::Clip {
+            1.0f32
+        } else if max_abs == 0 {
+            1.0
+        } else {
+            127.0 / (max_abs as f32)
+        };
+
+        let mut weights = Vec::with_capacity(self.weights.len());
+        let mut new_rows: HashMap<usize, &Vec<i32>> = HashMap::with_capacity(touched.len());
+        for (b, row) in &touched {
+            new_rows.insert(*b, row);
+        }
+        let mut clipped = 0usize;
+        let mut max_round_err = 0f32;
+        for c in 0..c_n {
+            for b in 0..b_n {
+                let q = match new_rows.get(&b) {
+                    None => {
+                        let v = self.weights[c * b_n + b] as f32;
+                        let q = (v * factor).round();
+                        if q.abs() > 127.0 {
+                            clipped += 1;
+                        }
+                        q.clamp(-127.0, 127.0) as i8
+                    }
+                    Some(row) => {
+                        let v = row[c] as f32;
+                        let q = (v * factor).round();
+                        if q.abs() > 127.0 {
+                            clipped += 1;
+                        }
+                        let q = q.clamp(-127.0, 127.0);
+                        // 새 int8을 다시 옛 int8 단위로 환산한 반올림 오차
+                        let back = q * (new_scale / old_scale);
+                        max_round_err = max_round_err.max((back - v).abs());
+                        q as i8
+                    }
+                };
+                weights.push(q);
+            }
+        }
+
+        let baked = IntentClassifier {
+            buckets: b_n,
+            classes: c_n,
+            scale: new_scale,
+            temp: self.temp,
+            labels: self.labels.clone(),
+            weights,
+            delta: HashMap::new(),
+        };
+        let bytes = baked.to_model_bytes();
+        let report = ConsolidateReport {
+            changed_buckets: touched.len(),
+            max_delta,
+            clipped,
+            old_scale,
+            new_scale,
+            bytes: bytes.len(),
+            temp: baked.temp,
+            max_round_err,
+        };
+        Ok((bytes, report))
+    }
+
+    /// `user_adapt.bin` 델타를 원본 가중치 자체에 반영한다(모델 상태를 새 가중치로 교체).
+    /// 디스크에는 쓰지 않는다 — 저장은 [`IntentClassifier::save_model_with_backup`]으로 한다.
+    pub fn consolidate(
+        &mut self,
+        opts: &ConsolidateOptions,
+    ) -> Result<ConsolidateReport, String> {
+        let (bytes, report) = self.consolidated_bytes(opts)?;
+        let baked = IntentClassifier::from_bytes(&bytes)?;
+        let keep = if opts.clear_adapt { HashMap::new() } else { self.delta.clone() };
+        self.scale = baked.scale;
+        self.temp = baked.temp;
+        self.weights = baked.weights;
+        self.delta = keep;
+        Ok(report)
+    }
+
+    /// 검증 게이트가 붙은 `consolidate`.
+    /// `eval`로 새 모델 정확도를 재고, `min_acc`에 못 미치면 **모델을 바꾸지 않고** 오류를 돌려준다
+    /// (치명적 망각 방지). 성공하면 `self`가 새 가중치가 된다.
+    pub fn consolidate_gated(
+        &mut self,
+        opts: &ConsolidateOptions,
+        eval: &[(String, String)],
+        min_acc: f64,
+    ) -> Result<ConsolidateOutcome, String> {
+        let base_acc = {
+            let mut clean = self.clone();
+            clean.reset_adapt();
+            clean.accuracy(eval)
+        };
+        let adapted_acc = self.accuracy(eval);
+        let (bytes, report) = self.consolidated_bytes(opts)?;
+        let baked = IntentClassifier::from_bytes(&bytes)?;
+        let new_acc = baked.accuracy(eval);
+        if new_acc + 1e-9 < min_acc {
+            return Err(format!(
+                "검증 게이트 실패: 새 모델 정확도 {:.2}% < 기준 {:.2}% (기본 {:.2}%, 적응 {:.2}%) — 원본을 바꾸지 않았습니다. --force로 강제할 수 있습니다.",
+                new_acc * 100.0,
+                min_acc * 100.0,
+                base_acc * 100.0,
+                adapted_acc * 100.0
+            ));
+        }
+        self.scale = baked.scale;
+        self.temp = baked.temp;
+        self.weights = baked.weights;
+        if opts.clear_adapt {
+            self.delta.clear();
+        }
+        Ok(ConsolidateOutcome { report, base_acc, adapted_acc, new_acc })
+    }
+
+    /// 교정 1건을 학습하고 곷바로 원본 가중치에 반영한다 (`learn(..., update_base=true)` 상당).
+    /// `eval`이 비어 있으면 검증 게이트 없이 반영한다.
+    pub fn learn_update_base(
+        &mut self,
+        text: &str,
+        label: &str,
+        opts: &ConsolidateOptions,
+        eval: &[(String, String)],
+        min_acc: f64,
+    ) -> Result<LearnOutcome, String> {
+        let learned = self.learn(text, label)?;
+        // 1스텝으로 안 맞히는 문장은 최대 3회까지 보정한다.
+        let mut learned = learned;
+        let mut calls = 1;
+        while calls < 3 && self.predict(text).label != label {
+            learned |= self.learn(text, label)?;
+            calls += 1;
+        }
+        if self.delta.is_empty() {
+            return Ok(LearnOutcome { learned, consolidated: None });
+        }
+        let consolidated = if eval.is_empty() {
+            let (bytes, report) = self.consolidated_bytes(opts)?;
+            let baked = IntentClassifier::from_bytes(&bytes)?;
+            self.scale = baked.scale;
+            self.temp = baked.temp;
+            self.weights = baked.weights;
+            if opts.clear_adapt {
+                self.delta.clear();
+            }
+            Some(ConsolidateOutcome {
+                report,
+                base_acc: f64::NAN,
+                adapted_acc: f64::NAN,
+                new_acc: f64::NAN,
+            })
+        } else {
+            Some(self.consolidate_gated(opts, eval, min_acc)?)
+        };
+        Ok(LearnOutcome { learned, consolidated })
+    }
+
+    /// 평가셋 정확도(0.0~1.0).
+    pub fn accuracy(&self, rows: &[(String, String)]) -> f64 {
+        if rows.is_empty() {
+            return f64::NAN;
+        }
+        let ok = rows.iter().filter(|(t, l)| &self.predict(t).label == l).count();
+        ok as f64 / rows.len() as f64
     }
 
     // ------------------------------------------------------------ 내부
@@ -327,6 +701,70 @@ fn clamp8(v: i32) -> i32 {
     v.clamp(-127, 127)
 }
 
+// ---------------------------------------------------------------- 백업·교정 로그
+/// `model.bin` → `model.bin.bak` 경로.
+pub fn backup_path(model: &Path) -> std::path::PathBuf {
+    let mut s = model.as_os_str().to_os_string();
+    s.push(".bak");
+    std::path::PathBuf::from(s)
+}
+
+/// 교정 로그(`corrections.tsv`)를 읽는다. 형식: `문장<TAB>라벨` (선택적으로 3번째 필드 무시).
+/// `#`으로 시작하는 줄과 빈 줄은 건너본다.
+pub fn read_corrections<P: AsRef<Path>>(path: P) -> Result<Vec<(String, String)>, String> {
+    let body = fs::read_to_string(&path)
+        .map_err(|e| format!("교정 로그 읽기 실패({}): {e}", path.as_ref().display()))?;
+    let mut rows = Vec::new();
+    for line in body.lines() {
+        let line = line.trim_end_matches(['\r', '\n']);
+        if line.trim().is_empty() || line.trim_start().starts_with('#') {
+            continue;
+        }
+        let Some(i) = line.rfind('\t') else { continue };
+        let text = line[..i].to_string();
+        let label = line[i + 1..].split('\t').next().unwrap_or("").trim().to_string();
+        if text.trim().is_empty() || label.is_empty() {
+            continue;
+        }
+        rows.push((text, label));
+    }
+    Ok(rows)
+}
+
+/// 교정 1건을 교정 로그에 추가한다(없으면 만든다).
+pub fn append_correction<P: AsRef<Path>>(path: P, text: &str, label: &str) -> Result<(), String> {
+    let is_new = !path.as_ref().exists();
+    let mut body = String::new();
+    if is_new {
+        body.push_str("# 의도 교정 로그 — 문장<TAB>정답의도 (`--apply-corrections`로 재생)\n");
+    }
+    let clean = text.replace(['\t', '\n', '\r'], " ");
+    body.push_str(&format!("{clean}\t{label}\n"));
+    let mut fp = fs::OpenOptions::new()
+        .create(true)
+        .append(true)
+        .open(&path)
+        .map_err(|e| format!("교정 로그 열기 실패: {e}"))?;
+    fp.write_all(body.as_bytes())
+        .map_err(|e| format!("교정 로그 쓰기 실패: {e}"))
+}
+
+/// TSV(`문장<TAB>라벨`)를 읽는다. 평가셋·개인 말투 테스트 공용.
+pub fn read_tsv<P: AsRef<Path>>(path: P) -> Result<Vec<(String, String)>, String> {
+    let body = fs::read_to_string(&path)
+        .map_err(|e| format!("TSV 읽기 실패({}): {e}", path.as_ref().display()))?;
+    let mut rows = Vec::new();
+    for line in body.lines() {
+        let line = line.trim_end_matches('\r');
+        if line.trim().is_empty() {
+            continue;
+        }
+        let Some(i) = line.rfind('\t') else { continue };
+        rows.push((line[..i].to_string(), line[i + 1..].trim().to_string()));
+    }
+    Ok(rows)
+}
+
 fn read_i32(data: &[u8], off: &mut usize) -> Result<i32, String> {
     let b = read_slice(data, off, 4)?;
     Ok(i32::from_le_bytes([b[0], b[1], b[2], b[3]]))
@@ -451,5 +889,234 @@ mod tests {
         let acc = ok as f64 / rows.len() as f64;
         println!("accuracy after adaptation = {acc:.4}");
         assert!(acc > 0.98, "적응 후 정확도 하락: {acc}");
+    }
+
+    // -------------------------------------------------- 원본 가중치 직접 갱신
+    fn tmp(name: &str) -> std::path::PathBuf {
+        let p = std::env::temp_dir().join(format!("intent_{}_{}", std::process::id(), name));
+        let _ = fs::remove_file(&p);
+        p
+    }
+
+    /// 14문장 교정 → consolidate → user_adapt.bin 없이 새 model.bin 단독으로 14/14 + 홀드아웃 유지.
+    #[test]
+    fn consolidate_bakes_corrections_into_model_bin() {
+        let probes = rows("personal.tsv");
+        let eval = rows("test.tsv");
+        let mut clf = IntentClassifier::from_file(model_path()).unwrap();
+        let base_acc = clf.accuracy(&eval);
+        for (text, label) in &probes {
+            clf.learn(text, label).unwrap();
+        }
+        let adapted_acc = clf.accuracy(&eval);
+        let opts = ConsolidateOptions::default();
+        let outcome = clf.consolidate_gated(&opts, &eval, 0.98).unwrap();
+
+        // 가중치가 실제로 바뀌었고, 새 모델은 델타 없이 동작한다
+        assert!(outcome.report.changed_buckets > 0);
+        assert_eq!(clf.adapt_len(), 0);
+
+        // 디스크에 백업과 함께 저장 → 새 인스턴스가 그것만으로 14/14
+        let model = tmp("model.bin");
+        fs::copy(model_path(), &model).unwrap();
+        let original_bytes = fs::read(&model).unwrap();
+        let size = clf.save_model_with_backup(&model).unwrap();
+        assert!(size < 1_048_576, "model.bin이 1MB를 넘었습니다: {size}");
+        assert_eq!(fs::metadata(&model).unwrap().len() as usize, size);
+        let backup = backup_path(&model);
+        assert!(backup.exists(), "model.bin.bak 백업이 없습니다");
+        assert_eq!(fs::read(&backup).unwrap(), original_bytes, "백업이 원본과 다릅니다");
+
+        let fresh = IntentClassifier::from_file(&model).unwrap();
+        assert_eq!(fresh.adapt_len(), 0);
+        let ok = probes.iter().filter(|(t, l)| &fresh.predict(t).label == l).count();
+        println!(
+            "consolidated: {}/{} 정답, 홀드아웃 {:.2}% → {:.2}% (기본 {:.2}%), scale {:.6} → {:.6}, {} bytes",
+            ok,
+            probes.len(),
+            adapted_acc * 100.0,
+            outcome.new_acc * 100.0,
+            base_acc * 100.0,
+            outcome.report.old_scale,
+            outcome.report.new_scale,
+            size
+        );
+        assert_eq!(ok, probes.len(), "원본 모델 단독으로 교정 문장을 다 못 맞춥니다");
+        let re_acc = fresh.accuracy(&eval);
+        assert!(re_acc > 0.98, "새 model.bin 단독 홀드아웃 정확도 하락: {re_acc}");
+        assert!(outcome.new_acc + 0.005 >= base_acc, "게이트 내 정확도 하락이 너무 큽니다");
+        let _ = fs::remove_file(&model);
+        let _ = fs::remove_file(&backup);
+    }
+
+    /// 검증 게이트: 기준에 못 미치면 원본을 바꾸지 않는다.
+    #[test]
+    fn consolidate_gate_blocks_and_keeps_model() {
+        let probes = rows("personal.tsv");
+        let eval = rows("test.tsv");
+        let mut clf = IntentClassifier::from_file(model_path()).unwrap();
+        let before_weights = clf.weights.clone();
+        let before_scale = clf.scale;
+        for (text, label) in &probes {
+            clf.learn(text, label).unwrap();
+        }
+        let err = clf.consolidate_gated(&ConsolidateOptions::default(), &eval, 1.01);
+        assert!(err.is_err(), "불가능한 기준인데 통과했습니다");
+        assert_eq!(clf.weights, before_weights, "게이트 실패인데 가중치가 바뀌었습니다");
+        assert_eq!(clf.scale, before_scale);
+        assert!(clf.adapt_len() > 0, "게이트 실패인데 델타가 사라졌습니다");
+    }
+
+    /// learn(..., update_base=true): 교정 1건이 바로 원본 가중치에 반영된다.
+    #[test]
+    fn learn_with_update_base_writes_weight_immediately() {
+        let mut clf = IntentClassifier::from_file(model_path()).unwrap();
+        let original = clf.weights.clone();
+        let out = clf
+            .learn_update_base("엄니 폰 좀 똑딱여줘", "CALL", &ConsolidateOptions::default(), &[], 0.0)
+            .unwrap();
+        assert!(out.learned);
+        assert!(out.consolidated.is_some());
+        assert_ne!(clf.weights, original, "원본 가중치가 그대로입니다");
+        assert_eq!(clf.predict("엄니 폰 좀 똑딱여줘").label, "CALL");
+        let bytes = clf.to_model_bytes();
+        let reloaded = IntentClassifier::from_bytes(&bytes).unwrap();
+        assert_eq!(reloaded.predict("엄니 폰 좀 똑딱여줘").label, "CALL");
+    }
+
+    /// 교정 로그(corrections.tsv) → 다시 학습 → consolidate 왕복.
+    #[test]
+    fn corrections_log_roundtrip() {
+        let probes = rows("personal.tsv");
+        let log = tmp("corrections.tsv");
+        for (text, label) in &probes {
+            append_correction(&log, text, label).unwrap();
+        }
+        let replay = read_corrections(&log).unwrap();
+        assert_eq!(replay.len(), probes.len());
+        let mut clf = IntentClassifier::from_file(model_path()).unwrap();
+        for (text, label) in &replay {
+            clf.learn(text, label).unwrap();
+        }
+        let (bytes, report) = clf.consolidated_bytes(&ConsolidateOptions::default()).unwrap();
+        let baked = IntentClassifier::from_bytes(&bytes).unwrap();
+        let ok = probes.iter().filter(|(t, l)| &baked.predict(t).label == l).count();
+        assert_eq!(ok, probes.len(), "교정 로그 재생 후 {ok}/{}", probes.len());
+        assert!(report.max_round_err <= 1.0, "반올림 오차 과다: {}", report.max_round_err);
+        let _ = fs::remove_file(&log);
+    }
+
+    /// Clip 모드: 변경된 버킷 밖의 가중치는 한 칸도 안 바뀌고 scale도 그대로다.
+    #[test]
+    fn clip_mode_only_touches_changed_buckets() {
+        let mut clf = IntentClassifier::from_file(model_path()).unwrap();
+        let original = clf.weights.clone();
+        let scale = clf.scale;
+        for (text, label) in rows("personal.tsv") {
+            clf.learn(&text, &label).unwrap();
+        }
+        let touched: Vec<usize> = clf.delta.keys().cloned().collect();
+        let opts = ConsolidateOptions { mode: RescaleMode::Clip, ..ConsolidateOptions::default() };
+        clf.consolidate(&opts).unwrap();
+        assert_eq!(clf.scale, scale);
+        let b_n = clf.buckets;
+        let c_n = clf.classes;
+        let mut diffs = 0usize;
+        for c in 0..c_n {
+            for b in 0..b_n {
+                if clf.weights[c * b_n + b] != original[c * b_n + b] {
+                    diffs += 1;
+                    assert!(touched.contains(&b), "변경되면 안 되는 버킷의 가중치가 바뀌었습니다: {b}");
+                }
+            }
+        }
+        assert!(diffs > 0, "clip 모드에서 아무 가중치도 안 바뀌었습니다");
+    }
+
+    /// 재양자화 게이트: 127을 넘는 가중치가 생기면 scale을 다시 잡고(Scale),
+    /// 홀드아웃 정확도가 유지되며 새 모델이 1MB를 넘지 않는다.
+    #[test]
+    fn rescale_when_delta_overflows_int8() {
+        let eval = rows("test.tsv");
+        let mut clf = IntentClassifier::from_file(model_path()).unwrap();
+        let b_n = clf.buckets;
+        let c_n = clf.classes;
+        // 최대 절댓값 가중치를 찾아 그 버킷에 델타를 넣어 127을 넘긴다.
+        let (idx, w) = clf
+            .weights
+            .iter()
+            .enumerate()
+            .max_by_key(|(_, w)| (**w as i32).abs())
+            .unwrap();
+        let (c, b, v) = (idx / b_n, idx % b_n, *w as i32);
+        let sum: i64 = clf.weights.iter().map(|x| (*x as i64).abs()).sum();
+        assert_eq!(
+            v.abs(),
+            127,
+            "모델 최대 가중치가 127이 아닙니다: {v} (b_n={b_n}, c_n={c_n}, len={}, sum={sum}, w[101451]={}, path={})",
+            clf.weights.len(),
+            clf.weights[101451],
+            model_path()
+        );
+        let mut row = vec![0i32; c_n];
+        row[c] = if v > 0 { 30 } else { -30 };
+        clf.delta.insert(b, row);
+        let base_acc = {
+            let mut clean = clf.clone();
+            clean.reset_adapt();
+            clean.accuracy(&eval)
+        };
+        let (bytes, report) = clf.consolidated_bytes(&ConsolidateOptions::default()).unwrap();
+        let baked = IntentClassifier::from_bytes(&bytes).unwrap();
+        let max_new = baked.weights.iter().map(|x| (*x as i32).abs()).max().unwrap();
+        println!(
+            "rescale: scale {:.6} → {:.6}, max |w| {} → {}, round_err {:.3}, {} bytes, acc {:.4} → {:.4}",
+            report.old_scale,
+            report.new_scale,
+            v.abs(),
+            max_new,
+            report.max_round_err,
+            bytes.len(),
+            base_acc,
+            baked.accuracy(&eval)
+        );
+        assert!(
+            report.new_scale > report.old_scale,
+            "scale이 다시 잡히지 않았습니다: {} → {}",
+            report.old_scale,
+            report.new_scale
+        );
+        assert_eq!(max_new, 127, "재양자화 후 최대 가중치가 127이 아닙니다");
+        assert_eq!(report.clipped, 0, "127 초과분이 잘렸습니다(재양자화가 아니라 clip)");
+        assert!(report.max_round_err <= 1.0, "반올림 오차 과다: {}", report.max_round_err);
+        assert!(bytes.len() < 1_048_576, "1MB 초과: {}", bytes.len());
+        assert!(baked.accuracy(&eval) + 0.002 >= base_acc, "재양자화로 정확도가 떨어졌습니다");
+        // 반영된 델타도 실제로 적용됐는지(해당 버킷 가중치가 커졌는지)
+        assert!(
+            (baked.weights[c * b_n + b] as i32).abs() >= (v * 127 / 157).abs(),
+            "해당 버킷이 반영되지 않았습니다"
+        );
+    }
+
+    /// L2 앵커: anchor=0.5면 델타가 절반만 반영된다.
+    #[test]
+    fn anchor_halves_delta() {
+        let mut clf = IntentClassifier::from_file(model_path()).unwrap();
+        let b_n = clf.buckets;
+        for (text, label) in rows("personal.tsv") {
+            clf.learn(&text, &label).unwrap();
+        }
+        let full = clf
+            .consolidated_bytes(&ConsolidateOptions::default())
+            .unwrap()
+            .1;
+        let half = clf
+            .consolidated_bytes(&ConsolidateOptions { anchor: 0.5, ..ConsolidateOptions::default() })
+            .unwrap()
+            .1;
+        assert_eq!(full.changed_buckets, half.changed_buckets);
+        assert!(half.max_delta < full.max_delta, "앵커가 델타를 줄이지 않았습니다");
+        assert!(half.max_delta > 0, "앵커 0.5인데 델타가 사라졌습니다");
+        let _ = b_n;
     }
 }

@@ -4,6 +4,10 @@ __pycache__/
 *.pyc
 user_adapt.bin
 rust/target/
+# consolidate(원본 가중치 직접 갱신) 부산물
+model.bin.bak
+user_adapt.bin.bak
+corrections.tsv
 # os / editor
 .DS_Store
 *.log
